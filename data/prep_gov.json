@@ -1,0 +1,243 @@
+{
+"bez": [
+"Gen"
+],
+"blagodare": [
+"Dat"
+],
+"blizko": [
+"Gen"
+],
+"dekujuči": [
+"Dat"
+],
+"dlja": [
+"Gen"
+],
+"do": [
+"Gen"
+],
+"dovnutra": [
+"Gen"
+],
+"hvala": [
+"Dat"
+],
+"iz": [
+"Gen"
+],
+"iz-medžu": [
+"Gen"
+],
+"iz-nad": [
+"Gen"
+],
+"iz-pod": [
+"Gen"
+],
+"iz-prěd": [
+"Gen"
+],
+"iz-srěd": [
+"Gen"
+],
+"iz-za": [
+"Gen"
+],
+"izključajuči": [
+"Acc"
+],
+"k": [
+"Dat"
+],
+"ko": [
+"Dat"
+],
+"kolo": [
+"Gen"
+],
+"kromě": [
+"Gen"
+],
+"medžu": [
+"Acc",
+"Ins"
+],
+"mimo": [
+"Gen"
+],
+"na": [
+"Loc",
+"Acc"
+],
+"nad": [
+"Ins",
+"Acc"
+],
+"naprotiv": [
+"Gen"
+],
+"o": [
+"Loc"
+],
+"ob": [
+"Loc"
+],
+"od": [
+"Gen"
+],
+"odnosno": [
+"Gen"
+],
+"okolo": [
+"Gen"
+],
+"po": [
+"Loc",
+"Acc",
+"Dat"
+],
+"pod": [
+"Ins",
+"Acc"
+],
+"podle": [
+"Gen"
+],
+"podolg": [
+"Gen"
+],
+"podčas": [
+"Gen"
+],
+"polěv": [
+"Gen"
+],
+"pomimo": [
+"Gen"
+],
+"ponad": [
+"Ins"
+],
+"poniž": [
+"Gen"
+],
+"poniže": [
+"Gen"
+],
+"poprav": [
+"Gen"
+],
+"poprěk": [
+"Gen"
+],
+"pored": [
+"Gen"
+],
+"poslě": [
+"Gen"
+],
+"posrěd": [
+"Gen"
+],
+"posrědstvom": [
+"Gen"
+],
+"povodom": [
+"Gen"
+],
+"povrh": [
+"Gen"
+],
+"povyše": [
+"Gen"
+],
+"pri": [
+"Loc"
+],
+"protiv": [
+"Dat"
+],
+"prěd": [
+"Ins",
+"Acc"
+],
+"prěz": [
+"Acc"
+],
+"radi": [
+"Gen"
+],
+"s": [
+"Ins",
+"Gen"
+],
+"so": [
+"Ins",
+"Gen"
+],
+"soglasno": [
+"Dat"
+],
+"srěd": [
+"Gen"
+],
+"suglasno": [
+"Dat"
+],
+"suprotiv": [
+"Gen"
+],
+"u": [
+"Gen"
+],
+"v": [
+"Loc",
+"Acc"
+],
+"vizavi": [
+"Gen"
+],
+"vključajuči": [
+"Acc"
+],
+"vměsto": [
+"Gen"
+],
+"vnutri": [
+"Gen"
+],
+"vně": [
+"Gen"
+],
+"vo": [
+"Loc",
+"Acc"
+],
+"vodle": [
+"Gen"
+],
+"vozdolž": [
+"Gen"
+],
+"vslěd": [
+"Gen"
+],
+"vsrěd": [
+"Gen"
+],
+"za": [
+"Ins",
+"Acc",
+"Gen"
+],
+"zaměsto": [
+"Gen"
+],
+"zaradi": [
+"Gen"
+],
+"črěz": [
+"Acc"
+]
+}
