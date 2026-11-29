@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interslavic Parser (in the browser)</title>
+<style>
+:root {
+  --bg: #f6f5f1; --panel: #ffffff; --ink: #1d1f24; --muted: #6b6f78; --line: #e3e1da;
+  --accent: #2f5bd3; --accent-ink: #ffffff; --soft: #eef1fb; --warn: #9a5b00; --warn-bg: #fff4e0;
+  --arc: #8a8f99; --hl: #e0482f;
+  --c-noun: #2f5bd3; --c-verb: #c2410c; --c-adj: #2f855a; --c-adv: #7c3aed; --c-pron: #0e7490;
+  --c-func: #6b7280; --c-punct: #b0b4bb; --c-other: #b45309;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15171c; --panel: #1d2027; --ink: #e8e9ec; --muted: #9aa0ab; --line: #2f333d;
+    --accent: #7b9cff; --accent-ink: #0f1115; --soft: #252a38; --warn: #f5b454; --warn-bg: #3a2c14;
+    --arc: #7c828e; --hl: #ff7a5c;
+    --c-noun: #7b9cff; --c-verb: #fb8c4b; --c-adj: #5fd08f; --c-adv: #b794f6; --c-pron: #4fd1e8;
+    --c-func: #9aa0ab; --c-punct: #5d636e; --c-other: #f5b454;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 28px 16px 64px; }
+header h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.01em; }
+header p { margin: 0 0 20px; color: var(--muted); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+textarea { width: 100%; min-height: 110px; resize: vertical; border: 1px solid var(--line); border-radius: 8px;
+  padding: 10px 12px; font: inherit; background: var(--bg); color: var(--ink); }
+textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+.chip { border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px;
+  padding: 3px 10px; font-size: 13px; cursor: pointer; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chip:hover { border-color: var(--accent); }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.primary { border: 0; background: var(--accent); color: var(--accent-ink); border-radius: 8px; padding: 8px 18px;
+  font: inherit; font-weight: 600; cursor: pointer; }
+.primary:disabled { opacity: .6; cursor: wait; }
+.hint { color: var(--muted); font-size: 13px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg button { border: 0; background: var(--panel); color: var(--muted); font: inherit; font-size: 14px;
+  padding: 7px 14px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--soft); color: var(--accent); font-weight: 600; }
+.seg button:disabled { cursor: not-allowed; opacity: .5; }
+.stats { display: flex; flex-wrap: wrap; gap: 18px; margin: 22px 0 10px; color: var(--muted); font-size: 13px; }
+.stats b { color: var(--ink); font-size: 15px; }
+.error { color: var(--hl); margin-top: 14px; }
+.sent { margin-top: 14px; }
+.sent-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+.sent-text { font-weight: 600; }
+.toggle { border: 0; background: none; color: var(--accent); cursor: pointer; font: inherit; font-size: 13px; padding: 0; white-space: nowrap; }
+.tree { overflow-x: auto; padding-bottom: 4px; }
+.tree svg { display: block; }
+.tree text { fill: var(--ink); }
+.arc { fill: none; stroke: var(--arc); stroke-width: 1.3; }
+.arrow { fill: var(--arc); }
+.lbl-bg { fill: var(--panel); }
+.lbl { font-size: 11px; fill: var(--muted) !important; font-family: var(--mono); }
+.form { font-size: 15px; font-weight: 600; }
+.form.guess { text-decoration: underline dotted; }
+.lemma { font-size: 12px; fill: var(--muted) !important; }
+.pos { font-size: 10.5px; font-weight: 700; font-family: var(--mono); letter-spacing: .02em; }
+g.punct .arc { stroke-dasharray: 3 3; opacity: .55; }
+g.punct .arrow, g.punct .lbl { opacity: .55; }
+g.hl .arc { stroke: var(--hl); stroke-width: 2; opacity: 1; }
+g.hl .arrow { fill: var(--hl); }
+g.hl .lbl { fill: var(--hl) !important; font-weight: 700; }
+.tok { cursor: default; }
+.tok.hl .form { fill: var(--hl); }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: 12px; }
+td.mono { font-family: var(--mono); font-size: 12px; }
+tr.hl td { background: var(--soft); }
+.feat { display: inline-block; font-family: var(--mono); font-size: 11px; background: var(--bg); border: 1px solid var(--line);
+  border-radius: 4px; padding: 0 4px; margin: 1px 2px 1px 0; }
+.badge { font-size: 11px; border-radius: 4px; padding: 0 5px; margin-left: 4px; color: var(--warn); background: var(--warn-bg); }
+.tablewrap { overflow-x: auto; }
+details { margin-top: 18px; }
+summary { cursor: pointer; color: var(--muted); }
+pre { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px; overflow: auto; font-size: 12px; max-height: 360px; }
+.legend { display: flex; flex-wrap: wrap; gap: 10px; font-size: 12px; color: var(--muted); margin-top: 6px; }
+.legend span::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; background: var(--c); vertical-align: 0; }
+footer { margin-top: 32px; color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Interslavic parser</h1>
+    <p>Tokens, lemmas, parts of speech, UD features and a dependency tree for Medžuslovjansky text in any spelling: standard, etymological or Cyrillic.</p>
+  </header>
+
+  <div class="card">
+    <textarea id="text" spellcheck="false" aria-label="Interslavic text">Ja sedel tam, kogda lepy maly pes vbegl v vestibulj.</textarea>
+    <div class="examples" id="examples"></div>
+    <div class="controls">
+      <button class="primary" id="go">Analyze</button>
+      <span class="hint" id="status" role="status">Loading the dictionary…</span>
+      <span class="hint">⌘/Ctrl + Enter</span>
+    </div>
+  </div>
+
+  <div id="error" class="error" role="alert"></div>
+  <div id="stats" class="stats"></div>
+  <div id="legend" class="legend" hidden></div>
+  <div id="out"></div>
+  <details id="conllu-box" hidden>
+    <summary>CoNLL-U</summary>
+    <p><button class="toggle" id="copy">Copy</button> · <button class="toggle" id="download">Download .conllu</button></p>
+    <pre id="conllu"></pre>
+  </details>
+  <footer id="footer"></footer>
+</div>
+
+<script type="module">
+const EXAMPLES = [
+  "Ja sedel tam, kogda lepy maly pes vbegl v vestibulj.",
+  "Oslo jest glavny grad Norvegije, imaje 1 019 513 žiteljev i prostiraje se na povrhnji 426 km².",
+  "Žito, ktoro jest zlato, bude mi pripominati tebe.",
+  "Člověk rěšil osvoboditi sę od svojego kota i izkydnųti go iz doma.",
+  "Medžuslovjansky jezyk jest zonalny jezyk, ktory razuměje vsaky Slovjan.",
+  "Russky jezyk trěba trudno učiti se, aby jemu razuměti.",
+  "Мы будемо говорити о великој важности језыка.",
+];
+const POS_COLOR = {
+  NOUN: "--c-noun", PROPN: "--c-noun", VERB: "--c-verb", AUX: "--c-verb", ADJ: "--c-adj", DET: "--c-adj",
+  NUM: "--c-adj", ADV: "--c-adv", PRON: "--c-pron", ADP: "--c-func", CCONJ: "--c-func", SCONJ: "--c-func",
+  PART: "--c-func", PUNCT: "--c-punct", INTJ: "--c-other", X: "--c-other", SYM: "--c-other",
+};
+const LEGEND = [["nouns", "--c-noun"], ["verbs", "--c-verb"], ["adjectives / det / num", "--c-adj"],
+  ["adverbs", "--c-adv"], ["pronouns", "--c-pron"], ["function words", "--c-func"], ["other", "--c-other"]];
+const $ = (id) => document.getElementById(id);
+let lastConllu = "", requestNo = 0;
+$("footer").textContent = "Rule-based parser running in this browser tab, no server: dictionary-generated lexicon (19k entries, 438k forms), rule-based disambiguation and parsing. Dotted underline = word guessed from its ending; “spelling” = matched through a spelling variant.";
+
+// The parser lives in a worker; requests are matched to answers by id.
+const worker = new Worker(new URL("./worker.js", import.meta.url), { type: "module" });
+const pending = new Map();
+worker.onmessage = ({ data }) => {
+  if (data.type === "ready") {
+    $("status").textContent = `Dictionary ready (downloaded in ${data.downloadMs} ms, built in ${data.buildMs} ms)`;
+  } else if (data.type === "failed") {
+    $("status").textContent = "";
+    $("error").textContent = "Could not load the dictionary: " + data.error;
+  } else if (pending.has(data.id)) {
+    const { resolve, reject } = pending.get(data.id);
+    pending.delete(data.id);
+    if (data.type === "result") resolve(data); else reject(new Error(data.error));
+  }
+};
+worker.onerror = (e) => { $("status").textContent = ""; $("error").textContent = "Worker error: " + e.message; };
+function parse(id, text) {
+  return new Promise((resolve, reject) => { pending.set(id, { resolve, reject }); worker.postMessage({ id, text }); });
+}
+
+EXAMPLES.forEach((ex) => {
+  const b = document.createElement("button");
+  b.className = "chip"; b.type = "button"; b.textContent = ex; b.title = ex;
+  b.onclick = () => { $("text").value = ex; run(); };
+  $("examples").appendChild(b);
+});
+$("go").onclick = run;
+$("text").addEventListener("keydown", (e) => { if ((e.metaKey || e.ctrlKey) && e.key === "Enter") run(); });
+$("legend").innerHTML = LEGEND.map(([n, c]) => `<span style="--c: var(${c})">${n}</span>`).join("");
+$("copy").onclick = () => navigator.clipboard.writeText(lastConllu);
+$("download").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lastConllu], { type: "text/plain" }));
+  a.download = "isv_nlp.conllu"; a.click();
+};
+
+async function run() {
+  const text = $("text").value.trim();
+  if (!text) return;
+  const my = ++requestNo;  // only the latest request may update the page
+  $("go").disabled = true; $("error").textContent = "";
+  try {
+    const data = await parse(my, text);
+    if (my !== requestNo) return;
+    render(data);
+  } catch (e) {
+    if (my !== requestNo) return;
+    $("error").textContent = "Error: " + e.message;
+  } finally {
+    if (my === requestNo) $("go").disabled = false;
+  }
+}
+
+function render(data) {
+  const toks = data.sentences.flatMap((s) => s.tokens);
+  const words = toks.filter((t) => t.upos !== "PUNCT");
+  const guessed = words.filter((t) => t.guess).length;
+  $("stats").innerHTML = [
+    [data.sentences.length, "sentences"], [toks.length, "tokens"],
+    [words.length ? Math.round(100 * (words.length - guessed) / words.length) + "%" : "–", "words in lexicon"],
+    [data.ms + " ms", "processing time"],
+  ].map(([v, l]) => `<span><b>${v}</b> ${l}</span>`).join("");
+  $("legend").hidden = false;
+  const out = $("out"); out.innerHTML = "";
+  data.sentences.forEach((s, i) => out.appendChild(sentenceCard(s, i)));
+  lastConllu = data.conllu; $("conllu").textContent = data.conllu; $("conllu-box").hidden = false;
+}
+
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const canvas = document.createElement("canvas").getContext("2d");
+function width(text, font) { canvas.font = font; return canvas.measureText(text).width; }
+
+function sentenceCard(s, idx) {
+  const card = document.createElement("div");
+  card.className = "card sent";
+  card.innerHTML = `<div class="sent-head"><span class="sent-text">${esc(s.text)}</span>
+    <button class="toggle">Show table</button></div><div class="tree"></div><div class="tablewrap" hidden></div>`;
+  const tree = card.querySelector(".tree"), tw = card.querySelector(".tablewrap");
+  tree.appendChild(drawTree(s.tokens, card));
+  tw.appendChild(tokenTable(s.tokens, card));
+  card.querySelector(".toggle").onclick = (e) => {
+    tw.hidden = !tw.hidden; e.target.textContent = tw.hidden ? "Show table" : "Hide table";
+  };
+  if (idx === 0) { tw.hidden = false; card.querySelector(".toggle").textContent = "Hide table"; }
+  return card;
+}
+
+function drawTree(tokens, card) {
+  const NS = "http://www.w3.org/2000/svg", sys = getComputedStyle(document.body).fontFamily;
+  const xs = [], ws = [];
+  let x = 12;
+  tokens.forEach((t) => {
+    const w = Math.max(width(t.form, `600 15px ${sys}`), width(t.lemma, `12px ${sys}`), width(t.upos, "700 11px monospace"), 18) + 22;
+    ws.push(w); xs.push(x + w / 2); x += w;
+  });
+  // arc levels: an arc sits above every arc nested inside it
+  const arcs = tokens.filter((t) => t.head > 0).map((t) => ({ d: t.id, h: t.head, lo: Math.min(t.id, t.head), hi: Math.max(t.id, t.head), rel: t.deprel }));
+  arcs.sort((a, b) => (a.hi - a.lo) - (b.hi - b.lo));
+  arcs.forEach((a) => { a.level = 1 + Math.max(0, ...arcs.filter((b) => b !== a && b.level && b.lo >= a.lo && b.hi <= a.hi).map((b) => b.level)); });
+  const maxLevel = Math.max(1, ...arcs.map((a) => a.level));
+  const STEP = 26, base = maxLevel * STEP + 34, H = base + 62;
+  const svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("width", x + 12); svg.setAttribute("height", H); svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", "Dependency tree");
+  const mk = (tag, attrs, parent = svg) => { const el = document.createElementNS(NS, tag); for (const k in attrs) el.setAttribute(k, attrs[k]); parent.appendChild(el); return el; };
+  const groups = {};
+  arcs.forEach((a) => {
+    const g = mk("g", { "data-d": a.d, "data-h": a.h, class: a.rel === "punct" ? "punct" : "" });
+    const x1 = xs[a.h - 1] + (a.d > a.h ? 4 : -4), x2 = xs[a.d - 1], top = base - a.level * STEP, r = 6;
+    const dir = x2 > x1 ? 1 : -1;
+    mk("path", { class: "arc", d: `M${x1},${base - 4} V${top + r} Q${x1},${top} ${x1 + dir * r},${top} H${x2 - dir * r} Q${x2},${top} ${x2},${top + r} V${base - 8}` }, g);
+    mk("path", { class: "arrow", d: `M${x2 - 4},${base - 10} L${x2 + 4},${base - 10} L${x2},${base - 3} Z` }, g);
+    const mid = (x1 + x2) / 2, lw = width(a.rel, "11px monospace") + 8;
+    mk("rect", { class: "lbl-bg", x: mid - lw / 2, y: top - 8, width: lw, height: 15, rx: 3 }, g);
+    const t = mk("text", { class: "lbl", x: mid, y: top + 4, "text-anchor": "middle" }, g); t.textContent = a.rel;
+    (groups[a.d] ||= []).push(g); (groups[a.h] ||= []).push(g);
+  });
+  tokens.filter((t) => t.head === 0).forEach((t) => {
+    const g = mk("g", { "data-d": t.id });
+    const xx = xs[t.id - 1];
+    mk("path", { class: "arc", d: `M${xx},12 V${base - 8}` }, g);
+    mk("path", { class: "arrow", d: `M${xx - 4},${base - 10} L${xx + 4},${base - 10} L${xx},${base - 3} Z` }, g);
+    const tt = mk("text", { class: "lbl", x: xx + 6, y: 16 }, g); tt.textContent = "root";
+    (groups[t.id] ||= []).push(g);
+  });
+  tokens.forEach((t, i) => {
+    const g = mk("g", { class: "tok", "data-id": t.id });
+    const f = mk("text", { class: "form" + (t.guess ? " guess" : ""), x: xs[i], y: base + 16, "text-anchor": "middle" }, g); f.textContent = t.form;
+    const l = mk("text", { class: "lemma", x: xs[i], y: base + 32, "text-anchor": "middle" }, g); l.textContent = t.lemma;
+    const p = mk("text", { class: "pos", x: xs[i], y: base + 50, "text-anchor": "middle" }, g); p.textContent = t.upos;
+    p.style.fill = `var(${POS_COLOR[t.upos] || "--c-other"})`;
+    const title = mk("title", {}, g); title.textContent = `${t.form} → ${t.lemma} · ${t.upos}\n${t.feats.replaceAll("|", " ")}`;
+    g.addEventListener("mouseenter", () => highlight(card, t.id, groups, true));
+    g.addEventListener("mouseleave", () => highlight(card, t.id, groups, false));
+  });
+  return svg;
+}
+
+function highlight(card, id, groups, on) {
+  (groups[id] || []).forEach((g) => g.classList.toggle("hl", on));
+  card.querySelectorAll(`[data-id="${id}"]`).forEach((el) => el.classList.toggle("hl", on));
+}
+
+function tokenTable(tokens, card) {
+  const tbl = document.createElement("table");
+  tbl.innerHTML = `<thead><tr><th>#</th><th>Form</th><th>Lemma</th><th>UPOS</th><th>Features</th><th>Head</th><th>Relation</th></tr></thead>`;
+  const body = document.createElement("tbody");
+  tokens.forEach((t) => {
+    const tr = document.createElement("tr");
+    tr.dataset.id = t.id;
+    const head = t.head ? `${t.head} ${esc(tokens[t.head - 1].form)}` : "0 root";
+    const feats = t.feats === "_" ? "" : t.feats.split("|").map((f) => `<span class="feat">${esc(f)}</span>`).join("");
+    const badges = (t.guess ? `<span class="badge">guess</span>` : "") + (t.spelling ? `<span class="badge">spelling</span>` : "");
+    tr.innerHTML = `<td class="mono">${t.id}</td><td><b>${esc(t.form)}</b>${badges}</td><td>${esc(t.lemma)}</td>
+      <td class="mono" style="color: var(${POS_COLOR[t.upos] || "--c-other"}); font-weight:700">${t.upos}</td>
+      <td>${feats}</td><td class="mono">${head}</td><td class="mono">${esc(t.deprel)}</td>`;
+    tr.addEventListener("mouseenter", () => card.querySelectorAll(`.tree [data-id="${t.id}"]`).forEach((el) => el.dispatchEvent(new Event("mouseenter"))));
+    tr.addEventListener("mouseleave", () => card.querySelectorAll(`.tree [data-id="${t.id}"]`).forEach((el) => el.dispatchEvent(new Event("mouseleave"))));
+    body.appendChild(tr);
+  });
+  tbl.appendChild(body);
+  return tbl;
+}
+
+run();
+</script>
+</body>
+</html>

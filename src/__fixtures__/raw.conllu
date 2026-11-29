@@ -1,0 +1,3282 @@
+# sent_id = 1
+# text = Prof. Novak živel v Pragě.
+1	Prof	Prof	PROPN	_	Case=Nom	0	root	_	SpaceAfter=No|Guess=Yes
+2	.	.	PUNCT	_	_	1	punct	_	_
+3	Novak	novak	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
+4	živel	živel	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	1	dep	_	Guess=Yes
+5	v	v	ADP	_	_	6	case	_	_
+6	Pragě	Praga	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	1	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 2
+# text = Imaje 1 019 513 žitelja (2020.) i t.d.
+1	Imaje	imati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	1 019 513	1 019 513	NUM	_	NumType=Card	3	nummod	_	_
+3	žitelja	žitelj	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	1	obj	_	_
+4	(	(	PUNCT	_	_	5	punct	_	SpaceAfter=No
+5	2020	2020	NUM	_	NumType=Card	1	obl	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No
+7	)	)	PUNCT	_	_	5	punct	_	_
+8	i	i	CCONJ	_	_	1	cc	_	_
+9	t	t	X	_	_	1	obl	_	SpaceAfter=No|Guess=Yes
+10	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No
+11	d	d	X	_	_	1	obl	_	SpaceAfter=No|Guess=Yes
+12	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 3
+# text = Ide domov!
+1	Ide	idti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	domov	dom	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	1	obj	_	SpaceAfter=No
+3	!	!	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 4
+# text = Grad imaje 426 km² i 3,14 % vody; cěna jest 1 200,50 € ili $5.
+1	Grad	grad	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	imaje	imati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	426	426	NUM	_	NumType=Card	4	nummod	_	_
+4	km²	km²	X	_	_	2	obl	_	Guess=Yes
+5	i	i	CCONJ	_	_	7	cc	_	_
+6	3,14	3,14	NUM	_	NumType=Card	7	nummod	_	_
+7	%	%	SYM	_	_	4	conj	_	_
+8	vody	voda	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	2	obj	_	SpaceAfter=No
+9	;	;	PUNCT	_	_	13	punct	_	_
+10	cěna	cěna	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	13	nsubj	_	_
+11	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+12	1 200,50	1 200,50	NUM	_	NumType=Card	13	nummod	_	_
+13	€	€	SYM	_	_	2	conj	_	_
+14	ili	ili	CCONJ	_	_	15	cc	_	_
+15	$	$	SYM	_	_	13	conj	_	SpaceAfter=No
+16	5	5	NUM	_	NumType=Card	13	obl	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 5
+# text = Čto?!
+1	Čto	čto	PRON	_	Case=Nom|PronType=Int	0	root	_	SpaceAfter=No
+2	?!	?!	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 6
+# text = Ne...
+1	Ne	ne	PART	_	Polarity=Neg	0	root	_	SpaceAfter=No
+2	...	...	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 7
+# text = Da!!
+1	Da	da	SCONJ	_	_	0	root	_	SpaceAfter=No
+2	!!	!!	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 8
+# text = Piši na info@example.org ili gledaj https://example.org/a?b=c, www.test.sk. „Dobro“, rekl on.
+1	Piši	pisati	VERB	_	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	na	na	ADP	_	_	3	case	_	_
+3	info@example.org	info@example.org	X	_	_	1	obl	_	_
+4	ili	ili	CCONJ	_	_	5	cc	_	_
+5	gledaj	gledati	VERB	_	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	1	conj	_	_
+6	https://example.org/a?b=c,	https://example.org/a?b=c,	X	_	_	5	obl	_	_
+7	www.test.sk.	www.test.sk.	X	_	_	5	obl	_	_
+8	„	„	PUNCT	_	_	9	punct	_	SpaceAfter=No
+9	Dobro	dobro	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	5	obj	_	SpaceAfter=No
+10	“	“	PUNCT	_	_	9	punct	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	rekl	rěkti	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	conj	_	_
+13	on	on	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 9
+# text = «Da», odgovorila ona — i odšla.
+1	«	«	PUNCT	_	_	2	punct	_	SpaceAfter=No
+2	Da	da	SCONJ	_	_	5	mark	_	SpaceAfter=No
+3	»	»	PUNCT	_	_	2	punct	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	odgovorila	odgovoriti	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	ona	on	PRON	_	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+7	—	—	PUNCT	_	_	9	punct	_	_
+8	i	i	CCONJ	_	_	9	cc	_	_
+9	odšla	odidti	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	5	parataxis	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 10
+# text = J. R. R. Tolkien napisal "Gospodar prstenov".
+1	J	J	PROPN	_	Case=Nom	8	nsubj	_	SpaceAfter=No|Guess=Yes
+2	.	.	PUNCT	_	_	8	punct	_	_
+3	R	R	PROPN	_	Case=Nom	8	obj	_	SpaceAfter=No|Guess=Yes
+4	.	.	PUNCT	_	_	8	punct	_	_
+5	R	R	PROPN	_	Case=Nom	8	dep	_	SpaceAfter=No|Guess=Yes
+6	.	.	PUNCT	_	_	8	punct	_	_
+7	Tolkien	Tolkien	PROPN	_	Case=Nom	8	dep	_	Guess=Yes
+8	napisal	napisati	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+9	"	"	PUNCT	_	_	10	punct	_	SpaceAfter=No
+10	Gospodar	gospodar	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	8	dep	_	_
+11	prstenov	prsten	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	10	nmod	_	SpaceAfter=No|Guess=Yes
+12	"	"	PUNCT	_	_	10	punct	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	8	punct	_	_
+
+# sent_id = 11
+# text = Sv. Kiril i sv. Metodij; XIX stolětje, XX. stolětje, tzv. zlato doba.
+1	Sv	svęty	ADJ	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+3	Kiril	Kiril	PROPN	_	Case=Nom	1	nsubj	_	Guess=Yes
+4	i	i	CCONJ	_	_	1	cc	_	_
+5	sv	svęty	ADJ	_	_	1	amod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	_
+7	Metodij	Metodij	PROPN	_	Case=Nom	1	dep	_	SpaceAfter=No|Guess=Yes
+8	;	;	PUNCT	_	_	10	punct	_	_
+9	XIX	XIX	NUM	_	NumType=Ord	10	nummod	_	_
+10	stolětje	stolětje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	1	conj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	10	punct	_	_
+12	XX	XX	NUM	_	NumType=Ord	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	10	punct	_	_
+14	stolětje	stolětje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	10	nsubj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	10	punct	_	_
+16	tzv	tako zvany	ADJ	_	_	10	amod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	10	punct	_	_
+18	zlato	zlato	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	10	dep	_	_
+19	doba	doba	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	10	dep	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 12
+# text = Kȯgda bųdųći učeny člověk pisal dozvoljeńje, t́ma běše vsųdy.
+1	Kȯgda	kogda	SCONJ	_	_	5	mark	_	_
+2	bųdųći	buduči	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+3	učeny	učiti	ADJ	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	amod	_	_
+4	člověk	člověk	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	_
+5	pisal	pisati	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	11	advcl	_	_
+6	dozvoljeńje	dozvoljenje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	5	obj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	11	punct	_	_
+8	t	t	X	_	_	11	obl	_	SpaceAfter=No|Guess=Yes
+9	́	́	PUNCT	_	_	11	punct	_	SpaceAfter=No
+10	ma	ma	X	_	_	11	obl	_	Guess=Yes
+11	běše	byti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+12	vsųdy	vsudy	ADV	_	_	11	advmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	11	punct	_	_
+
+# sent_id = 13
+# text = Čto-nebųď, kto-koli, iz-pod stola, d'Artagnan, O’Brien, rock’n’roll.
+1	Čto-nebųď	čto-nebud	PRON	_	Case=Nom|PronType=Ind	12	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	12	punct	_	_
+3	kto-koli	kto-koli	ADV	_	_	12	advmod	_	SpaceAfter=No|Guess=Yes
+4	,	,	PUNCT	_	_	12	punct	_	_
+5	iz-pod	iz-pod	ADP	_	_	6	case	_	_
+6	stola	stol	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	12	punct	_	_
+8	d'Artagnan	d'Artagnan	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	12	obj	_	SpaceAfter=No|Guess=Yes
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	O’Brien	O'Brien	PROPN	_	Case=Nom	8	conj	_	SpaceAfter=No|Guess=Yes
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	rock’n’roll	rock'n'rolti	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No|Guess=Yes
+13	.	.	PUNCT	_	_	12	punct	_	_
+
+# sent_id = 14
+# text = ONA GOVORI GLASNO! on_line test_1 a_b 123abc abc123 ½ litra, 5³ = 125, 10°C, №5, §12.
+1	ONA	on	PRON	_	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	GOVORI	govoriti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	GLASNO	glasno	ADV	_	Degree=Pos	2	advmod	_	SpaceAfter=No
+4	!	!	PUNCT	_	_	2	punct	_	_
+5	on_line	on_liny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	6	amod	_	Guess=Yes
+6	test_1	test_1	X	_	_	2	obl	_	Guess=Yes
+7	a_b	a_b	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	2	obj	_	Guess=Yes
+8	123	123	NUM	_	NumType=Card	9	nummod	_	SpaceAfter=No
+9	abc	abca	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	7	nmod	_	Guess=Yes
+10	abc123	abc123	X	_	_	2	obl	_	Guess=Yes
+11	½	½	X	_	_	2	obl	_	Guess=Yes
+12	litra	litr	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	5	5	NUM	_	NumType=Card	15	nummod	_	SpaceAfter=No
+15	³	³	X	_	_	12	conj	_	Guess=Yes
+16	=	=	SYM	_	_	2	obl	_	_
+17	125	125	NUM	_	NumType=Card	2	obl	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	10	10	NUM	_	NumType=Card	20	nummod	_	SpaceAfter=No
+20	°	°	SYM	_	_	17	conj	_	SpaceAfter=No
+21	C	C	PROPN	_	Case=Nom	2	dep	_	SpaceAfter=No|Guess=Yes
+22	,	,	PUNCT	_	_	23	punct	_	_
+23	№	№	SYM	_	_	21	conj	_	SpaceAfter=No
+24	5	5	NUM	_	NumType=Card	2	obl	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	26	punct	_	_
+26	§	§	SYM	_	_	24	conj	_	SpaceAfter=No
+27	12	12	NUM	_	NumType=Card	2	obl	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 15
+# text = Żółć gęślą jaźń.
+1	Żółć	žolč	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
+2	gęślą	gesl	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	1	nmod	_	Guess=Yes
+3	jaźń	jazn	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	SpaceAfter=No|Guess=Yes
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 16
+# text = Ñandú çà et là.
+1	Ñandú	nanda	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	0	root	_	Guess=Yes
+2	çà	ca	X	_	_	1	nmod	_	Guess=Yes
+3	et	et	X	_	_	1	nmod	_	Guess=Yes
+4	là	la	X	_	_	1	nmod	_	SpaceAfter=No|Guess=Yes
+5	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 17
+# text = Ελληνικά. 日本語 текст.
+1	Ελληνικά	Ελληνικα	PROPN	_	Case=Nom	0	root	_	SpaceAfter=No|Guess=Yes
+2	.	.	PUNCT	_	_	1	punct	_	_
+3	日本語	日本語	X	_	_	1	nmod	_	Guess=Yes
+4	текст	tekst	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 18
+# text = İstanbul i Ǆungla.
+1	İstanbul	istanbula	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	0	root	_	Guess=Yes
+2	i	i	CCONJ	_	_	1	cc	_	_
+3	Ǆungla	Ǆungla	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	1	nsubj	_	SpaceAfter=No|Guess=Yes
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 19
+# text = Medzuslovjansky jezyk jest razumlivy.
+1	Medzuslovjansky	medzuslovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	Guess=Yes
+2	jezyk	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	razumlivy	razumlivy	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 20
+# text = Meždunarodny, međunarodny, mežunarodny!
+1	Meždunarodny	meždunarodny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|Guess=Yes
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	međunarodny	medžunarodny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	mežunarodny	mežunarodny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	1	conj	_	SpaceAfter=No|Guess=Yes
+6	!	!	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 21
+# text = Ja ljublju cztati szkolne zsurnaly.
+1	Ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	ljublju	ljubliti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Guess=Yes
+3	cztati	cztati	VERB	_	Aspect=Imp|VerbForm=Inf	2	xcomp	_	Guess=Yes
+4	szkolne	szkolny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	5	amod	_	Guess=Yes
+5	zsurnaly	zsurnal	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	3	obj	_	SpaceAfter=No|Guess=Yes
+6	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 22
+# text = Vy vidite, že to ne jest lehko: trěba učiti se, pisati i čitati.
+1	Vy	vy	PRON	_	Case=Nom|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	vidite	viděti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	8	punct	_	_
+4	že	že	SCONJ	_	_	8	mark	_	_
+5	to	toj	DET	_	Case=Acc|Gender=Neut|Number=Sing|PronType=Dem	11	obj	_	_
+6	ne	ne	PART	_	Polarity=Neg	8	advmod	_	_
+7	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	lehko	lehko	ADV	_	Degree=Pos	2	ccomp	_	SpaceAfter=No|Guess=Yes
+9	:	:	PUNCT	_	_	8	punct	_	_
+10	trěba	trěba	ADV	_	_	11	advmod	_	_
+11	učiti	učiti	VERB	_	Aspect=Imp|VerbForm=Inf	8	csubj	_	_
+12	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	11	expl:pv	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	pisati	pisati	VERB	_	Aspect=Imp|VerbForm=Inf	11	conj	_	_
+15	i	i	CCONJ	_	_	16	cc	_	_
+16	čitati	čitati	VERB	_	Aspect=Imp|VerbForm=Inf	11	conj	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 23
+# text = Možno jest tvoriti nove slova.
+1	Možno	možno	ADV	_	Degree=Pos	0	root	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	_
+3	tvoriti	tvoriti	VERB	_	Aspect=Imp|VerbForm=Inf	1	csubj	_	_
+4	nove	novy	ADJ	_	Case=Acc|Degree=Pos|Gender=Neut|Number=Plur	5	amod	_	_
+5	slova	slovo	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 24
+# text = - Kde jesi byl?
+1	-	-	PUNCT	_	_	3	punct	_	_
+2	Kde	kde	ADV	_	PronType=Int	3	advmod	_	_
+3	jesi	byti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	byl	byti	AUX	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	aux	_	SpaceAfter=No
+5	?	?	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 25
+# text = - pytala ona.
+1	-	-	PUNCT	_	_	2	punct	_	_
+2	pytala	pytati	VERB	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	ona	on	PRON	_	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 26
+# text = – V gradu, – odgovoril on.
+1	–	–	PUNCT	_	_	3	punct	_	_
+2	V	v	ADP	_	_	3	case	_	_
+3	gradu	grad	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	–	–	PUNCT	_	_	6	punct	_	_
+6	odgovoril	odgovoriti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	parataxis	_	_
+7	on	on	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 27
+# text = A potom?
+1	A	a	CCONJ	_	_	2	cc	_	_
+2	potom	potom	ADV	_	_	0	root	_	SpaceAfter=No
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 28
+# text = Ničto.
+1	Ničto	ničto	PRON	_	Case=Nom|PronType=Neg	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 29
+# text = V Polsku, Čehiji i Slovakiji ljudi govoret slovjanskymi jezykami, a v Rumuniji ne.
+1	V	v	ADP	_	_	2	case	_	_
+2	Polsku	Poljska	PROPN	_	Case=Acc|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	8	punct	_	_
+4	Čehiji	Čehija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	8	obl	_	_
+5	i	i	CCONJ	_	_	6	cc	_	_
+6	Slovakiji	Slovakija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	4	conj	_	_
+7	ljudi	ljudi	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	8	nsubj	_	_
+8	govoret	govoriti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	slovjanskymi	slovjansky	ADJ	_	Case=Ins|Degree=Pos|Gender=Masc|Number=Plur	10	amod	_	_
+10	jezykami	jezyk	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	8	obl	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	8	punct	_	_
+12	a	a	CCONJ	_	_	8	cc	_	_
+13	v	v	ADP	_	_	14	case	_	_
+14	Rumuniji	Rumunija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	8	obl	_	_
+15	ne	ne	PART	_	Polarity=Neg	8	advmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	8	punct	_	_
+
+# sent_id = 30
+# text = Jego dom jest veliky, a jej dom jest maly; jih dom stoji pri rěkě.
+1	Jego	on	DET	_	Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	dom	dom	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	veliky	veliky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	10	punct	_	_
+6	a	a	CCONJ	_	_	10	cc	_	_
+7	jej	on	DET	_	Person=3|Poss=Yes|PronType=Prs	8	det	_	_
+8	dom	dom	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	10	nsubj	_	_
+9	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+10	maly	maly	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No
+11	;	;	PUNCT	_	_	14	punct	_	_
+12	jih	on	DET	_	Person=3|Poss=Yes|PronType=Prs	13	det	_	_
+13	dom	dom	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	14	nsubj	_	_
+14	stoji	stojati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+15	pri	pri	ADP	_	_	16	case	_	_
+16	rěkě	rěka	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	14	obl	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 31
+# text = Obače jest znajemo, že kto znaje dva ili vyše slovjanskyh jezykov, toj može lučše pasivno razuměti vsim slovjanskym jezykam.
+1	Obače	obače	ADV	_	_	3	advmod	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	_
+3	znajemo	znati	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	7	punct	_	_
+5	že	že	SCONJ	_	_	7	mark	_	_
+6	kto	kto	PRON	_	Case=Nom|PronType=Int	7	nsubj	_	_
+7	znaje	znati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	_
+8	dva	dva	NUM	_	Case=Acc|Gender=Masc|NumType=Card	7	obj	_	_
+9	ili	ili	CCONJ	_	_	7	cc	_	_
+10	vyše	vyše	ADV	_	Degree=Pos	11	advmod	_	_
+11	slovjanskyh	slovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	12	amod	_	_
+12	jezykov	jezyk	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	7	obl	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	toj	toj	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	15	nsubj	_	_
+15	može	mogti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+16	lučše	dobry	ADJ	_	Animacy=Inan|Case=Acc|Degree=Cmp|Gender=Masc|Number=Plur	15	obj	_	_
+17	pasivno	pasivno	ADV	_	Degree=Pos	18	advmod	_	_
+18	razuměti	razuměti	VERB	_	Aspect=Imp|VerbForm=Inf	15	xcomp	_	_
+19	vsim	ves	DET	_	Case=Dat|Gender=Masc|Number=Plur|PronType=Tot	21	det	_	_
+20	slovjanskym	slovjansky	ADJ	_	Case=Dat|Degree=Pos|Gender=Masc|Number=Plur	21	amod	_	_
+21	jezykam	jezyk	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Plur	18	iobj	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 32
+# text = Lihtenštejn jest unitarna parlamentarska polukonstitucijna monarhija.
+1	Lihtenštejn	Lihtenštejn	PROPN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+3	unitarna	unitarny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	Guess=Yes
+4	parlamentarska	parlamentarsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	Guess=Yes
+5	polukonstitucijna	polukonstitucijny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	Guess=Yes
+6	monarhija	monarhija	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 33
+# text = Žito, ktoro jest zlato, bude mi pripominati tebe.
+1	Žito	žito	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	9	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	5	punct	_	_
+3	ktoro	ktory	DET	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	5	nsubj	_	_
+4	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	zlato	zlato	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	1	acl:relcl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	bude	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	9	aux	_	_
+8	mi	ja	PRON	_	Case=Dat|Number=Sing|Person=1|PronType=Prs	9	iobj	_	_
+9	pripominati	pripominati	VERB	_	Aspect=Imp|VerbForm=Inf	0	root	_	_
+10	tebe	ty	PRON	_	Case=Acc|Number=Sing|Person=2|PronType=Prs	9	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	9	punct	_	_
+
+# sent_id = 34
+# text = Ježik je naučil se da dyšati črěz prdak, je sedl na penj i sdohnul.
+1	Ježik	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	je	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	_
+3	naučil	naučiti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+4	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+5	da	da	SCONJ	_	_	6	mark	_	_
+6	dyšati	dyšati	VERB	_	Aspect=Imp|VerbForm=Inf	3	xcomp	_	_
+7	črěz	črěz	ADP	_	_	8	case	_	_
+8	prdak	prdak	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	je	byti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+11	sedl	sedlo	NOUN	_	Case=Gen|Gender=Neut|Number=Plur	10	obj	_	_
+12	na	na	ADP	_	_	13	case	_	_
+13	penj	penj	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	11	nmod	_	_
+14	i	i	CCONJ	_	_	15	cc	_	_
+15	sdohnul	sdohnuti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	conj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 35
+# text = Izprva glednu, či jejne zlato, kako prědže, nahodi se v svojem městu.
+1	Izprva	izprva	ADV	_	_	2	advmod	_	_
+2	glednu	glednuti	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	či	či	SCONJ	_	_	5	mark	_	_
+5	jejne	jejny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Plur	2	advcl	_	Guess=Yes
+6	zlato	zlato	ADV	_	Degree=Pos	5	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	5	punct	_	_
+8	kako	kako	SCONJ	_	_	5	mark	_	MWE=kako_prědže|MWEPOS=adv.
+9	prědže	prědže	ADV	_	_	8	fixed	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	nahodi	nahoditi	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	_
+12	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	11	expl:pv	_	_
+13	v	v	ADP	_	_	15	case	_	_
+14	svojem	svoj	DET	_	Case=Loc|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	15	det	_	_
+15	městu	město	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	11	obl	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 36
+# text = Da, dneś je moj pŕvy denj v školě.
+1	Da	da	PART	_	_	7	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	dneś	dnes	ADV	_	_	7	advmod	_	_
+4	je	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+5	moj	moj	DET	_	Case=Nom|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	7	det	_	_
+6	pŕvy	prvy	ADJ	_	Case=Nom|Gender=Masc|Number=Sing|NumType=Ord	7	amod	_	_
+7	denj	denj	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+8	v	v	ADP	_	_	9	case	_	_
+9	školě	škola	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 37
+# text = Zapadna i vozhodna Vugrija sjedinili se až v 1570 roku.
+1	Zapadna	zapadny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+2	i	i	CCONJ	_	_	3	cc	_	_
+3	vozhodna	vozhodny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	1	conj	_	_
+4	Vugrija	Vugrija	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	sjedinili	sjediniti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+6	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
+7	až	až	ADV	_	_	5	advmod	_	_
+8	v	v	ADP	_	_	10	case	_	_
+9	1570	1570	NUM	_	NumType=Card	10	nummod	_	_
+10	roku	rok	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 38
+# text = V Železnu eru Franciju oselili keltske plemena galov.
+1	V	v	ADP	_	_	3	case	_	_
+2	Železnu	želězny	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	eru	era	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	5	obl	_	_
+4	Franciju	Francija	PROPN	_	Case=Acc|Gender=Fem|Number=Sing	5	obj	_	_
+5	oselili	oseliti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+6	keltske	keltsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	7	amod	_	_
+7	plemena	pleme	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	5	nsubj	_	_
+8	galov	gal	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No|Guess=Yes
+9	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 39
+# text = Ozemja Čehoslovakije oddělili se od Avstro-Madjarije poslě Prvoj světovoj vojny.
+1	Ozemja	ozemja	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	Čehoslovakije	Čehoslovakija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	1	nmod	_	_
+3	oddělili	odděliti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+4	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+5	od	od	ADP	_	_	6	case	_	_
+6	Avstro-Madjarije	Avstro-Madjarija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	3	obl	_	Guess=Yes
+7	poslě	poslě	ADP	_	_	10	case	_	_
+8	Prvoj	prvy	ADJ	_	Case=Gen|Gender=Fem|Number=Sing|NumType=Ord	10	amod	_	_
+9	světovoj	světovy	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	vojny	vojna	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 40
+# text = Za čto ne jesm sokol, začto ne lětajų?
+1	Za	za	ADP	_	_	2	case	_	_
+2	čto	čto	PRON	_	Case=Acc|PronType=Int	5	obl	_	_
+3	ne	ne	PART	_	Polarity=Neg	5	advmod	_	_
+4	jesm	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	sokol	sokol	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	začto	začto	ADV	_	PronType=Rel	9	advmod	_	_
+8	ne	ne	PART	_	Polarity=Neg	9	advmod	_	_
+9	lětajų	lětati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	SpaceAfter=No
+10	?	?	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 41
+# text = Russky jezyk trěba trudno učiti se aby jemu razuměti na urovnjah B i C.
+1	Russky	russky	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	jezyk	jezyk	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	5	obj	_	_
+3	trěba	trěba	ADV	_	_	0	root	_	_
+4	trudno	trudno	ADV	_	Degree=Pos	5	advmod	_	_
+5	učiti	učiti	VERB	_	Aspect=Imp|VerbForm=Inf	3	csubj	_	_
+6	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
+7	aby	aby	SCONJ	_	_	9	mark	_	_
+8	jemu	on	PRON	_	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	iobj	_	_
+9	razuměti	razuměti	VERB	_	Aspect=Imp|VerbForm=Inf	3	advcl	_	_
+10	na	na	ADP	_	_	11	case	_	_
+11	urovnjah	uravenj	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	9	obl	_	_
+12	B	B	PROPN	_	Case=Nom	11	appos	_	Guess=Yes
+13	i	i	CCONJ	_	_	9	cc	_	_
+14	C	C	PROPN	_	Case=Nom	9	obj	_	SpaceAfter=No|Guess=Yes
+15	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 42
+# text = Propaganda je razprostranjenje faktov, informacije (časom ložnoj ) dlja obrazovanja potrěbnogo spoločnogo mněnja i manipulacije družstvom .
+1	Propaganda	propaganda	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	je	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	razprostranjenje	razprostranjenje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	0	root	_	_
+4	faktov	fakt	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	informacije	informacija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	3	obj	_	_
+7	(	(	PUNCT	_	_	9	punct	_	SpaceAfter=No
+8	časom	časom	ADV	_	_	9	advmod	_	_
+9	ložnoj	ložny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	3	obl	_	_
+10	)	)	PUNCT	_	_	9	punct	_	_
+11	dlja	dlja	ADP	_	_	12	case	_	_
+12	obrazovanja	obrazovanje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	3	obl	_	_
+13	potrěbnogo	potrěbny	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+14	spoločnogo	spoločny	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+15	mněnja	mněnje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	12	nmod	_	_
+16	i	i	CCONJ	_	_	17	cc	_	_
+17	manipulacije	manipulacija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	12	conj	_	_
+18	družstvom	družstvo	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	3	obl	_	_
+19	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 43
+# text = Pamętajų kaka byla bitva o sědališča na svaťbě!
+1	Pamętajų	pametati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	kaka	kaky	DET	_	Case=Nom|Gender=Fem|Number=Sing|PronType=Int	1	nsubj	_	_
+3	byla	byti	AUX	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	1	aux	_	_
+4	bitva	bitva	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	1	obj	_	_
+5	o	o	ADP	_	_	6	case	_	_
+6	sědališča	sědališče	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	1	obl	_	_
+7	na	na	ADP	_	_	8	case	_	_
+8	svaťbě	svatba	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	!	!	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 44
+# text = Jego učenje vračaje odlomkam razbitogo člověka jego dragocěnnu dušu, ktora ne jest vezana do zemskoj težkosti.
+1	Jego	on	DET	_	Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	učenje	učenje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	vračaje	vračati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	odlomkam	odlomok	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Plur	3	iobj	_	_
+5	razbitogo	razbity	ADJ	_	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	člověka	člověk	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	3	obj	_	_
+7	jego	on	DET	_	Person=3|Poss=Yes|PronType=Prs	9	det	_	_
+8	dragocěnnu	dragocěnny	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	dušu	duša	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	14	punct	_	_
+11	ktora	ktory	DET	_	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	14	nsubj	_	_
+12	ne	ne	PART	_	Polarity=Neg	14	advmod	_	_
+13	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+14	vezana	vezati	ADJ	_	Aspect=Imp|Case=Nom|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	9	acl:relcl	_	_
+15	do	do	ADP	_	_	17	case	_	_
+16	zemskoj	zemsky	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	težkosti	težkost	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	14	obl	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 45
+# text = I skazal Satana: «Vozmi potvrdženje, sědaj i piši petdeset».
+1	I	i	CCONJ	_	_	2	cc	_	_
+2	skazal	skazati	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	Satana	Satan	PROPN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No|Guess=Yes
+4	:	:	PUNCT	_	_	6	punct	_	_
+5	«	«	PUNCT	_	_	6	punct	_	SpaceAfter=No
+6	Vozmi	vzeti	VERB	_	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	2	ccomp	_	_
+7	potvrdženje	potvrdženje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	6	obj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	sědaj	sědati	VERB	_	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	6	conj	_	_
+10	i	i	CCONJ	_	_	11	cc	_	_
+11	piši	pisati	VERB	_	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	6	conj	_	_
+12	petdeset	petdeset	NUM	_	Case=Acc|NumType=Card	11	obj	_	SpaceAfter=No
+13	»	»	PUNCT	_	_	6	punct	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 46
+# text = On narodil se v maloj vsi Klušino .
+1	On	on	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	narodil	naroditi	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+4	v	v	ADP	_	_	6	case	_	_
+5	maloj	maly	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	vsi	ves	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	2	obl	_	_
+7	Klušino	Klušino	PROPN	_	Case=Nom	6	appos	_	Guess=Yes
+8	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 47
+# text = Moderny Aeroport Praga-Ruzine jest upotrěbjanym mnogymi avialinijami, napriklad Češske Avialinije.
+1	Moderny	moderny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	Aeroport	aeroport	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	Praga-Ruzine	Praga-Ruzine	PROPN	_	_	2	appos	_	Guess=Yes
+4	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	upotrěbjanym	upotrěbjati	ADJ	_	Aspect=Imp|Case=Ins|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	mnogymi	mnogy	DET	_	Case=Ins|Gender=Fem|Number=Plur|PronType=Ind	7	det	_	_
+7	avialinijami	avialinija	NOUN	_	Case=Ins|Gender=Fem|Number=Plur	5	obl	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	5	punct	_	_
+9	napriklad	napriklad	ADV	_	_	10	advmod	_	_
+10	Češske	češsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Plur	11	amod	_	_
+11	Avialinije	avialinija	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	5	obj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 48
+# text = Iz korenjev tutyh čislovnikov možno jest tvoriti glagoly: podvojiti , raztrojiti i t.d.
+1	Iz	iz	ADP	_	_	2	case	_	_
+2	korenjev	korenj	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	7	obl	_	_
+3	tutyh	tutoj	DET	_	Case=Gen|Gender=Masc|Number=Plur|PronType=Dem	4	det	_	_
+4	čislovnikov	čislovnik	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	2	nmod	_	_
+5	možno	možno	ADV	_	Degree=Pos	0	root	_	_
+6	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+7	tvoriti	tvoriti	VERB	_	Aspect=Imp|VerbForm=Inf	5	csubj	_	_
+8	glagoly	glagol	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	7	obj	_	SpaceAfter=No
+9	:	:	PUNCT	_	_	5	punct	_	_
+10	podvojiti	podvojiti	VERB	_	Aspect=Imp|VerbForm=Inf	5	csubj	_	_
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	raztrojiti	raztrojiti	VERB	_	Aspect=Perf|VerbForm=Inf	7	conj	_	_
+13	i	i	CCONJ	_	_	5	cc	_	_
+14	t	t	X	_	_	12	obl	_	SpaceAfter=No|Guess=Yes
+15	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No
+16	d	d	X	_	_	12	obl	_	SpaceAfter=No|Guess=Yes
+17	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 49
+# text = I vsih jih vzgledah i slovah.
+1	I	i	CCONJ	_	_	4	cc	_	_
+2	vsih	ves	DET	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur|PronType=Tot	3	det	_	_
+3	jih	on	DET	_	Person=3|Poss=Yes|PronType=Prs	4	obl	_	_
+4	vzgledah	vzgledati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	Guess=Yes
+5	i	i	CCONJ	_	_	4	cc	_	_
+6	slovah	slovo	NOUN	_	Case=Loc|Gender=Neut|Number=Plur	4	obl	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 50
+# text = Člověk rěšil osvoboditi sę od svojego kota i izkydnųti go iz doma.
+1	Člověk	člověk	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	rěšil	rěšiti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	osvoboditi	osvoboditi	VERB	_	Aspect=Perf|VerbForm=Inf	2	xcomp	_	_
+4	sę	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+5	od	od	ADP	_	_	7	case	_	_
+6	svojego	svoj	DET	_	Case=Gen|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	_
+7	kota	kot	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	3	obl	_	_
+8	i	i	CCONJ	_	_	9	cc	_	_
+9	izkydnųti	izkydnuti	VERB	_	Aspect=Perf|VerbForm=Inf	3	conj	_	_
+10	go	on	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+11	iz	iz	ADP	_	_	12	case	_	_
+12	doma	dom	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 51
+# text = Jedin jest dlja vladca mraka na črnomu tronu v krajinê Mordor gde legut tênje.
+1	Jedin	jedin	NUM	_	Case=Nom|Gender=Masc|Number=Sing|NumType=Card	4	nsubj	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	dlja	dlja	ADP	_	_	4	case	_	_
+4	vladca	vladec	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Sing	0	root	_	_
+5	mraka	mrak	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	4	nmod	_	_
+6	na	na	ADP	_	_	8	case	_	_
+7	črnomu	črny	ADJ	_	Case=Dat|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	tronu	tron	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	4	nmod	_	_
+9	v	v	ADP	_	_	10	case	_	_
+10	krajinê	krajina	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	8	nmod	_	_
+11	Mordor	Mordor	PROPN	_	Case=Nom	10	appos	_	Guess=Yes
+12	gde	kde	ADV	_	PronType=Rel	13	advmod	_	_
+13	legut	legti	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	_
+14	tênje	těnj	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	13	obj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 52
+# text = Za čto sę ne směješ, syne?
+1	Za	za	ADP	_	_	2	case	_	_
+2	čto	čto	PRON	_	Case=Acc|PronType=Int	5	obl	_	_
+3	sę	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
+4	ne	ne	PART	_	Polarity=Neg	5	advmod	_	_
+5	směješ	smějati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	syne	syn	NOUN	_	Animacy=Anim|Case=Voc|Gender=Masc|Number=Sing	5	vocative	_	SpaceAfter=No
+8	?	?	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 53
+# text = Orloj jest instalovany do novogo vysokogo zdanja v modernoj časti Šindžuku grada Tokjo.
+1	Orloj	Orloj	PROPN	_	Case=Nom	3	nsubj	_	Guess=Yes
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	instalovany	instalovati	ADJ	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	do	do	ADP	_	_	7	case	_	_
+5	novogo	novy	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+6	vysokogo	vysoky	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	zdanja	zdanje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	3	obl	_	Guess=Yes
+8	v	v	ADP	_	_	10	case	_	_
+9	modernoj	moderny	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	časti	čest	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	7	nmod	_	_
+11	Šindžuku	Šindžuku	PROPN	_	_	10	appos	_	Guess=Yes
+12	grada	grad	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	_
+13	Tokjo	Tokjo	PROPN	_	Case=Nom	10	appos	_	SpaceAfter=No|Guess=Yes
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 54
+# text = Rota ili kompanija ( ang.: company ) jest vojenna jedinica , ktora skladaje se iz několikyh vozvodov .
+1	Rota	roty	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	12	nsubj	_	Guess=Yes
+2	ili	ili	CCONJ	_	_	12	cc	_	_
+3	kompanija	kompanija	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	12	obj	_	_
+4	(	(	PUNCT	_	_	5	punct	_	_
+5	ang	anglijsky	ADJ	_	_	12	obl	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	12	punct	_	SpaceAfter=No
+7	:	:	PUNCT	_	_	12	punct	_	_
+8	company	company	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	12	dep	_	Guess=Yes
+9	)	)	PUNCT	_	_	5	punct	_	_
+10	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+11	vojenna	vojenny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	jedinica	jedinica	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	ktora	ktory	DET	_	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	15	nsubj	_	_
+15	skladaje	skladati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+16	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	15	expl:pv	_	_
+17	iz	iz	ADP	_	_	19	case	_	_
+18	několikyh	několiky	DET	_	Case=Gen|Gender=Masc|Number=Plur|PronType=Ind	19	det	_	Guess=Yes
+19	vozvodov	vozvod	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	15	obl	_	_
+20	.	.	PUNCT	_	_	12	punct	_	_
+
+# sent_id = 55
+# text = Městne seljani ohotno lěčili se u Aljony, ale meždu soboju šeptali se, da ne byvaje toj pomoči bez běsovščini.
+1	Městne	městny	ADJ	_	Animacy=Anim|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	2	amod	_	_
+2	seljani	seljan	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	4	nsubj	_	_
+3	ohotno	ohotno	ADV	_	Degree=Pos	4	advmod	_	_
+4	lěčili	lěčiti	VERB	_	Aspect=Imp|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+5	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+6	u	u	ADP	_	_	7	case	_	_
+7	Aljony	Aljony	PROPN	_	_	4	obl	_	SpaceAfter=No|Guess=Yes
+8	,	,	PUNCT	_	_	12	punct	_	_
+9	ale	ale	CCONJ	_	_	12	cc	_	_
+10	meždu	meždu	ADP	_	_	11	case	_	_
+11	soboju	sebe	PRON	_	Case=Ins|PronType=Prs|Reflex=Yes	12	obl	_	_
+12	šeptali	šeptati	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	4	conj	_	_
+13	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	12	expl:pv	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	_	_
+15	da	da	SCONJ	_	_	17	mark	_	_
+16	ne	ne	PART	_	Polarity=Neg	17	advmod	_	_
+17	byvaje	byvati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	ccomp	_	_
+18	toj	toj	DET	_	Case=Gen|Gender=Fem|Number=Sing|PronType=Dem	19	det	_	_
+19	pomoči	pomoč	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	17	obj	_	_
+20	bez	bez	ADP	_	_	17	dep	_	_
+21	běsovščini	běsovščiniti	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	conj	_	SpaceAfter=No|Guess=Yes
+22	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 56
+# text = A Komi byli polno bezpismenni, znajuči samo proste mětky-pasy.
+1	A	a	CCONJ	_	_	5	cc	_	_
+2	Komi	koma	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	5	nsubj	_	_
+3	byli	byti	AUX	_	Aspect=Imp|Number=Plur|Tense=Past|VerbForm=Part	5	cop	_	_
+4	polno	polno	ADV	_	Degree=Pos	5	advmod	_	_
+5	bezpismenni	bezpismenny	ADJ	_	Animacy=Anim|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No|Guess=Yes
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	znajuči	znati	ADJ	_	Animacy=Anim|Aspect=Imp|Case=Nom|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	5	conj	_	_
+8	samo	samo	PART	_	_	5	advmod	_	_
+9	proste	prosty	ADJ	_	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	10	amod	_	_
+10	mětky-pasy	mětky-pas	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	5	obj	_	SpaceAfter=No|Guess=Yes
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 57
+# text = Potom pročitaje pokazanje iz knigy napisano medžuslovjansky, i bude odpovědati, či razuměl ili nerazuměl.
+1	Potom	potom	ADV	_	_	2	advmod	_	_
+2	pročitaje	pročitati	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	pokazanje	pokazanje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	2	obj	_	_
+4	iz	iz	ADP	_	_	5	case	_	_
+5	knigy	kniga	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	2	obl	_	_
+6	napisano	napisati	ADJ	_	Aspect=Perf|Case=Acc|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	7	amod	_	_
+7	medžuslovjansky	medžuslovjansky	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	_	_
+9	i	i	CCONJ	_	_	11	cc	_	_
+10	bude	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	11	aux	_	_
+11	odpovědati	odpovědati	VERB	_	Aspect=Imp|VerbForm=Inf	2	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	či	či	SCONJ	_	_	14	mark	_	_
+14	razuměl	razuměti	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	11	advcl	_	_
+15	ili	ili	CCONJ	_	_	16	cc	_	_
+16	nerazuměl	nerazuměti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	conj	_	SpaceAfter=No|Guess=Yes
+17	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 58
+# text = Kusturica tiho izbegl iskati novo mesto za poseljenje, ale ješče tutdenj je možno stresti jego na ulicah Mećavnika.
+1	Kusturica	kusturica	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	Guess=Yes
+2	tiho	tiho	ADV	_	Degree=Pos	3	advmod	_	_
+3	izbegl	izběgti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+4	iskati	iskati	VERB	_	Aspect=Imp|VerbForm=Inf	3	xcomp	_	_
+5	novo	novy	ADJ	_	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	mesto	město	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	4	obj	_	_
+7	za	za	ADP	_	_	8	case	_	_
+8	poseljenje	poseljenje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	4	obl	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	14	punct	_	_
+10	ale	ale	CCONJ	_	_	14	cc	_	_
+11	ješče	ješče	PART	_	_	15	advmod	_	_
+12	tutdenj	tutdenj	ADV	_	_	15	advmod	_	_
+13	je	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+14	možno	možno	ADV	_	Degree=Pos	3	conj	_	_
+15	stresti	strěsti	VERB	_	Aspect=Perf|VerbForm=Inf	14	csubj	_	_
+16	jego	on	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	obj	_	_
+17	na	na	ADP	_	_	18	case	_	_
+18	ulicah	ulica	NOUN	_	Case=Loc|Gender=Fem|Number=Plur	15	obl	_	_
+19	Mećavnika	Mečavnik	PROPN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	18	appos	_	SpaceAfter=No|Guess=Yes
+20	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 59
+# text = Napriklad, kak izgovarjati "bobŕji"?
+1	Napriklad	napriklad	ADV	_	_	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	kak	kak	ADV	_	PronType=Int	4	advmod	_	_
+4	izgovarjati	izgovarjati	VERB	_	Aspect=Imp|VerbForm=Inf	0	root	_	_
+5	"	"	PUNCT	_	_	6	punct	_	SpaceAfter=No
+6	bobŕji	bobrji	ADJ	_	Animacy=Anim|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	4	obj	_	SpaceAfter=No
+7	"	"	PUNCT	_	_	6	punct	_	SpaceAfter=No
+8	?	?	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 60
+# text = Mala ptička priletaje v sad i sede pod drevo.
+1	Mala	maly	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	ptička	ptička	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	priletaje	prilětati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	v	v	ADP	_	_	5	case	_	_
+5	sad	sad	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	3	obl	_	_
+6	i	i	CCONJ	_	_	3	cc	_	_
+7	sede	sědy	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	3	obj	_	_
+8	pod	pod	ADP	_	_	9	case	_	_
+9	drevo	drěvo	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	3	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 61
+# text = Ne iměla mnogo oruženja protiv aeroplanom i tankom.
+1	Ne	ne	PART	_	Polarity=Neg	2	advmod	_	_
+2	iměla	iměti	VERB	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	mnogo	mnogo	ADV	_	_	2	advmod	_	_
+4	oruženja	oruženje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	2	obj	_	_
+5	protiv	protiv	ADP	_	_	6	case	_	_
+6	aeroplanom	aeroplan	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	4	nmod	_	_
+7	i	i	CCONJ	_	_	8	cc	_	_
+8	tankom	tank	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	6	conj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 62
+# text = Homo-svęzky sųt uže dozvoljene od 2001, ale doprva nyně uråvnili je so svaťbojų.
+1	Homo-svęzky	homo-svezka	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	4	nsubj	_	Guess=Yes
+2	sųt	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	uže	uže	PART	_	_	4	advmod	_	_
+4	dozvoljene	dozvoljeny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Plur	0	root	_	_
+5	od	od	ADP	_	_	6	case	_	_
+6	2001	2001	NUM	_	NumType=Card	4	obl	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	11	punct	_	_
+8	ale	ale	CCONJ	_	_	11	cc	_	_
+9	doprva	doprva	ADV	_	_	11	advmod	_	_
+10	nyně	nyně	ADV	_	_	11	advmod	_	_
+11	uråvnili	uravniti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	4	conj	_	_
+12	je	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux	_	_
+13	so	so	ADP	_	_	14	case	_	_
+14	svaťbojų	svatba	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	11	obl	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 63
+# text = Zakon jest normativny akt državě ktory po točno naznačenom postupku prinosi zakonodateljny organ, najčestěje sjem (parlament).
+1	Zakon	zakon	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	nsubj	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux	_	_
+3	normativny	normativny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	Guess=Yes
+4	akt	akt	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	obj	_	_
+5	državě	država	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	11	iobj	_	_
+6	ktory	ktory	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	11	dep	_	_
+7	po	po	ADP	_	_	10	case	_	_
+8	točno	točno	ADV	_	Degree=Pos	9	advmod	_	_
+9	naznačenom	naznačeny	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	postupku	postupka	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	11	obl	_	_
+11	prinosi	prinositi	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+12	zakonodateljny	zakonodateljny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	organ	organ	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	11	punct	_	_
+15	najčestěje	najčestěje	ADV	_	_	11	advmod	_	_
+16	sjem	sjem	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	dep	_	_
+17	(	(	PUNCT	_	_	18	punct	_	SpaceAfter=No
+18	parlament	parlament	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	11	dep	_	SpaceAfter=No
+19	)	)	PUNCT	_	_	18	punct	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	11	punct	_	_
+
+# sent_id = 64
+# text = Razom s dolnolužičskym jezykom naleži do podgrupy lužičskyh jezykov zapadnoslovjanskyh .
+1	Razom	razom	ADV	_	_	5	advmod	_	_
+2	s	s	ADP	_	_	4	case	_	_
+3	dolnolužičskym	dolnolužičsky	ADJ	_	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	jezykom	jezyk	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	5	obl	_	_
+5	naleži	naležati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	do	do	ADP	_	_	7	case	_	_
+7	podgrupy	podgrupa	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	5	obl	_	_
+8	lužičskyh	lužičsky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	9	amod	_	_
+9	jezykov	jezyk	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	7	nmod	_	_
+10	zapadnoslovjanskyh	zapadnoslovjansky	ADJ	_	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	5	obj	_	_
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 65
+# text = Hoti nyně nikto uže ne vidi v volapüku serioznogo kandidata na medžunarodny pomočny jezyk, jezyk nemnožko se oživil blagodareči internetu.
+1	Hoti	hoti	SCONJ	_	_	6	mark	_	_
+2	nyně	nyně	ADV	_	_	6	advmod	_	_
+3	nikto	nikto	PRON	_	Case=Nom|PronType=Neg	6	nsubj	_	_
+4	uže	uže	PART	_	_	6	advmod	_	_
+5	ne	ne	PART	_	Polarity=Neg	6	advmod	_	_
+6	vidi	viděti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	advcl	_	_
+7	v	v	ADP	_	_	8	case	_	_
+8	volapüku	volapuk	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+9	serioznogo	seriozny	ADJ	_	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	kandidata	kandidat	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	6	obj	_	_
+11	na	na	ADP	_	_	14	case	_	_
+12	medžunarodny	medžunarodny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+13	pomočny	pomočny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	jezyk	jezyk	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	19	punct	_	_
+16	jezyk	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	19	nsubj	_	_
+17	nemnožko	nemnožko	ADV	_	_	19	advmod	_	_
+18	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	19	expl:pv	_	_
+19	oživil	oživiti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+20	blagodareči	blagodariti	ADJ	_	Animacy=Inan|Aspect=Imp|Case=Acc|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	19	obj	_	_
+21	internetu	internet	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	19	iobj	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	19	punct	_	_
+
+# sent_id = 66
+# text = Ona izčezaje v doslovnom prěvodu na russky jezyk .
+1	Ona	on	PRON	_	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	izčezaje	izčezati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	v	v	ADP	_	_	5	case	_	_
+4	doslovnom	doslovny	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	prěvodu	prěvod	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	2	obl	_	_
+6	na	na	ADP	_	_	8	case	_	_
+7	russky	russky	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	jezyk	jezyk	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	5	nmod	_	_
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 67
+# text = Zato jest to važno sdělati planovanje prěd jezdoju i putovanjami.
+1	Zato	zato	SCONJ	_	_	5	mark	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	_
+3	to	toj	DET	_	Case=Acc|Gender=Neut|Number=Sing|PronType=Dem	5	obj	_	_
+4	važno	važno	ADV	_	Degree=Pos	5	advmod	_	_
+5	sdělati	sdělati	VERB	_	Aspect=Perf|VerbForm=Inf	0	root	_	_
+6	planovanje	planovanje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	5	obl	_	_
+7	prěd	prěd	ADP	_	_	8	case	_	_
+8	jezdoju	jezda	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	5	obl	_	_
+9	i	i	CCONJ	_	_	10	cc	_	_
+10	putovanjami	putovanje	NOUN	_	Case=Ins|Gender=Neut|Number=Plur	8	conj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 68
+# text = Uspěh festivala tvori možnost razširjenja tutogo modela i tradicije do drugyh slovjanskyh krajin, najmě v sorabotě s Forumom slovjanskyh kultur.
+1	Uspěh	uspěh	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	festivala	festival	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	1	nmod	_	_
+3	tvori	tvoriti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	možnost	možnost	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	3	obj	_	_
+5	razširjenja	razširjenje	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	3	obl	_	_
+6	tutogo	tutoj	DET	_	Case=Gen|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	_
+7	modela	model	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	5	nmod	_	_
+8	i	i	CCONJ	_	_	3	cc	_	_
+9	tradicije	tradicija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	3	obl	_	_
+10	do	do	ADP	_	_	13	case	_	_
+11	drugyh	drugy	ADJ	_	Case=Gen|Gender=Fem|Number=Plur|NumType=Ord	13	amod	_	_
+12	slovjanskyh	slovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Plur	13	amod	_	_
+13	krajin	krajina	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	3	punct	_	_
+15	najmě	najmě	ADV	_	_	3	advmod	_	_
+16	v	v	ADP	_	_	17	case	_	_
+17	sorabotě	surabota	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	3	obl	_	_
+18	s	s	ADP	_	_	19	case	_	_
+19	Forumom	forum	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	17	nmod	_	_
+20	slovjanskyh	slovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Plur	21	amod	_	_
+21	kultur	kultura	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 69
+# text = To jest najbolje masovy trolejbus v světu.
+1	To	toj	DET	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	nsubj	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	najbolje	najbolje	ADV	_	_	4	advmod	_	_
+4	masovy	masovy	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	trolejbus	trolejbus	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+6	v	v	ADP	_	_	7	case	_	_
+7	světu	svět	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 70
+# text = Sbornik:Lva so kavojų svęzky - M.
+1	Sbornik	sbornik	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+2	:	:	PUNCT	_	_	1	punct	_	SpaceAfter=No
+3	Lva	lev	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	1	obj	_	_
+4	so	so	ADP	_	_	5	case	_	_
+5	kavojų	kava	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	1	nmod	_	_
+6	svęzky	svezok	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	1	nsubj	_	_
+7	-	-	PUNCT	_	_	1	punct	_	_
+8	M	M	PROPN	_	Case=Nom	1	dep	_	SpaceAfter=No|Guess=Yes
+9	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 71
+# text = Na nebě zasvetila zvězda, ktoroj imena nikto uže ne može pamętati.
+1	Na	na	ADP	_	_	2	case	_	_
+2	nebě	neba	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	3	obl	_	Guess=Yes
+3	zasvetila	zasvětiti	VERB	_	Aspect=Perf|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+4	zvězda	zvězda	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	11	punct	_	_
+6	ktoroj	ktory	DET	_	Case=Gen|Gender=Fem|Number=Sing|PronType=Rel	11	det	_	_
+7	imena	ime	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	11	obl	_	_
+8	nikto	nikto	PRON	_	Case=Nom|PronType=Neg	11	nsubj	_	_
+9	uže	uže	PART	_	_	11	advmod	_	_
+10	ne	ne	PART	_	Polarity=Neg	11	advmod	_	_
+11	može	mogti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+12	pamętati	pametati	VERB	_	Aspect=Imp|VerbForm=Inf	11	xcomp	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 72
+# text = Vtoro, naznačiti něktory nabor pasov, ktory bude sostavjati alfabet.
+1	Vtoro	vtoro	ADV	_	Degree=Pos	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	naznačiti	naznačiti	VERB	_	Aspect=Perf|VerbForm=Inf	0	root	_	_
+4	něktory	něktory	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	nabor	nabor	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	3	obj	_	_
+6	pasov	pas	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	5	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	ktory	ktory	DET	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|PronType=Rel	10	obj	_	_
+9	bude	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	10	aux	_	_
+10	sostavjati	sostavjati	VERB	_	Aspect=Imp|VerbForm=Inf	6	acl:relcl	_	_
+11	alfabet	alfabet	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 73
+# text = Vse sorečnosti sut samo logičny rezultat našego projekta i projekta Slovio po pričině osnovanija na rovnyh slovjanskyh iztočnikah.
+1	Vse	ves	DET	_	Case=Nom|Gender=Fem|Number=Plur|PronType=Tot	2	det	_	_
+2	sorečnosti	sorečnost	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	6	nsubj	_	Guess=Yes
+3	sut	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+4	samo	samo	PART	_	_	6	advmod	_	_
+5	logičny	logičny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	rezultat	rezultat	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+7	našego	naš	DET	_	Case=Gen|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	det	_	_
+8	projekta	projekt	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	nmod	_	_
+9	i	i	CCONJ	_	_	6	cc	_	_
+10	projekta	projekt	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	obj	_	_
+11	Slovio	Slovio	PROPN	_	Case=Nom	10	appos	_	Guess=Yes
+12	po	po	ADP	_	_	14	case	_	MWE=po_pričině|MWEPOS=prep.
+13	pričině	pričina	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	12	fixed	_	_
+14	osnovanija	osnovanija	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	10	nmod	_	Guess=Yes
+15	na	na	ADP	_	_	18	case	_	_
+16	rovnyh	ravny	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Plur	18	amod	_	_
+17	slovjanskyh	slovjansky	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Plur	18	amod	_	_
+18	iztočnikah	iztočnik	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	14	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 74
+# text = Ili prosto ona ljubila, čto on je tako bogaty i vsegda daril jej dråge podarky.
+1	Ili	ili	CCONJ	_	_	4	cc	_	_
+2	prosto	prosto	ADV	_	Degree=Pos	4	advmod	_	_
+3	ona	on	PRON	_	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+4	ljubila	ljubiti	VERB	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	10	punct	_	_
+6	čto	čto	PRON	_	Case=Nom|PronType=Rel	10	nsubj	_	_
+7	on	on	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	obj	_	_
+8	je	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+9	tako	tako	ADV	_	_	10	advmod	_	_
+10	bogaty	bogaty	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	acl:relcl	_	_
+11	i	i	CCONJ	_	_	13	cc	_	_
+12	vsegda	vsegda	ADV	_	_	13	advmod	_	_
+13	daril	dariti	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	conj	_	_
+14	jej	on	DET	_	Person=3|Poss=Yes|PronType=Prs	16	det	_	_
+15	dråge	dragy	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	16	amod	_	_
+16	podarky	podarok	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	13	obj	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 75
+# text = Oblozka "Gramatičnogo izkazańja" Križaniča.
+1	Oblozka	obložka	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
+2	"	"	PUNCT	_	_	4	punct	_	SpaceAfter=No
+3	Gramatičnogo	gramatičny	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	izkazańja	izkazanje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	1	obl	_	SpaceAfter=No
+5	"	"	PUNCT	_	_	4	punct	_	_
+6	Križaniča	Križaniča	PROPN	_	_	1	nmod	_	SpaceAfter=No|Guess=Yes
+7	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 76
+# text = Međuslovjansky język može pisati sę latinicejų i kirilicejų.
+1	Međuslovjansky	medžuslovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	język	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	može	mogti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	pisati	pisati	VERB	_	Aspect=Imp|VerbForm=Inf	3	xcomp	_	_
+5	sę	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+6	latinicejų	latinica	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	4	obl	_	_
+7	i	i	CCONJ	_	_	8	cc	_	_
+8	kirilicejų	kirilica	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 77
+# text = Hoti ob Aljoně Arzamasskoj izvěstno je malo, o tutoj ženě napisane sut romany, poemy i teatralne igry.
+1	Hoti	hoti	SCONJ	_	_	6	mark	_	_
+2	ob	Ob	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	6	nsubj	_	_
+3	Aljoně	Aljoně	PROPN	_	Case=Nom	2	flat	_	Guess=Yes
+4	Arzamasskoj	Arzamasskoj	PROPN	_	Case=Nom	2	flat	_	Guess=Yes
+5	izvěstno	izvěstno	ADV	_	Degree=Pos	6	advmod	_	_
+6	je	byti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	advcl	_	_
+7	malo	malo	ADV	_	_	6	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	14	punct	_	_
+9	o	o	ADP	_	_	11	case	_	_
+10	tutoj	tutoj	DET	_	Case=Loc|Gender=Fem|Number=Sing|PronType=Dem	11	det	_	_
+11	ženě	žena	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	14	obl	_	_
+12	napisane	napisati	ADJ	_	Aspect=Perf|Case=Nom|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	14	nsubj	_	_
+13	sut	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+14	romany	roman	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	poemy	poema	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	14	conj	_	_
+17	i	i	CCONJ	_	_	19	cc	_	_
+18	teatralne	teatralny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Plur	19	amod	_	_
+19	igry	igra	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	14	conj	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	14	punct	_	_
+
+# sent_id = 78
+# text = Može byti, temno rudy.
+1	Može	mogti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	byti	byti	AUX	_	Aspect=Imp|VerbForm=Inf	1	aux	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	temno	temno	ADV	_	Degree=Pos	1	advmod	_	_
+5	rudy	ruda	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	1	nsubj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 79
+# text = Rosijsky prezident Vladimir Putin potvŕdil svojim podpisom rosijsko vključeňje Kryma.
+1	Rosijsky	rosijsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	prezident	prezident	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	Vladimir	Vladimir	PROPN	_	Case=Nom	2	appos	_	Guess=Yes
+4	Putin	Putin	PROPN	_	Case=Nom	3	flat	_	Guess=Yes
+5	potvŕdil	potvrditi	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	svojim	svoj	DET	_	Case=Ins|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	_
+7	podpisom	podpis	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	5	obl	_	_
+8	rosijsko	rosijsky	ADJ	_	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	vključeňje	vključeňje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	5	obj	_	Guess=Yes
+10	Kryma	Krym	PROPN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 80
+# text = To činiše črvena, eh.
+1	To	toj	DET	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	2	nsubj	_	_
+2	činiše	činiti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	črvena	črveny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	2	punct	_	_
+5	eh	eho	NOUN	_	Case=Gen|Gender=Neut|Number=Plur	2	obl	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 81
+# text = Utrom medsestra prinosi kavu s mlekom i počinaje zalivati ju v jegov anus.
+1	Utrom	utrom	ADV	_	_	3	advmod	_	_
+2	medsestra	medsestra	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	prinosi	prinositi	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	kavu	kava	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	3	obj	_	_
+5	s	s	ADP	_	_	6	case	_	_
+6	mlekom	mlěko	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	3	obl	_	_
+7	i	i	CCONJ	_	_	8	cc	_	_
+8	počinaje	počinati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+9	zalivati	zalivati	VERB	_	Aspect=Imp|VerbForm=Inf	8	xcomp	_	Guess=Yes
+10	ju	on	PRON	_	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+11	v	v	ADP	_	_	13	case	_	_
+12	jegov	jegov	DET	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	13	det	_	_
+13	anus	anus	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 82
+# text = Po tutoj pričině mysli se, že my jesmo primitivni.
+1	Po	po	ADP	_	_	3	case	_	_
+2	tutoj	tutoj	DET	_	Case=Loc|Gender=Fem|Number=Sing|PronType=Dem	3	det	_	_
+3	pričině	pričina	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	4	obl	_	_
+4	mysli	mysliti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	4	expl:pv	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	že	že	SCONJ	_	_	10	mark	_	_
+8	my	my	PRON	_	Case=Nom|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	_
+9	jesmo	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	10	cop	_	_
+10	primitivni	primitivny	ADJ	_	Animacy=Anim|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	4	ccomp	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 83
+# text = Ty bereš na sebe odgovornost za tyh, kogo jesi odomašnil.
+1	Ty	ty	PRON	_	Case=Nom|Number=Sing|Person=2|PronType=Prs	2	nsubj	_	_
+2	bereš	brati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	na	na	ADP	_	_	4	case	_	_
+4	sebe	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	2	obl	_	_
+5	odgovornost	odgovornost	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	2	obj	_	_
+6	za	za	ADP	_	_	7	case	_	_
+7	tyh	toj	DET	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur|PronType=Dem	2	obl	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	_	_
+9	kogo	kto	PRON	_	Case=Acc|PronType=Rel	11	obj	_	_
+10	jesi	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	11	aux	_	_
+11	odomašnil	odomašniti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	acl:relcl	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 84
+# text = Pověděli sųt mi - «ne uråzuměl si zadańje», odpověděl sòm jim - «ne uråzuměli ste život».
+1	Pověděli	pověděti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+2	sųt	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	aux	_	_
+3	mi	ja	PRON	_	Case=Dat|Number=Sing|Person=1|PronType=Prs	1	iobj	_	_
+4	-	-	PUNCT	_	_	7	punct	_	_
+5	«	«	PUNCT	_	_	7	punct	_	SpaceAfter=No
+6	ne	ne	PART	_	Polarity=Neg	7	advmod	_	_
+7	uråzuměl	urazuměti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	parataxis	_	Guess=Yes
+8	si	sebe	PRON	_	Case=Dat|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
+9	zadańje	zadanje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	7	obj	_	SpaceAfter=No
+10	»	»	PUNCT	_	_	7	punct	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	odpověděl	odpověděti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	conj	_	_
+13	sòm	so	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	12	obl	_	Guess=Yes
+14	jim	on	PRON	_	Case=Ins|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	obl	_	_
+15	-	-	PUNCT	_	_	18	punct	_	_
+16	«	«	PUNCT	_	_	18	punct	_	SpaceAfter=No
+17	ne	ne	PART	_	Polarity=Neg	18	advmod	_	_
+18	uråzuměli	urazuměti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	1	parataxis	_	Guess=Yes
+19	ste	ste	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	18	obj	_	Guess=Yes
+20	život	život	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	18	obl	_	SpaceAfter=No
+21	»	»	PUNCT	_	_	18	punct	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 85
+# text = Srbsky jest poznany jezyk menšinstva v Hrvatiji , Sěvernoj Makedoniji , Rumuniji , Madjariji , Slovakiji i Čehiji .
+1	Srbsky	srbsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	poznany	poznati	ADJ	_	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	amod	_	_
+4	jezyk	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+5	menšinstva	menšinstvo	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	4	obj	_	_
+6	v	v	ADP	_	_	7	case	_	_
+7	Hrvatiji	Hrvatija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	4	obl	_	_
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	Sěvernoj	sěverny	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	Makedoniji	Makedonija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	7	conj	_	_
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Rumuniji	Rumunija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	7	conj	_	_
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	Madjariji	Madjarija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	7	conj	_	_
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	Slovakiji	Slovakija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	7	conj	_	_
+17	i	i	CCONJ	_	_	18	cc	_	_
+18	Čehiji	Čehija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	7	conj	_	_
+19	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 86
+# text = Ulučšil vzajemno odnošenje Katoličskoj crkvy s Pravoslavnojų crkvjų, anglikanami, judaismom i islamom.
+1	Ulučšil	ulučšiti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+2	vzajemno	vzajemny	ADJ	_	Case=Acc|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	odnošenje	odnošenje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	1	obj	_	_
+4	Katoličskoj	katoličsky	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	crkvy	crkva	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	3	nmod	_	_
+6	s	s	ADP	_	_	8	case	_	_
+7	Pravoslavnojų	pravoslavny	ADJ	_	Case=Ins|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	crkvjų	crkv	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No|Guess=Yes
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	anglikanami	anglikan	NOUN	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Plur	8	conj	_	SpaceAfter=No|Guess=Yes
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	judaismom	judaismo	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	8	conj	_	Guess=Yes
+13	i	i	CCONJ	_	_	14	cc	_	_
+14	islamom	islam	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 87
+# text = Svety Kyrill (Konstantin Filozof) sotvoril Glagoljicu za hristijansku misiju na Veliku Moravu v g. 863.
+1	Svety	svety	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	Kyrill	Kyrill	PROPN	_	Case=Nom	7	nsubj	_	Guess=Yes
+3	(	(	PUNCT	_	_	4	punct	_	SpaceAfter=No
+4	Konstantin	Konstantina	PROPN	_	Case=Gen|Gender=Fem|Number=Plur	7	obj	_	Guess=Yes
+5	Filozof	filozof	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	7	dep	_	SpaceAfter=No
+6	)	)	PUNCT	_	_	4	punct	_	_
+7	sotvoril	sotvoriti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	Guess=Yes
+8	Glagoljicu	Glagoljica	PROPN	_	Case=Acc|Gender=Fem|Number=Sing	7	obl	_	Guess=Yes
+9	za	za	ADP	_	_	11	case	_	_
+10	hristijansku	hristijansky	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	misiju	misija	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	7	obl	_	_
+12	na	na	ADP	_	_	14	case	_	_
+13	Veliku	veliky	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	Moravu	Morava	PROPN	_	Case=Acc|Gender=Fem|Number=Sing	11	nmod	_	_
+15	v	v	ADP	_	_	16	case	_	_
+16	g	god	NOUN	_	_	7	obl	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	7	punct	_	_
+18	863	863	NUM	_	NumType=Card	7	obl	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 88
+# text = Tutoj sposob ja imenuju Južny.
+1	Tutoj	tutoj	DET	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	sposob	sposob	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	4	obj	_	_
+3	ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+4	imenuju	imenovati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	Južny	južny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 89
+# text = Tuta prezentacija byla takože publikovana kako naš članok v naučnom časopisu International Journal of Electronic Governance v godu 2019.
+1	Tuta	tutoj	DET	_	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	prezentacija	prezentacija	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	5	nsubj	_	_
+3	byla	byti	AUX	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	5	cop	_	_
+4	takože	takože	PART	_	_	5	advmod	_	_
+5	publikovana	publikovati	ADJ	_	Aspect=Imp|Case=Nom|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	kako	kako	SCONJ	_	_	5	mark	_	_
+7	naš	naš	DET	_	Case=Nom|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	det	_	_
+8	članok	članok	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	obj	_	_
+9	v	v	ADP	_	_	11	case	_	_
+10	naučnom	naučny	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	časopisu	časopis	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	_	_
+12	International	International	PROPN	_	Case=Nom	11	appos	_	Guess=Yes
+13	Journal	Journal	PROPN	_	Case=Nom	12	flat	_	Guess=Yes
+14	of	of	X	_	_	5	obl	_	Guess=Yes
+15	Electronic	Electronic	PROPN	_	Case=Nom	5	dep	_	Guess=Yes
+16	Governance	Governanec	PROPN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	15	flat	_	Guess=Yes
+17	v	v	ADP	_	_	18	case	_	_
+18	godu	god	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	_	_
+19	2019	2019	NUM	_	NumType=Card	5	obl	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 90
+# text = Zajedno so smrtju Uroša prišel konec Srbskogo kraljevstva.
+1	Zajedno	zajedno	ADV	_	_	5	advmod	_	_
+2	so	so	ADP	_	_	3	case	_	_
+3	smrtju	smrt	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	5	obl	_	_
+4	Uroša	Uroša	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	3	appos	_	Guess=Yes
+5	prišel	prijdti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	konec	konec	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	_
+7	Srbskogo	srbsky	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	kraljevstva	kraljevstvo	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 91
+# text = Čakavsko narěčje je sejčas vtiskano na izolovane hrvatske ostrovy i istransko poluostrov .
+1	Čakavsko	čakavsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	Guess=Yes
+2	narěčje	narěčje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	5	nsubj	_	_
+3	je	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	sejčas	sejčas	ADV	_	_	5	advmod	_	_
+5	vtiskano	vtiskati	ADJ	_	Aspect=Imp|Case=Nom|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	na	na	ADP	_	_	9	case	_	_
+7	izolovane	izolovany	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	9	amod	_	_
+8	hrvatske	hrvatsky	ADJ	_	Animacy=Inan|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	9	amod	_	_
+9	ostrovy	ostrov	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	5	obl	_	_
+10	i	i	CCONJ	_	_	11	cc	_	_
+11	istransko	istransko	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	9	conj	_	Guess=Yes
+12	poluostrov	poluostrov	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	obj	_	_
+13	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 92
+# text = Noćjų na ulicah sųt mnoge ljudi i sdavaje sę, že veś gråd ne spi.
+1	Noćjų	noč	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	4	obl	_	_
+2	na	na	ADP	_	_	3	case	_	_
+3	ulicah	ulica	NOUN	_	Case=Loc|Gender=Fem|Number=Plur	4	obl	_	_
+4	sųt	byti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	mnoge	mnogy	DET	_	Case=Nom|Gender=Fem|Number=Plur|PronType=Ind	6	det	_	_
+6	ljudi	ljudi	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	4	nsubj	_	_
+7	i	i	CCONJ	_	_	8	cc	_	_
+8	sdavaje	sdavati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+9	sę	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	8	expl:pv	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	15	punct	_	_
+11	že	že	SCONJ	_	_	15	mark	_	_
+12	veś	ves	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	13	det	_	_
+13	gråd	grad	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	15	nsubj	_	_
+14	ne	ne	PART	_	Polarity=Neg	15	advmod	_	_
+15	spi	spati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	ccomp	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 93
+# text = V 1955 roku v Strasbure byl sozdany Sovět Evropy .
+1	V	v	ADP	_	_	3	case	_	_
+2	1955	1955	NUM	_	NumType=Card	3	nummod	_	_
+3	roku	rok	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+4	v	v	ADP	_	_	5	case	_	_
+5	Strasbure	Strasbure	PROPN	_	_	3	nmod	_	Guess=Yes
+6	byl	byti	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+7	sozdany	sozdati	ADJ	_	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	amod	_	_
+8	Sovět	sovět	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+9	Evropy	Evropa	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	8	nmod	_	_
+10	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 94
+# text = Sodržaje naučne informacije o različnyh jezykah (gramatikě, slovnikov, naučnyh publikacij) od uvažimyh ekspertov v lingvistikě.
+1	Sodržaje	sodržati	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	naučne	naučny	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Plur	3	amod	_	_
+3	informacije	informacija	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	1	obj	_	_
+4	o	o	ADP	_	_	6	case	_	_
+5	različnyh	različny	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Plur	6	amod	_	_
+6	jezykah	jezyk	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	1	obl	_	_
+7	(	(	PUNCT	_	_	8	punct	_	SpaceAfter=No
+8	gramatikě	gramatika	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	1	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	1	punct	_	_
+10	slovnikov	slovnik	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	1	obl	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	naučnyh	naučny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Plur	13	amod	_	_
+13	publikacij	publikacija	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	10	conj	_	SpaceAfter=No
+14	)	)	PUNCT	_	_	8	punct	_	_
+15	od	od	ADP	_	_	17	case	_	_
+16	uvažimyh	uvažiti	ADJ	_	Aspect=Imp|Case=Gen|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	17	amod	_	Guess=Yes
+17	ekspertov	ekspert	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	1	obl	_	_
+18	v	v	ADP	_	_	19	case	_	_
+19	lingvistikě	lingvistika	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 95
+# text = Vo-pervyh, ja ne ljublju, kogda holodno.
+1	Vo-pervyh	Vo-pervyh	PROPN	_	Case=Nom	5	nsubj	_	SpaceAfter=No|Guess=Yes
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	1	conj	_	_
+4	ne	ne	PART	_	Polarity=Neg	5	advmod	_	_
+5	ljublju	ljubliti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|Guess=Yes
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	kogda	kogda	SCONJ	_	_	8	mark	_	_
+8	holodno	holodno	ADV	_	Degree=Pos	5	advcl	_	SpaceAfter=No|Guess=Yes
+9	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 96
+# text = Tutoj članok imaje prěvod iz članka «Ameryka Południowa» v Vikipediji na poljskom ( spis avtorov ; dozvoljeńje CC BY-SA 4.0 ) .
+1	Tutoj	tutoj	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	članok	članok	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	imaje	imati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	prěvod	prěvod	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	3	obj	_	_
+5	iz	iz	ADP	_	_	6	case	_	_
+6	članka	članok	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	3	obl	_	_
+7	«	«	PUNCT	_	_	8	punct	_	SpaceAfter=No
+8	Ameryka	Amerika	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	3	dep	_	_
+9	Południowa	Poludniowa	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	8	flat	_	SpaceAfter=No|Guess=Yes
+10	»	»	PUNCT	_	_	8	punct	_	_
+11	v	v	ADP	_	_	12	case	_	_
+12	Vikipediji	Vikipedija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	3	obl	_	_
+13	na	na	ADP	_	_	14	case	_	_
+14	poljskom	poljsky	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	3	obl	_	_
+15	(	(	PUNCT	_	_	16	punct	_	_
+16	spis	spis	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	dep	_	_
+17	avtorov	avtor	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	16	nmod	_	_
+18	;	;	PUNCT	_	_	19	punct	_	_
+19	dozvoljeńje	dozvoljenje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	3	conj	_	_
+20	CC	CC	PROPN	_	Case=Nom	19	appos	_	Guess=Yes
+21	BY-SA	BY-SA	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	20	flat	_	Guess=Yes
+22	4.0	4.0	NUM	_	NumType=Card	19	nmod	_	_
+23	)	)	PUNCT	_	_	16	punct	_	_
+24	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 97
+# text = Nad slovenskym selom Sittih velmi dolgo šli dožde.
+1	Nad	nad	ADP	_	_	3	case	_	_
+2	slovenskym	slovensky	ADJ	_	Case=Ins|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	selom	selo	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	7	obl	_	_
+4	Sittih	Sittih	PROPN	_	Case=Nom	3	appos	_	Guess=Yes
+5	velmi	velmi	ADV	_	_	7	advmod	_	_
+6	dolgo	dolgo	ADV	_	Degree=Pos	7	advmod	_	_
+7	šli	idti	VERB	_	Aspect=Imp|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+8	dožde	dožd	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	7	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 98
+# text = Ja (jesm) napisal piśmo perom(peresem).
+1	Ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	_
+2	(	(	PUNCT	_	_	3	punct	_	SpaceAfter=No
+3	jesm	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	aux	_	SpaceAfter=No
+4	)	)	PUNCT	_	_	3	punct	_	_
+5	napisal	napisati	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	9	conj	_	_
+6	piśmo	pismo	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	9	obj	_	_
+7	perom	pero	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	9	obl	_	SpaceAfter=No
+8	(	(	PUNCT	_	_	9	punct	_	SpaceAfter=No
+9	peresem	peresti	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|Guess=Yes
+10	)	)	PUNCT	_	_	9	punct	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	9	punct	_	_
+
+# sent_id = 99
+# text = Vy sami věrojetno često dostavajete take pytanja.
+1	Vy	vy	PRON	_	Case=Nom|Number=Plur|Person=2|PronType=Prs	5	nsubj	_	_
+2	sami	samy	ADJ	_	Animacy=Anim|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	3	amod	_	_
+3	věrojetno	věrojetno	ADV	_	Degree=Pos	5	obl	_	_
+4	često	često	ADV	_	Degree=Pos	5	advmod	_	_
+5	dostavajete	dostavati	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	take	taky	ADJ	_	Case=Acc|Degree=Pos|Gender=Neut|Number=Plur	7	amod	_	_
+7	pytanja	pytanje	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	5	obj	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 100
+# text = Šengensky prostor skladaje se iz 27 držav, vključajuči 3 člena, ktore ne sut čest Evropejskogo sojuza.
+1	Šengensky	šengensky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	Guess=Yes
+2	prostor	prostor	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	skladaje	skladati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+5	iz	iz	ADP	_	_	7	case	_	_
+6	27	27	NUM	_	NumType=Card	7	nummod	_	_
+7	držav	država	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	3	obl	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	3	punct	_	_
+9	vključajuči	vključati	VERB	_	Aspect=Imp|VerbForm=Conv	3	advcl	_	_
+10	3	3	NUM	_	NumType=Card	11	nummod	_	_
+11	člena	člen	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	16	punct	_	_
+13	ktore	ktory	DET	_	Case=Nom|Gender=Fem|Number=Plur|PronType=Rel	16	nsubj	_	_
+14	ne	ne	PART	_	Polarity=Neg	16	advmod	_	_
+15	sut	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
+16	čest	čest	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	11	acl:relcl	_	_
+17	Evropejskogo	evropejsky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+18	sojuza	sojuz	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 101
+# text = Sebeusmrtjenje ne jest ničto zlo ili nedobro.
+1	Sebeusmrtjenje	sebeusmrtjenje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	4	nsubj	_	Guess=Yes
+2	ne	ne	PART	_	Polarity=Neg	4	advmod	_	_
+3	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	ničto	ničto	PRON	_	Case=Nom|PronType=Neg	0	root	_	_
+5	zlo	zlo	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	4	obj	_	_
+6	ili	ili	CCONJ	_	_	4	cc	_	_
+7	nedobro	nedobro	ADV	_	Degree=Pos	4	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 102
+# text = Ja nadějaju se, že ...
+1	Ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	nadějaju	nadějati	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Guess=Yes
+3	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	2	expl:pv	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	že	že	SCONJ	_	_	2	ccomp	_	_
+6	...	...	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 103
+# text = Armija partizanov iměla v prvyh dnjah povstanja velikost 16 batalijonov infanterije i 8 oddělnyh rot.
+1	Armija	armija	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	partizanov	partizan	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	1	nmod	_	Guess=Yes
+3	iměla	iměti	VERB	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+4	v	v	ADP	_	_	6	case	_	_
+5	prvyh	prvy	ADJ	_	Case=Loc|Gender=Masc|Number=Plur|NumType=Ord	6	amod	_	_
+6	dnjah	denj	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	3	obl	_	_
+7	povstanja	povstanje	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	3	obj	_	_
+8	velikost	velikost	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	3	obl	_	_
+9	16	16	NUM	_	NumType=Card	10	nummod	_	_
+10	batalijonov	batalijon	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	8	nmod	_	Guess=Yes
+11	infanterije	infanterija	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	3	obl	_	Guess=Yes
+12	i	i	CCONJ	_	_	15	cc	_	_
+13	8	8	NUM	_	NumType=Card	15	nsubj	_	_
+14	oddělnyh	oddělny	ADJ	_	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	15	obj	_	_
+15	rot	ti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	SpaceAfter=No|Guess=Yes
+16	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 104
+# text = Tutyh pet argumentov dokazaje, že univerzalny medžuslovjansky jezyk v modernom vrěmeni ery komputerov, interneta i umětnoj inteligencije imaje dobru šancu.
+1	Tutyh	tutoj	DET	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur|PronType=Dem	4	obj	_	_
+2	pet	pet	NUM	_	Case=Acc|NumType=Card	3	nummod	_	_
+3	argumentov	argument	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	4	obl	_	_
+4	dokazaje	dokazati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|Guess=Yes
+5	,	,	PUNCT	_	_	9	punct	_	_
+6	že	že	SCONJ	_	_	9	mark	_	_
+7	univerzalny	univerzalny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	Guess=Yes
+8	medžuslovjansky	medžuslovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	jezyk	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	ccomp	_	_
+10	v	v	ADP	_	_	12	case	_	_
+11	modernom	moderny	ADJ	_	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	vrěmeni	vrěme	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	9	nmod	_	_
+13	ery	era	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	12	nmod	_	_
+14	komputerov	komputer	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No|Guess=Yes
+15	,	,	PUNCT	_	_	20	punct	_	_
+16	interneta	internet	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	20	obj	_	_
+17	i	i	CCONJ	_	_	19	cc	_	_
+18	umětnoj	umětny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+19	inteligencije	inteligencija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	16	conj	_	_
+20	imaje	imati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+21	dobru	dobro	NOUN	_	Case=Dat|Gender=Neut|Number=Sing	20	iobj	_	_
+22	šancu	šanec	NOUN	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing	20	iobj	_	SpaceAfter=No|Guess=Yes
+23	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 105
+# text = Segda budeš razuměti, že tvoja jest jedina na světu.
+1	Segda	segda	ADV	_	_	3	advmod	_	_
+2	budeš	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Fut|VerbForm=Fin	3	aux	_	_
+3	razuměti	razuměti	VERB	_	Aspect=Imp|VerbForm=Inf	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	8	punct	_	_
+5	že	že	SCONJ	_	_	8	mark	_	_
+6	tvoja	tvoj	DET	_	Case=Nom|Gender=Fem|Number=Sing|Person=2|Poss=Yes|PronType=Prs	8	nsubj	_	_
+7	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	jedina	jediny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	3	ccomp	_	_
+9	na	na	ADP	_	_	10	case	_	_
+10	světu	svět	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 106
+# text = Někoji ljudi hotěli odstråniti krest, ale ostaviti reštų pamętnika.
+1	Někoji	někoj	DET	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur|PronType=Ind	2	det	_	_
+2	ljudi	člověk	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	hotěli	hotěti	VERB	_	Aspect=Imp|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+4	odstråniti	odstraniti	VERB	_	Aspect=Perf|VerbForm=Inf	3	xcomp	_	_
+5	krest	krest	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	ale	ale	CCONJ	_	_	8	cc	_	_
+8	ostaviti	ostaviti	VERB	_	Aspect=Perf|VerbForm=Inf	4	conj	_	_
+9	reštų	rešta	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	8	obj	_	_
+10	pamętnika	pametnik	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 107
+# text = Takože samo jest s pisateljami.
+1	Takože	takože	PART	_	_	3	advmod	_	_
+2	samo	samo	PART	_	_	3	advmod	_	_
+3	jest	byti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	s	s	ADP	_	_	5	case	_	_
+5	pisateljami	pisatelj	NOUN	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Plur	3	obl	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 108
+# text = San Felice del Molise – Acquaviva Collecroce – Montemitro“(hrv: Moliški Hrvati.
+1	San	sanje	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	0	root	_	_
+2	Felice	Felica	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	1	nmod	_	Guess=Yes
+3	del	dělo	NOUN	_	Case=Gen|Gender=Neut|Number=Plur	1	nmod	_	_
+4	Molise	Molise	PROPN	_	_	1	appos	_	Guess=Yes
+5	–	–	PUNCT	_	_	1	punct	_	_
+6	Acquaviva	Acquavivo	PROPN	_	Case=Nom|Gender=Neut|Number=Plur	1	nsubj	_	Guess=Yes
+7	Collecroce	Collecroca	PROPN	_	Case=Nom|Gender=Fem|Number=Plur	6	flat	_	Guess=Yes
+8	–	–	PUNCT	_	_	1	punct	_	_
+9	Montemitro	Montemitro	PROPN	_	Case=Nom	1	dep	_	SpaceAfter=No|Guess=Yes
+10	“	“	PUNCT	_	_	1	punct	_	SpaceAfter=No
+11	(	(	PUNCT	_	_	1	punct	_	SpaceAfter=No
+12	hrv	h	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	1	obl	_	SpaceAfter=No|Guess=Yes
+13	:	:	PUNCT	_	_	1	punct	_	_
+14	Moliški	molišky	ADJ	_	Animacy=Anim|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	15	amod	_	Guess=Yes
+15	Hrvati	Hrvat	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	1	dep	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 109
+# text = Spěchám, proto riskuji, projíždím přes Moravu.
+1	Spěchám	Spěcham	PROPN	_	Case=Nom	6	nsubj	_	SpaceAfter=No|Guess=Yes
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	proto	prota	NOUN	_	Case=Voc|Gender=Fem|Number=Sing	6	vocative	_	Guess=Yes
+4	riskuji	riskuja	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	6	iobj	_	SpaceAfter=No|Guess=Yes
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	projíždím	projižditi	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Guess=Yes
+7	přes	presa	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	6	obj	_	_
+8	Moravu	Morava	PROPN	_	Case=Acc|Gender=Fem|Number=Sing	6	obl	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 110
+# text = Sorben ) jest domorodny slovjansky narod, ktory žive glavno v čestah Lužice , krajiny v zemjah Němcije — Saksonije i Brandenburg .
+1	Sorben	Sorbena	PROPN	_	Case=Gen|Gender=Fem|Number=Plur	6	obj	_	Guess=Yes
+2	)	)	PUNCT	_	_	6	punct	_	_
+3	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+4	domorodny	domorodny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+5	slovjansky	slovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	narod	narod	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	ktory	ktory	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	9	nsubj	_	_
+9	žive	žiti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	_
+10	glavno	glavno	ADV	_	Degree=Pos	9	advmod	_	_
+11	v	v	ADP	_	_	12	case	_	_
+12	čestah	čest	NOUN	_	Case=Loc|Gender=Fem|Number=Plur	9	obl	_	_
+13	Lužice	Lužica	PROPN	_	Case=Acc|Gender=Fem|Number=Plur	12	appos	_	Guess=Yes
+14	,	,	PUNCT	_	_	9	punct	_	_
+15	krajiny	krajina	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	9	obl	_	_
+16	v	v	ADP	_	_	17	case	_	_
+17	zemjah	Zemja	PROPN	_	Case=Loc|Gender=Fem|Number=Plur	15	nmod	_	_
+18	Němcije	Němcija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	17	flat	_	_
+19	—	—	PUNCT	_	_	9	punct	_	_
+20	Saksonije	Saksonija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	9	obl	_	_
+21	i	i	CCONJ	_	_	9	cc	_	_
+22	Brandenburg	Brandenburg	PROPN	_	Case=Nom	9	nsubj	_	Guess=Yes
+23	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 111
+# text = Možemo stvoriti kulturnu sorabotu s grěkami s pomočju južnyh slovjanov.
+1	Možemo	mogti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	stvoriti	stvoriti	VERB	_	Aspect=Perf|VerbForm=Inf	1	xcomp	_	_
+3	kulturnu	kulturny	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	sorabotu	surabota	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	2	obj	_	_
+5	s	s	ADP	_	_	6	case	_	_
+6	grěkami	grěk	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	2	obl	_	Guess=Yes
+7	s	s	ADP	_	_	10	case	_	MWE=s_pomočju|MWEPOS=prep.
+8	pomočju	pomoč	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	7	fixed	_	_
+9	južnyh	južny	ADJ	_	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	10	amod	_	_
+10	slovjanov	Slovjan	PROPN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	6	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 112
+# text = Šmarje, Slovenija Šibam z avtom taborit gor nad lepe Šmarje.
+1	Šmarje	šmaržarko	ADV	_	Degree=Sup	3	advmod	_	SpaceAfter=No|Guess=Yes
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	Slovenija	Slovenija	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
+4	Šibam	Šibam	PROPN	_	Case=Nom	3	flat	_	Guess=Yes
+5	z	z	ADP	_	_	6	case	_	_
+6	avtom	avto	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	3	nmod	_	_
+7	taborit	taborit	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	Guess=Yes
+8	gor	gora	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	7	nmod	_	_
+9	nad	nad	ADP	_	_	11	case	_	_
+10	lepe	lěpy	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	11	amod	_	_
+11	Šmarje	Šmarje	PROPN	_	_	3	nmod	_	SpaceAfter=No|Guess=Yes
+12	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 113
+# text = Tretji stupenj ( superlativ ) tvori se dodavajuči prědrastku naj- k vtoromu stupnju: najslabějši (prislovnik: najslaběje ).
+1	Tretji	tretji	ADJ	_	Case=Nom|Gender=Masc|Number=Sing|NumType=Ord	2	amod	_	_
+2	stupenj	stupenj	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+3	(	(	PUNCT	_	_	4	punct	_	_
+4	superlativ	superlativ	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	obj	_	Guess=Yes
+5	)	)	PUNCT	_	_	4	punct	_	_
+6	tvori	tvoriti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	6	expl:pv	_	_
+8	dodavajuči	dodavati	ADJ	_	Animacy=Inan|Aspect=Imp|Case=Acc|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	6	obl	_	_
+9	prědrastku	prědrastka	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	6	obl	_	_
+10	naj	ny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	6	obl	_	SpaceAfter=No|Guess=Yes
+11	-	-	PUNCT	_	_	6	punct	_	_
+12	k	k	ADP	_	_	14	case	_	_
+13	vtoromu	vtory	ADJ	_	Case=Dat|Gender=Masc|Number=Sing|NumType=Ord	14	amod	_	_
+14	stupnju	stupenj	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+15	:	:	PUNCT	_	_	6	punct	_	_
+16	najslabějši	slaby	ADJ	_	Animacy=Anim|Case=Nom|Degree=Sup|Gender=Masc|Number=Plur	6	dep	_	_
+17	(	(	PUNCT	_	_	18	punct	_	SpaceAfter=No
+18	prislovnik	prislovnik	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	dep	_	SpaceAfter=No
+19	:	:	PUNCT	_	_	6	punct	_	_
+20	najslaběje	slabo	ADV	_	Degree=Sup	6	advmod	_	_
+21	)	)	PUNCT	_	_	18	punct	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 114
+# text = V romanah i filmah svezanym personažam često udavaje se to sdělati.
+1	V	v	ADP	_	_	2	case	_	_
+2	romanah	roman	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	8	obl	_	_
+3	i	i	CCONJ	_	_	4	cc	_	_
+4	filmah	film	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	2	conj	_	_
+5	svezanym	svezany	ADJ	_	Case=Dat|Degree=Pos|Gender=Masc|Number=Plur	6	amod	_	_
+6	personažam	personaž	NOUN	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Plur	8	iobj	_	_
+7	često	često	ADV	_	Degree=Pos	8	advmod	_	_
+8	udavaje	udavati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	8	expl:pv	_	_
+10	to	toj	DET	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	8	nsubj	_	_
+11	sdělati	sdělati	VERB	_	Aspect=Perf|VerbForm=Inf	8	xcomp	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	8	punct	_	_
+
+# sent_id = 115
+# text = V 1056 godu halkedonsko hristijanstvo podělilo se na katolicizm i pravoslavje .
+1	V	v	ADP	_	_	3	case	_	_
+2	1056	1056	NUM	_	NumType=Card	3	nummod	_	_
+3	godu	god	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	obl	_	_
+4	halkedonsko	halkedonsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	Guess=Yes
+5	hristijanstvo	hristijanstvo	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	6	nsubj	_	_
+6	podělilo	poděliti	VERB	_	Aspect=Perf|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+7	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	6	expl:pv	_	_
+8	na	na	ADP	_	_	9	case	_	_
+9	katolicizm	katolicizm	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	6	obl	_	_
+10	i	i	CCONJ	_	_	11	cc	_	_
+11	pravoslavje	pravoslavje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	9	conj	_	_
+12	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 116
+# text = Vměsto latinskyh bukv č š ž možno jest pisati cz sz zs (poljsky stroj) ili cx sx zx (eks-stroj).
+1	Vměsto	vměsto	ADP	_	_	3	case	_	_
+2	latinskyh	latinsky	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Plur	3	amod	_	_
+3	bukv	bukva	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	9	obl	_	_
+4	č	č	X	_	_	9	obl	_	Guess=Yes
+5	š	s	ADP	_	_	6	case	_	_
+6	ž	ž	X	_	_	9	obl	_	Guess=Yes
+7	možno	možno	ADV	_	Degree=Pos	0	root	_	_
+8	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+9	pisati	pisati	VERB	_	Aspect=Imp|VerbForm=Inf	7	csubj	_	_
+10	cz	cz	X	_	_	9	obl	_	Guess=Yes
+11	sz	s	ADP	_	_	12	case	_	_
+12	zs	zs	X	_	_	9	obl	_	Guess=Yes
+13	(	(	PUNCT	_	_	15	punct	_	SpaceAfter=No
+14	poljsky	poljsky	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	stroj	stroj	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	9	obj	_	SpaceAfter=No
+16	)	)	PUNCT	_	_	15	punct	_	_
+17	ili	ili	CCONJ	_	_	7	cc	_	_
+18	cx	cx	X	_	_	9	obl	_	Guess=Yes
+19	sx	sx	X	_	_	9	obl	_	Guess=Yes
+20	zx	zx	X	_	_	9	obl	_	Guess=Yes
+21	(	(	PUNCT	_	_	22	punct	_	SpaceAfter=No
+22	eks-stroj	eks-stroj	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No|Guess=Yes
+23	)	)	PUNCT	_	_	22	punct	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 117
+# text = Na městu bylo 11 (jedinnadset) učestnikov iz Bělorusi, Čehije, Russije, Ukrajiny i Srbije.
+1	Na	na	ADP	_	_	2	case	_	_
+2	městu	město	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	3	obl	_	_
+3	bylo	byti	VERB	_	Aspect=Imp|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+4	11	11	NUM	_	NumType=Card	3	obl	_	_
+5	(	(	PUNCT	_	_	6	punct	_	SpaceAfter=No
+6	jedinnadset	jedinnadset	NUM	_	Case=Nom|NumType=Card	3	nsubj	_	SpaceAfter=No
+7	)	)	PUNCT	_	_	6	punct	_	_
+8	učestnikov	učestnik	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	3	obj	_	_
+9	iz	iz	ADP	_	_	10	case	_	_
+10	Bělorusi	Bělorus	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Čehije	Čehija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	10	conj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	Russije	Russija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	10	conj	_	SpaceAfter=No|Guess=Yes
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	Ukrajiny	Ukrajina	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	10	conj	_	_
+17	i	i	CCONJ	_	_	18	cc	_	_
+18	Srbije	Srbija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	10	conj	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 118
+# text = Sut sonudili se po bratce...A ja vѣd i ne jesm znal!
+1	Sut	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	aux	_	_
+2	sonudili	sonuditi	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	Guess=Yes
+3	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+4	po	po	ADP	_	_	5	case	_	_
+5	bratce	bratca	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	2	obl	_	SpaceAfter=No|Guess=Yes
+6	...	...	PUNCT	_	_	2	punct	_	SpaceAfter=No
+7	A	a	CCONJ	_	_	13	cc	_	_
+8	ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	_
+9	vѣd	věda	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	13	obj	_	_
+10	i	i	CCONJ	_	_	13	cc	_	_
+11	ne	ne	PART	_	Polarity=Neg	13	advmod	_	_
+12	jesm	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	13	aux	_	_
+13	znal	znati	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	conj	_	SpaceAfter=No
+14	!	!	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 119
+# text = A tomu že očekyvamo lětom mnogo ljudij, prědkladam prihoditi do WC rano, ale je tam mnogo stojęćego města.
+1	A	a	CCONJ	_	_	4	cc	_	_
+2	tomu	tomu	ADV	_	_	4	advmod	_	MWE=tomu_že|MWEPOS=conj.
+3	že	že	PART	_	_	2	fixed	_	_
+4	očekyvamo	očekyvati	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	lětom	lěto	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	4	obl	_	_
+6	mnogo	mnogo	ADV	_	_	4	advmod	_	_
+7	ljudij	ljudi	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	4	obj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	prědkladam	prědkladati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	conj	_	_
+10	prihoditi	prihoditi	VERB	_	Aspect=Imp|VerbForm=Inf	9	xcomp	_	_
+11	do	do	ADP	_	_	12	case	_	_
+12	WC	WC	PROPN	_	Case=Nom	10	obl	_	Guess=Yes
+13	rano	rano	ADV	_	Degree=Pos	10	advmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	ale	ale	CCONJ	_	_	16	cc	_	_
+16	je	byti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+17	tam	tam	ADV	_	_	16	advmod	_	_
+18	mnogo	mnogo	ADV	_	_	19	advmod	_	_
+19	stojęćego	stojati	ADJ	_	Aspect=Imp|Case=Gen|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Act	20	amod	_	_
+20	města	město	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	16	obj	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 120
+# text = V redu držav Centralnoj i Iztočnoj Evropy, v ktoryh obyčno slovaki živut v malyh čislah, slovačsky imaje status oblasnogo jezyka.
+1	V	v	ADP	_	_	2	case	_	_
+2	redu	red	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	13	obl	_	_
+3	držav	država	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	2	nmod	_	_
+4	Centralnoj	centralny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+5	i	i	CCONJ	_	_	6	cc	_	_
+6	Iztočnoj	iztočny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	4	conj	_	_
+7	Evropy	Evropa	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	13	punct	_	_
+9	v	v	ADP	_	_	10	case	_	_
+10	ktoryh	ktory	DET	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur|PronType=Rel	13	obl	_	_
+11	obyčno	obyčno	ADV	_	Degree=Pos	13	advmod	_	_
+12	slovaki	Slovak	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	13	nsubj	_	_
+13	živut	žiti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+14	v	v	ADP	_	_	16	case	_	_
+15	malyh	maly	ADJ	_	Case=Loc|Degree=Pos|Gender=Neut|Number=Plur	16	amod	_	_
+16	čislah	čislo	NOUN	_	Case=Loc|Gender=Neut|Number=Plur	13	obl	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	19	punct	_	_
+18	slovačsky	slovačsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	19	nsubj	_	_
+19	imaje	imati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	conj	_	_
+20	status	status	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	19	obj	_	_
+21	oblasnogo	oblasny	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	22	amod	_	Guess=Yes
+22	jezyka	jezyk	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	13	punct	_	_
+
+# sent_id = 121
+# text = Po vsej Rosiji byli razslany odpečetky s izobraženjem utvrdženogo projekta, "aby ov byl izvěstny vsim Rusam".
+1	Po	po	ADP	_	_	3	case	_	_
+2	vsej	ves	DET	_	Case=Loc|Gender=Fem|Number=Sing|PronType=Tot	3	det	_	_
+3	Rosiji	Rosija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	4	obl	_	_
+4	byli	byti	VERB	_	Aspect=Imp|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+5	razslany	razslati	ADJ	_	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	obj	_	_
+6	odpečetky	odpečetok	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	4	nsubj	_	Guess=Yes
+7	s	s	ADP	_	_	8	case	_	_
+8	izobraženjem	izobraženje	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	4	obl	_	_
+9	utvrdženogo	utvrditi	ADJ	_	Aspect=Perf|Case=Gen|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	10	amod	_	_
+10	projekta	projekt	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	4	punct	_	_
+12	"	"	PUNCT	_	_	13	punct	_	SpaceAfter=No
+13	aby	aby	SCONJ	_	_	4	mark	_	_
+14	ov	ov	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	4	dep	_	_
+15	byl	byti	AUX	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	aux	_	_
+16	izvěstny	izvěstny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	dep	_	_
+17	vsim	ves	DET	_	Case=Dat|Gender=Masc|Number=Plur|PronType=Tot	18	det	_	_
+18	Rusam	Rus	PROPN	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Plur	4	iobj	_	SpaceAfter=No
+19	"	"	PUNCT	_	_	13	punct	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 122
+# text = Drži naše dane na serveru i takože na vsih stancijah.
+1	Drži	držati	VERB	_	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	naše	naš	DET	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur|Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+3	dane	dane	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	1	obj	_	_
+4	na	na	ADP	_	_	5	case	_	_
+5	serveru	server	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	1	obl	_	_
+6	i	i	CCONJ	_	_	1	cc	_	_
+7	takože	takože	PART	_	_	1	advmod	_	_
+8	na	na	ADP	_	_	10	case	_	_
+9	vsih	ves	DET	_	Case=Loc|Gender=Fem|Number=Plur|PronType=Tot	10	det	_	_
+10	stancijah	stancija	NOUN	_	Case=Loc|Gender=Fem|Number=Plur	1	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 123
+# text = Gospodin Václav Marhoul hotěl, aby ljudi v jegovom filmu govorili svojimi narodnymi jezykami.
+1	Gospodin	gospodin	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	Václav	vaclavy	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	Guess=Yes
+3	Marhoul	Marhoul	PROPN	_	Case=Nom	1	appos	_	Guess=Yes
+4	hotěl	hotěti	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	11	punct	_	_
+6	aby	aby	SCONJ	_	_	11	mark	_	_
+7	ljudi	ljudi	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	11	nsubj	_	_
+8	v	v	ADP	_	_	10	case	_	_
+9	jegovom	jegov	DET	_	Case=Loc|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	10	det	_	_
+10	filmu	film	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	11	obl	_	_
+11	govorili	govoriti	VERB	_	Aspect=Imp|Number=Plur|Tense=Past|VerbForm=Part	4	advcl	_	_
+12	svojimi	svoj	DET	_	Case=Ins|Gender=Masc|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	_
+13	narodnymi	narodny	ADJ	_	Case=Ins|Degree=Pos|Gender=Masc|Number=Plur	14	amod	_	_
+14	jezykami	jezyk	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	11	obl	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 124
+# text = Kako prvy ověrjeny slovjansky jezyk, starocrkovnoslovjansky jezyk daje važne dokazy dlja črt praslovjanskogo jezyka , rekonstruovanogo občego prědka dlja vsih slovjanskyh jezykov.
+1	Kako	kako	SCONJ	_	_	9	mark	_	_
+2	prvy	prvy	ADJ	_	Case=Nom|Gender=Masc|Number=Sing|NumType=Ord	5	amod	_	_
+3	ověrjeny	ověrjeny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+4	slovjansky	slovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	jezyk	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	starocrkovnoslovjansky	starocrkovnoslovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	jezyk	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	conj	_	_
+9	daje	dějati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	važne	važny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	11	amod	_	_
+11	dokazy	dokaz	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	9	obj	_	_
+12	dlja	dlja	ADP	_	_	13	case	_	_
+13	črt	črta	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	9	obl	_	_
+14	praslovjanskogo	praslovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	jezyka	jezyk	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	13	nmod	_	_
+16	,	,	PUNCT	_	_	9	punct	_	_
+17	rekonstruovanogo	rekonstruovati	ADJ	_	Animacy=Anim|Aspect=Imp|Case=Acc|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	19	amod	_	_
+18	občego	obči	ADJ	_	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	prědka	prědok	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	9	obl	_	_
+20	dlja	dlja	ADP	_	_	23	case	_	_
+21	vsih	ves	DET	_	Case=Gen|Gender=Masc|Number=Plur|PronType=Tot	23	det	_	_
+22	slovjanskyh	slovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	23	amod	_	_
+23	jezykov	jezyk	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	9	obl	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	9	punct	_	_
+
+# sent_id = 125
+# text = Imenniky, ktore jim sut pokrovniky, takože imajut ě: zrěnje, tlěnje, mněnje, věděńje.
+1	Imenniky	imennik	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	9	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	6	punct	_	_
+3	ktore	ktory	DET	_	Case=Nom|Gender=Fem|Number=Plur|PronType=Rel	6	nsubj	_	_
+4	jim	on	PRON	_	Case=Ins|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obl	_	_
+5	sut	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	pokrovniky	pokrovnik	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	1	acl:relcl	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	6	punct	_	_
+8	takože	takože	ADV	_	_	9	advmod	_	_
+9	imajut	imati	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	ě	ě	X	_	_	9	obl	_	SpaceAfter=No|Guess=Yes
+11	:	:	PUNCT	_	_	9	punct	_	_
+12	zrěnje	zrěnje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	9	nsubj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	tlěnje	tlěnje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	12	conj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	mněnje	mněnje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	12	conj	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	18	punct	_	_
+18	věděńje	věděnje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	12	conj	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	9	punct	_	_
+
+# sent_id = 126
+# text = Drakon ležal na rybackoj mrěži, lěnivo mrdajuči hvostom.
+1	Drakon	drakon	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	ležal	ležati	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	na	na	ADP	_	_	5	case	_	_
+4	rybackoj	rybacky	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	Guess=Yes
+5	mrěži	mrěža	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	2	obl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	lěnivo	lěnivo	ADV	_	Degree=Pos	8	advmod	_	_
+8	mrdajuči	mrdati	ADJ	_	Animacy=Anim|Aspect=Imp|Case=Nom|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	2	obj	_	_
+9	hvostom	hvost	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 127
+# text = Na njem možeš grilovati kolbasy.
+1	Na	na	ADP	_	_	2	case	_	_
+2	njem	on	PRON	_	Case=Loc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obl	_	_
+3	možeš	mogti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	grilovati	grilovati	VERB	_	Aspect=Imp|VerbForm=Inf	3	xcomp	_	Guess=Yes
+5	kolbasy	kolbasa	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	4	obj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 128
+# text = Ikavsky takože někogda koristaje ijekavske formy ( prijelaz vměsto prilaz ), a ekavsky někogda koristaje ikavske formy ( potiče vměsto poteče ).
+1	Ikavsky	ikavsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	obj	_	Guess=Yes
+2	takože	takože	PART	_	_	4	advmod	_	_
+3	někogda	někogda	ADV	_	_	4	advmod	_	_
+4	koristaje	koristati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	ijekavske	ijekavsky	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Plur	6	amod	_	Guess=Yes
+6	formy	forma	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	4	obl	_	_
+7	(	(	PUNCT	_	_	8	punct	_	_
+8	prijelaz	prijelaz	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	Guess=Yes
+9	vměsto	vměsto	ADP	_	_	10	case	_	_
+10	prilaz	prilaza	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	4	obl	_	Guess=Yes
+11	)	)	PUNCT	_	_	8	punct	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	16	punct	_	_
+13	a	a	CCONJ	_	_	16	cc	_	_
+14	ekavsky	ekavsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	16	nsubj	_	Guess=Yes
+15	někogda	někogda	ADV	_	_	16	advmod	_	_
+16	koristaje	koristati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+17	ikavske	ikavsky	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Plur	18	amod	_	Guess=Yes
+18	formy	forma	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	16	obj	_	_
+19	(	(	PUNCT	_	_	20	punct	_	_
+20	potiče	potič	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	16	dep	_	Guess=Yes
+21	vměsto	vměsto	ADP	_	_	22	case	_	_
+22	poteče	potiti	ADJ	_	Aspect=Imp|Case=Nom|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	16	obl	_	_
+23	)	)	PUNCT	_	_	20	punct	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 129
+# text = Na zvonice!.. Ĉi treba pomoč?
+1	Na	na	ADP	_	_	2	case	_	_
+2	zvonice	zvonica	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	7	nmod	_	SpaceAfter=No
+3	!	!	PUNCT	_	_	7	punct	_	SpaceAfter=No
+4	..	..	PUNCT	_	_	7	punct	_	_
+5	Ĉi	či	SCONJ	_	_	7	mark	_	_
+6	treba	trěba	ADV	_	_	7	advmod	_	_
+7	pomoč	pomoč	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+8	?	?	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 130
+# text = Ja vjažu sebe modnye šarfy, šapki i kofty.
+1	Ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	vjažu	vezati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	sebe	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	2	obj	_	_
+4	modnye	modnyy	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	5	amod	_	Guess=Yes
+5	šarfy	šarf	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	2	obl	_	SpaceAfter=No|Guess=Yes
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	šapki	šapka	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	2	obl	_	_
+8	i	i	CCONJ	_	_	9	cc	_	_
+9	kofty	kofta	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	7	conj	_	SpaceAfter=No|Guess=Yes
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 131
+# text = Muž jest mužsky vozrastly člověk .
+1	Muž	muž	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	mužsky	mužsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+4	vozrastly	vozrastly	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	člověk	člověk	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+6	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 132
+# text = Ględěj, ovo je moja babica.
+1	Ględěj	Gleděj	PROPN	_	Case=Nom	6	nsubj	_	SpaceAfter=No|Guess=Yes
+2	,	,	PUNCT	_	_	6	punct	_	_
+3	ovo	ov	DET	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	6	obj	_	_
+4	je	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	moja	moj	DET	_	Case=Nom|Gender=Fem|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	det	_	_
+6	babica	babica	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 133
+# text = Itak, izvod funkcije jest granica odnošenja medžu izměnoj funkcije i izměnoj jej argumenta, abo, inymi slovami, ocěnka izměny funkcije.
+1	Itak	itak	ADV	_	_	6	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	izvod	izvod	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+4	funkcije	funkcija	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	6	obj	_	_
+5	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	granica	granica	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	_
+7	odnošenja	odnošenje	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	6	dep	_	_
+8	medžu	medžu	ADP	_	_	10	case	_	_
+9	izměnoj	izměti	ADJ	_	Aspect=Perf|Case=Gen|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	10	amod	_	Guess=Yes
+10	funkcije	funkcija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	6	obl	_	_
+11	i	i	CCONJ	_	_	6	cc	_	_
+12	izměnoj	izměti	ADJ	_	Aspect=Perf|Case=Gen|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	6	obl	_	Guess=Yes
+13	jej	on	DET	_	Person=3|Poss=Yes|PronType=Prs	14	det	_	_
+14	argumenta	argument	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	6	punct	_	_
+16	abo	abo	CCONJ	_	_	6	cc	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	6	punct	_	_
+18	inymi	iny	ADJ	_	Case=Ins|Degree=Pos|Gender=Neut|Number=Plur	19	amod	_	_
+19	slovami	slovo	NOUN	_	Case=Ins|Gender=Neut|Number=Plur	6	obl	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	6	punct	_	_
+21	ocěnka	ocěnka	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	6	dep	_	_
+22	izměny	izměna	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	21	nmod	_	_
+23	funkcije	funkcija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 134
+# text = Ne jest nikaky "gotovy, finalny, idealny medžuslovjansky", takovy ktory možlivo by bylo tako predlagati ne-Slovjanam.
+1	Ne	ne	PART	_	Polarity=Neg	3	advmod	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	nikaky	nikaky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+4	"	"	PUNCT	_	_	5	punct	_	SpaceAfter=No
+5	gotovy	gotovy	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	finalny	finalny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No|Guess=Yes
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	idealny	idealny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	medžuslovjansky	medžuslovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No
+11	"	"	PUNCT	_	_	5	punct	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	19	punct	_	_
+13	takovy	takovy	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	ktory	ktory	DET	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|PronType=Rel	19	obj	_	_
+15	možlivo	možlivo	ADV	_	Degree=Pos	19	advmod	_	_
+16	by	byti	AUX	_	Aspect=Imp|Mood=Cnd|VerbForm=Fin	19	aux	_	_
+17	bylo	byti	AUX	_	Aspect=Imp|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part	19	aux	_	_
+18	tako	tako	ADV	_	_	19	advmod	_	_
+19	predlagati	prědlagati	VERB	_	Aspect=Imp|VerbForm=Inf	3	conj	_	_
+20	ne-Slovjanam	ne-Slovjan	NOUN	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Plur	19	iobj	_	SpaceAfter=No|Guess=Yes
+21	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 135
+# text = Sejčas nam trěba něčto drugogo.
+1	Sejčas	sejčas	ADV	_	_	2	advmod	_	_
+2	nam	my	PRON	_	Case=Dat|Number=Plur|Person=1|PronType=Prs	0	root	_	_
+3	trěba	trěba	ADV	_	_	2	advmod	_	_
+4	něčto	něčto	PRON	_	Case=Nom|PronType=Ind	2	nsubj	_	_
+5	drugogo	drugy	ADJ	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing|NumType=Ord	2	obj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 136
+# text = Čto jesm napisal, napisal jesm.
+1	Čto	čto	PRON	_	Case=Nom|PronType=Int	3	nsubj	_	_
+2	jesm	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	_
+3	napisal	napisati	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	napisal	napisati	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	conj	_	_
+6	jesm	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 137
+# text = Iznačala běše projekt prijaty na Internetu s dehověnjem, ale potom interes v njego izčeznul.
+1	Iznačala	iznačati	VERB	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	Guess=Yes
+2	běše	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	1	aux	_	_
+3	projekt	projekt	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	1	nsubj	_	_
+4	prijaty	prijati	VERB	_	Aspect=Imp|VerbForm=Inf	1	xcomp	_	_
+5	na	na	ADP	_	_	6	case	_	_
+6	Internetu	internet	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	4	obl	_	_
+7	s	s	ADP	_	_	8	case	_	_
+8	dehověnjem	dehověnje	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	6	nmod	_	SpaceAfter=No|Guess=Yes
+9	,	,	PUNCT	_	_	15	punct	_	_
+10	ale	ale	CCONJ	_	_	15	cc	_	_
+11	potom	potom	ADV	_	_	15	advmod	_	_
+12	interes	interes	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	15	nsubj	_	_
+13	v	v	ADP	_	_	14	case	_	_
+14	njego	on	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	obl	_	_
+15	izčeznul	izčeznuti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	conj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 138
+# text = Posvědčaje Ivan: „Ja krešču vodoju radi pokajanja, ale iny kresti vas v Svetom Duhu v odpuščenje grěhov“.
+1	Posvědčaje	posvědčati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	Ivan	Ivan	PROPN	_	Case=Nom	1	nsubj	_	SpaceAfter=No|Guess=Yes
+3	:	:	PUNCT	_	_	6	punct	_	_
+4	„	„	PUNCT	_	_	6	punct	_	SpaceAfter=No
+5	Ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+6	krešču	krestiti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	ccomp	_	_
+7	vodoju	voda	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	6	obl	_	_
+8	radi	radi	ADP	_	_	9	case	_	_
+9	pokajanja	pokajanje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	6	obl	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	ale	ale	CCONJ	_	_	13	cc	_	_
+12	iny	iny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	13	nsubj	_	_
+13	kresti	krestiti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	_
+14	vas	vy	PRON	_	Case=Acc|Number=Plur|Person=2|PronType=Prs	13	obj	_	_
+15	v	v	ADP	_	_	17	case	_	_
+16	Svetom	svety	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	Duhu	duh	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	13	obl	_	_
+18	v	v	ADP	_	_	19	case	_	_
+19	odpuščenje	odpuščenje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	17	nmod	_	_
+20	grěhov	grěh	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	19	nmod	_	SpaceAfter=No
+21	“	“	PUNCT	_	_	6	punct	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 139
+# text = Ja jesm světlost nad vsim.
+1	Ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	jesm	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	světlost	světlost	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	Guess=Yes
+4	nad	nad	ADP	_	_	5	case	_	_
+5	vsim	ves	DET	_	Case=Ins|Gender=Masc|Number=Sing|PronType=Tot	3	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 140
+# text = Sidorovič daje Označenomu nastupne zadanje - ukrasti dokumenty iz vojennoj bazy v opuščenom naučnym institutu "Agroprom".
+1	Sidorovič	sidorovič	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	2	nsubj	_	Guess=Yes
+2	daje	dějati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	Označenomu	označeny	ADJ	_	Case=Dat|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	nastupne	nastupny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	2	obj	_	_
+5	zadanje	zadanje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	2	dep	_	_
+6	-	-	PUNCT	_	_	2	punct	_	_
+7	ukrasti	ukrasti	VERB	_	Aspect=Perf|VerbForm=Inf	2	xcomp	_	_
+8	dokumenty	dokument	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	7	obj	_	_
+9	iz	iz	ADP	_	_	11	case	_	_
+10	vojennoj	vojenny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	bazy	baza	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	7	obl	_	_
+12	v	v	ADP	_	_	15	case	_	_
+13	opuščenom	opuščeny	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+14	naučnym	naučny	ADJ	_	Case=Dat|Degree=Pos|Gender=Masc|Number=Plur	15	amod	_	_
+15	institutu	institut	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	11	nmod	_	_
+16	"	"	PUNCT	_	_	17	punct	_	SpaceAfter=No
+17	Agroprom	Agropr	PROPN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No|Guess=Yes
+18	"	"	PUNCT	_	_	17	punct	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 141
+# text = Tam jemu protivodějut razbojniki, vojiny i mutanty, ale v koncu on nahodi shran Strělca.
+1	Tam	tam	ADV	_	_	3	advmod	_	_
+2	jemu	on	PRON	_	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	iobj	_	_
+3	protivodějut	protivoděti	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	Guess=Yes
+4	razbojniki	razbojnik	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	3	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	vojiny	vojin	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	4	conj	_	_
+7	i	i	CCONJ	_	_	8	cc	_	_
+8	mutanty	mutant	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	4	conj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	14	punct	_	_
+10	ale	ale	CCONJ	_	_	14	cc	_	_
+11	v	v	ADP	_	_	13	case	_	MWE=v_koncu|MWEPOS=adv.
+12	koncu	konec	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	11	fixed	_	_
+13	on	on	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obl	_	_
+14	nahodi	nahoditi	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+15	shran	shran	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	14	nsubj	_	Guess=Yes
+16	Strělca	Strělec	PROPN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	14	obj	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 142
+# text = Za mene jednako izbor jest očevidny: (razširjeny) etimologičny latinsky alfabet.
+1	Za	za	ADP	_	_	2	case	_	_
+2	mene	ja	PRON	_	Case=Acc|Number=Sing|Person=1|PronType=Prs	6	obl	_	_
+3	jednako	jednako	ADV	_	Degree=Pos	6	advmod	_	_
+4	izbor	izbor	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	očevidny	očevidny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+7	:	:	PUNCT	_	_	9	punct	_	_
+8	(	(	PUNCT	_	_	9	punct	_	SpaceAfter=No
+9	razširjeny	razširjeny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	ccomp	_	SpaceAfter=No
+10	)	)	PUNCT	_	_	9	punct	_	_
+11	etimologičny	etimologičny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+12	latinsky	latinsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	alfabet	alfabet	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 143
+# text = Tameši gusoku spasilo žitje Odu Nobunagovi kogda jego v godu 1569 několikokratno strělil nepriateljsky ostrostrělnik Sugitani Zenjubo .
+1	Tameši	tamesati	VERB	_	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	Guess=Yes
+2	gusoku	gusak	NOUN	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing	1	iobj	_	_
+3	spasilo	spasiti	VERB	_	Aspect=Perf|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part	1	conj	_	Guess=Yes
+4	žitje	žitje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	1	obj	_	_
+5	Odu	oda	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	1	obl	_	_
+6	Nobunagovi	nobunagovy	ADJ	_	Animacy=Anim|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	1	nsubj	_	Guess=Yes
+7	kogda	kogda	SCONJ	_	_	13	mark	_	_
+8	jego	on	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	obj	_	_
+9	v	v	ADP	_	_	10	case	_	_
+10	godu	god	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	13	obl	_	_
+11	1569	1569	NUM	_	NumType=Card	13	dep	_	_
+12	několikokratno	několikokratno	ADV	_	_	13	advmod	_	_
+13	strělil	strěliti	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	advcl	_	_
+14	nepriateljsky	nepriateljsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	Guess=Yes
+15	ostrostrělnik	ostrostrělnik	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	13	nsubj	_	Guess=Yes
+16	Sugitani	sugitati	ADJ	_	Animacy=Anim|Aspect=Perf|Case=Nom|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	17	amod	_	Guess=Yes
+17	Zenjubo	Zenjubo	PROPN	_	Case=Nom	15	appos	_	Guess=Yes
+18	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 144
+# text = On uzrěl, že ja jesm svezany.
+1	On	on	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	uzrěl	uzrěti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	7	punct	_	_
+4	že	že	SCONJ	_	_	7	mark	_	_
+5	ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
+6	jesm	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	cop	_	_
+7	svezany	svezany	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	ccomp	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 145
+# text = Jurij Aleksejevič Gagarin (rus.
+1	Jurij	Jurij	PROPN	_	Case=Nom	0	root	_	Guess=Yes
+2	Aleksejevič	Aleksejevič	PROPN	_	Case=Nom	1	flat	_	Guess=Yes
+3	Gagarin	Gagarin	PROPN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	flat	_	Guess=Yes
+4	(	(	PUNCT	_	_	1	punct	_	SpaceAfter=No
+5	rus	russky	ADJ	_	_	1	amod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 146
+# text = Budinos (lěta 2000), zamysljeny dlja komunikacije medžu uralskymi kulturami.
+1	Budinos	budinos	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	Guess=Yes
+2	(	(	PUNCT	_	_	3	punct	_	SpaceAfter=No
+3	lěta	lěto	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	1	nsubj	_	_
+4	2000	2000	NUM	_	NumType=Card	1	nmod	_	SpaceAfter=No
+5	)	)	PUNCT	_	_	3	punct	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	1	punct	_	_
+7	zamysljeny	zamysljeny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	1	dep	_	_
+8	dlja	dlja	ADP	_	_	9	case	_	_
+9	komunikacije	komunikacija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	1	nmod	_	_
+10	medžu	medžu	ADP	_	_	12	case	_	_
+11	uralskymi	uralsky	ADJ	_	Case=Ins|Degree=Pos|Gender=Fem|Number=Plur	12	amod	_	_
+12	kulturami	kultura	NOUN	_	Case=Ins|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 147
+# text = I bųde prijemna nebes vysota.
+1	I	i	CCONJ	_	_	3	cc	_	_
+2	bųde	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	3	cop	_	_
+3	prijemna	prijemny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+4	nebes	nebo	NOUN	_	Case=Gen|Gender=Neut|Number=Plur	3	obj	_	_
+5	vysota	vysota	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 148
+# text = Zato Herkelj ne myslil o svojem trudu kako ob umětnom jezyku.
+1	Zato	zato	SCONJ	_	_	4	mark	_	_
+2	Herkelj	Herkelj	PROPN	_	Case=Nom	4	nsubj	_	Guess=Yes
+3	ne	ne	PART	_	Polarity=Neg	4	advmod	_	_
+4	myslil	mysliti	VERB	_	Aspect=Imp|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	o	o	ADP	_	_	7	case	_	_
+6	svojem	svoj	DET	_	Case=Loc|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	_
+7	trudu	trud	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	4	obl	_	_
+8	kako	kako	SCONJ	_	_	4	mark	_	_
+9	ob	ob	ADP	_	_	11	case	_	_
+10	umětnom	umětny	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	jezyku	jezyk	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 149
+# text = Dvadeset i četyri proroka govorihu v Izraelu i vsi govorihu o tobѣ.
+1	Dvadeset	dvadeset	NUM	_	Case=Nom|NumType=Card	5	nsubj	_	_
+2	i	i	CCONJ	_	_	5	cc	_	_
+3	četyri	četyri	NUM	_	Case=Nom|Number=Plur|NumType=Card	4	nummod	_	_
+4	proroka	prorok	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	5	obj	_	_
+5	govorihu	govoriti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+6	v	v	ADP	_	_	7	case	_	_
+7	Izraelu	Izrael	PROPN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	_	_
+8	i	i	CCONJ	_	_	10	cc	_	_
+9	vsi	ves	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	10	nsubj	_	_
+10	govorihu	govoriti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	5	conj	_	_
+11	o	o	ADP	_	_	12	case	_	_
+12	tobѣ	ty	PRON	_	Case=Loc|Number=Sing|Person=2|PronType=Prs	10	obl	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 150
+# text = Prve državy zarodili se okolo 5000 rokov nazad zajedno so skorym rastom gradov, izmyslom pisma i kodifikacijeju novyh form věrozakonov.
+1	Prve	prvy	ADJ	_	Case=Nom|Gender=Fem|Number=Plur|NumType=Ord	2	amod	_	_
+2	državy	država	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	3	nsubj	_	_
+3	zarodili	zaroditi	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+4	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+5	okolo	okolo	ADP	_	_	7	case	_	_
+6	5000	5000	NUM	_	NumType=Card	7	nummod	_	_
+7	rokov	rok	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	3	obl	_	_
+8	nazad	nazad	ADV	_	_	3	advmod	_	_
+9	zajedno	zajedno	ADV	_	_	3	advmod	_	_
+10	so	so	ADP	_	_	12	case	_	_
+11	skorym	skory	ADJ	_	Case=Ins|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	rastom	rast	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	3	obl	_	_
+13	gradov	grad	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	izmyslom	izmysl	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	12	conj	_	_
+16	pisma	pismo	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	15	nmod	_	_
+17	i	i	CCONJ	_	_	18	cc	_	_
+18	kodifikacijeju	kodifikacija	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	12	conj	_	_
+19	novyh	novy	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Plur	20	amod	_	_
+20	form	forma	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	18	nmod	_	_
+21	věrozakonov	věrozakon	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	18	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 151
+# text = Ešče ja očen ljublju teatr i kino.
+1	Ešče	ti	ADJ	_	Aspect=Imp|Case=Nom|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	4	obj	_	Guess=Yes
+2	ja	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+3	očen	očny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	dep	_	_
+4	ljublju	ljubliti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Guess=Yes
+5	teatr	teatr	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	4	obl	_	_
+6	i	i	CCONJ	_	_	4	cc	_	_
+7	kino	kino	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	4	obl	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 152
+# text = Državy-členy Šengenskom prostoru, ale ne členy ES.
+1	Državy-členy	državy-členy	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	Guess=Yes
+2	Šengenskom	Šengenskom	PROPN	_	Case=Nom	0	root	_	Guess=Yes
+3	prostoru	prostor	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	2	punct	_	_
+5	ale	ale	CCONJ	_	_	2	cc	_	_
+6	ne	ne	PART	_	Polarity=Neg	7	advmod	_	_
+7	členy	člen	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Plur	2	nsubj	_	_
+8	ES	ES	PROPN	_	Case=Nom	7	appos	_	SpaceAfter=No|Guess=Yes
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 153
+# text = Papa Franciskus, tutčasny papa rimsky.
+1	Papa	papa	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+2	Franciskus	Franciskus	PROPN	_	Case=Nom	1	appos	_	SpaceAfter=No|Guess=Yes
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	tutčasny	tutčasny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	papa	papa	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	conj	_	_
+6	rimsky	rimsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	1	nsubj	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 154
+# text = Ikavsky izgovor se ne koristaje v nijednom standardnom jezyku i jegovo uživanje opadaje.
+1	Ikavsky	ikavsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	Guess=Yes
+2	izgovor	izgovor	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
+4	ne	ne	PART	_	Polarity=Neg	5	advmod	_	_
+5	koristaje	koristati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	v	v	ADP	_	_	9	case	_	_
+7	nijednom	nijedin	DET	_	Case=Loc|Gender=Masc|Number=Sing|PronType=Neg	9	det	_	_
+8	standardnom	standardny	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	jezyku	jezyk	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	_	_
+10	i	i	CCONJ	_	_	13	cc	_	_
+11	jegovo	jegov	DET	_	Case=Nom|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs	12	det	_	_
+12	uživanje	uživanje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	13	nsubj	_	_
+13	opadaje	opadati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 155
+# text = Slučaje se potop, i nekoj ĉlovek ostaje celkom izolovany na vrhu zvonicy.
+1	Slučaje	slučaj	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	8	obj	_	_
+2	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	8	expl:pv	_	_
+3	potop	potop	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	8	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	8	punct	_	_
+5	i	i	CCONJ	_	_	8	cc	_	_
+6	nekoj	někoj	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	7	det	_	_
+7	ĉlovek	člověk	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	8	dep	_	_
+8	ostaje	ostati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	Guess=Yes
+9	celkom	cělkom	ADV	_	_	10	advmod	_	_
+10	izolovany	izolovany	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	8	obl	_	_
+11	na	na	ADP	_	_	13	case	_	MWE=na_vrhu|MWEPOS=adv.
+12	vrhu	vrh	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	11	fixed	_	_
+13	zvonicy	zvonica	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	8	punct	_	_
+
+# sent_id = 156
+# text = Boljšesť signalov jest jednokratnyh i ne imějut vidimogo iztočnika.
+1	Boljšesť	boljšest	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	signalov	signal	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	1	nmod	_	_
+3	jest	byti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	jednokratnyh	jednokratny	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	3	obj	_	_
+5	i	i	CCONJ	_	_	7	cc	_	_
+6	ne	ne	PART	_	Polarity=Neg	7	advmod	_	_
+7	imějut	iměti	VERB	_	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	Guess=Yes
+8	vidimogo	vidimy	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	iztočnika	iztočnik	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 157
+# text = Lincom Studies in Slavic Linguistics ; vol 34 (na němečskom).
+1	Lincom	Lincom	PROPN	_	Case=Nom	0	root	_	Guess=Yes
+2	Studies	Studies	PROPN	_	Case=Nom	1	flat	_	Guess=Yes
+3	in	in	X	_	_	1	nmod	_	Guess=Yes
+4	Slavic	Slavic	PROPN	_	Case=Nom	1	nsubj	_	Guess=Yes
+5	Linguistics	Linguistics	PROPN	_	Case=Nom	4	flat	_	Guess=Yes
+6	;	;	PUNCT	_	_	7	punct	_	_
+7	vol	vol	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	conj	_	_
+8	34	34	NUM	_	NumType=Card	7	nmod	_	_
+9	(	(	PUNCT	_	_	11	punct	_	SpaceAfter=No
+10	na	na	ADP	_	_	11	case	_	_
+11	němečskom	němečsky	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
+12	)	)	PUNCT	_	_	11	punct	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 158
+# text = Ale nijedno iz tyh prědpoloženj ne bylo verifikovano.
+1	Ale	ale	CCONJ	_	_	2	cc	_	_
+2	nijedno	nijedin	DET	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Neg	0	root	_	_
+3	iz	iz	ADP	_	_	5	case	_	_
+4	tyh	toj	DET	_	Case=Gen|Gender=Masc|Number=Plur|PronType=Dem	5	det	_	_
+5	prědpoloženj	prědpoloženj	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	2	nmod	_	Guess=Yes
+6	ne	ne	PART	_	Polarity=Neg	2	advmod	_	MWE=ne_bylo|MWEPOS=adv.
+7	bylo	byti	AUX	_	Aspect=Imp|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part	6	fixed	_	_
+8	verifikovano	verifikovati	ADJ	_	Aspect=Imp|Case=Nom|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	2	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 159
+# text = Oni takože podpisali iny dogovor po sutrudničstvu v razvoju jedrnoj energije , ktory iztvoril Evropejsku občinu atomnoj energije.
+1	Oni	on	PRON	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	takože	takože	ADV	_	_	3	advmod	_	_
+3	podpisali	podpisati	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+4	iny	iny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	dogovor	dogovor	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	3	obj	_	_
+6	po	po	ADP	_	_	7	case	_	_
+7	sutrudničstvu	sutrudničstvo	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	3	obl	_	_
+8	v	v	ADP	_	_	9	case	_	_
+9	razvoju	razvoj	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	7	nmod	_	_
+10	jedrnoj	jedrny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	energije	energija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	9	nmod	_	_
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	ktory	ktory	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	14	nsubj	_	_
+14	iztvoril	iztvoriti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	11	acl:relcl	_	_
+15	Evropejsku	evropejsky	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	občinu	občina	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	14	obj	_	_
+17	atomnoj	atomny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	Guess=Yes
+18	energije	energija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 160
+# text = Jan: Pozdrav Vojto i Roberto, vitaju vas iz Holandije!
+1	Jan	Jan	PROPN	_	Case=Nom	8	nsubj	_	SpaceAfter=No|Guess=Yes
+2	:	:	PUNCT	_	_	8	punct	_	_
+3	Pozdrav	pozdrav	INTJ	_	_	8	discourse	_	_
+4	Vojto	Vojto	PROPN	_	Case=Nom	8	obj	_	Guess=Yes
+5	i	i	CCONJ	_	_	6	cc	_	_
+6	Roberto	Roberto	PROPN	_	Case=Nom	4	conj	_	SpaceAfter=No|Guess=Yes
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	vitaju	vitati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	vas	vy	PRON	_	Case=Acc|Number=Plur|Person=2|PronType=Prs	8	obl	_	_
+10	iz	iz	ADP	_	_	11	case	_	_
+11	Holandije	Holandija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+12	!	!	PUNCT	_	_	8	punct	_	_
+
+# sent_id = 161
+# text = Sposob s morfemom prošlogo vrěmena.
+1	Sposob	sposob	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+2	s	s	ADP	_	_	3	case	_	_
+3	morfemom	morfem	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	1	nmod	_	_
+4	prošlogo	prošly	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	_
+5	vrěmena	vrěme	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	3	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 162
+# text = Včera večer jesm izpil toliko vodky.
+1	Včera	včera	ADV	_	_	4	advmod	_	_
+2	večer	večer	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	jesm	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	_
+4	izpil	izpiti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	toliko	toliko	PART	_	_	4	advmod	_	_
+6	vodky	vodka	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 163
+# text = Tutoj članok jest o historičnoj krajině SŠA.
+1	Tutoj	tutoj	DET	_	Case=Nom|Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	članok	članok	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+3	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+4	o	o	ADP	_	_	6	case	_	_
+5	historičnoj	historičny	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	krajině	krajina	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	0	root	_	_
+7	SŠA	SŠA	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	6	appos	_	SpaceAfter=No|Guess=Yes
+8	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 164
+# text = Ne bylo by dobro izmysleti ponovo, čto uže jest prověrjenym vzorom naših esperanskyh susědov.
+1	Ne	ne	PART	_	Polarity=Neg	5	advmod	_	MWE=ne_bylo|MWEPOS=adv.
+2	bylo	byti	AUX	_	Aspect=Imp|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part	1	fixed	_	_
+3	by	byti	AUX	_	Aspect=Imp|Mood=Cnd|VerbForm=Fin	5	aux	_	_
+4	dobro	dobro	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	5	nsubj	_	_
+5	izmysleti	izmysletěti	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	Guess=Yes
+6	ponovo	ponovo	ADV	_	Degree=Pos	5	advmod	_	SpaceAfter=No|Guess=Yes
+7	,	,	PUNCT	_	_	12	punct	_	_
+8	čto	čto	PRON	_	Case=Nom|PronType=Rel	12	nsubj	_	_
+9	uže	uže	PART	_	_	12	advmod	_	_
+10	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+11	prověrjenym	prověriti	ADJ	_	Aspect=Perf|Case=Ins|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	12	amod	_	_
+12	vzorom	vzor	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	4	acl:relcl	_	_
+13	naših	naš	DET	_	Case=Gen|Gender=Masc|Number=Plur|Person=1|Poss=Yes|PronType=Prs	15	det	_	_
+14	esperanskyh	esperansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	15	amod	_	Guess=Yes
+15	susědov	susěd	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 165
+# text = Kde piše se bukva ě ?
+1	Kde	kde	ADV	_	PronType=Int	2	advmod	_	_
+2	piše	pisati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	se	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+4	bukva	bukva	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	2	nsubj	_	_
+5	ě	ě	X	_	_	2	obl	_	Guess=Yes
+6	?	?	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 166
+# text = Sarajevo jest glavny i najljudny grad Bosnije i Hercegoviny .
+1	Sarajevo	Sarajevo	PROPN	_	Case=Nom|Gender=Neut|Number=Sing	6	nsubj	_	_
+2	jest	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+3	glavny	glavny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+4	i	i	CCONJ	_	_	5	cc	_	_
+5	najljudny	najljudny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	conj	_	Guess=Yes
+6	grad	grad	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+7	Bosnije	Bosnija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	6	nmod	_	_
+8	i	i	CCONJ	_	_	6	cc	_	_
+9	Hercegoviny	Hercegovina	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	6	obj	_	Guess=Yes
+10	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 167
+# text = Pomimo razlik medžu projektami i avtorami, vse versije medžuslovjanskogo jezyka sut sobě mnogo blizke.
+1	Pomimo	pomimo	ADP	_	_	2	case	_	_
+2	razlik	razlika	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	15	obl	_	_
+3	medžu	medžu	ADP	_	_	4	case	_	_
+4	projektami	projekt	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	2	nmod	_	_
+5	i	i	CCONJ	_	_	6	cc	_	_
+6	avtorami	avtor	NOUN	_	Animacy=Anim|Case=Ins|Gender=Masc|Number=Plur	4	conj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	15	punct	_	_
+8	vse	ves	DET	_	Case=Nom|Gender=Fem|Number=Plur|PronType=Tot	9	det	_	_
+9	versije	versija	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	15	nsubj	_	_
+10	medžuslovjanskogo	medžuslovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	jezyka	jezyk	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	9	nmod	_	_
+12	sut	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	_
+13	sobě	sebe	PRON	_	Case=Dat|PronType=Prs|Reflex=Yes	15	iobj	_	_
+14	mnogo	mnogo	ADV	_	_	15	advmod	_	_
+15	blizke	blizky	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	15	punct	_	_
+
+# sent_id = 168
+# text = Svarog, komnata prědkov slavnyh.
+1	Svarog	svarog	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No|Guess=Yes
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	komnata	komnata	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	1	conj	_	_
+4	prědkov	prědki	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	3	nmod	_	_
+5	slavnyh	slavny	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	1	obl	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 169
+# text = Moj dom, moje avto, moji akciji v burze.
+1	Moj	moj	DET	_	Case=Nom|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	dom	dom	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	moje	moj	DET	_	Case=Nom|Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	avto	avto	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	2	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	moji	moj	DET	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur|Person=1|Poss=Yes|PronType=Prs	2	nsubj	_	_
+8	akciji	akcija	NOUN	_	Case=Dat|Gender=Fem|Number=Sing	2	obl	_	_
+9	v	v	ADP	_	_	10	case	_	_
+10	burze	burz	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	2	nmod	_	SpaceAfter=No|Guess=Yes
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 170
+# text = Jednako take sobytja, kako zemjetreseńje v Lisabonu 1755 goda, okupacija državy v Napoleonske vojny i nezaležnost Brazilije iztreli bylu močnost Portugalije.
+1	Jednako	jednako	ADV	_	Degree=Pos	2	advmod	_	_
+2	take	taky	ADJ	_	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	3	amod	_	_
+3	sobytja	sobytje	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	20	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	kako	kako	SCONJ	_	_	6	mark	_	_
+6	zemjetreseńje	zemjetresenje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	3	advcl	_	_
+7	v	v	ADP	_	_	8	case	_	_
+8	Lisabonu	Lisabon	PROPN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	6	nmod	_	_
+9	1755	1755	NUM	_	NumType=Card	10	nummod	_	_
+10	goda	god	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	6	punct	_	_
+12	okupacija	okupacija	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	20	obj	_	_
+13	državy	država	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	20	nsubj	_	_
+14	v	v	ADP	_	_	16	case	_	_
+15	Napoleonske	napoleonsky	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Plur	16	amod	_	Guess=Yes
+16	vojny	vojna	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	20	obl	_	_
+17	i	i	CCONJ	_	_	18	cc	_	_
+18	nezaležnost	nezaležnost	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	16	conj	_	_
+19	Brazilije	Brazilija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	18	nmod	_	_
+20	iztreli	iztrěti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+21	bylu	byly	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	22	amod	_	_
+22	močnost	močnost	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	20	obl	_	_
+23	Portugalije	Portugalija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	22	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	20	punct	_	_
+
+# sent_id = 171
+# text = Третји ступењ ( суперлатив ) твори се додаваючи прєдрастку нај- к второму ступњу: најслабєјши (присловник: најслабєје ).
+1	Третји	tretji	ADJ	_	Case=Nom|Gender=Masc|Number=Sing|NumType=Ord	2	amod	_	_
+2	ступењ	stupenj	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+3	(	(	PUNCT	_	_	4	punct	_	_
+4	суперлатив	superlativ	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	obj	_	Guess=Yes
+5	)	)	PUNCT	_	_	4	punct	_	_
+6	твори	tvoriti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	се	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	6	expl:pv	_	_
+8	додаваючи	dodavati	ADJ	_	Animacy=Inan|Aspect=Imp|Case=Acc|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	6	obl	_	_
+9	прєдрастку	prědrastka	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	6	obl	_	_
+10	нај	ny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	6	obl	_	SpaceAfter=No|Guess=Yes
+11	-	-	PUNCT	_	_	6	punct	_	_
+12	к	k	ADP	_	_	14	case	_	_
+13	второму	vtory	ADJ	_	Case=Dat|Gender=Masc|Number=Sing|NumType=Ord	14	amod	_	_
+14	ступњу	stupenj	NOUN	_	Animacy=Inan|Case=Dat|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+15	:	:	PUNCT	_	_	6	punct	_	_
+16	најслабєјши	slaby	ADJ	_	Animacy=Anim|Case=Nom|Degree=Sup|Gender=Masc|Number=Plur	6	dep	_	_
+17	(	(	PUNCT	_	_	18	punct	_	SpaceAfter=No
+18	присловник	prislovnik	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	dep	_	SpaceAfter=No
+19	:	:	PUNCT	_	_	6	punct	_	_
+20	најслабєје	slabo	ADV	_	Degree=Sup	6	advmod	_	_
+21	)	)	PUNCT	_	_	18	punct	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 172
+# text = То јест најбоље масовы тролејбус в свєту.
+1	То	toj	DET	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	nsubj	_	_
+2	јест	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	најбоље	najbolje	ADV	_	_	4	advmod	_	_
+4	масовы	masovy	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	тролејбус	trolejbus	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+6	в	v	ADP	_	_	7	case	_	_
+7	свєту	svět	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 173
+# text = Глęдєј, ово је моя бабица.
+1	Глęдєј	Gleděj	PROPN	_	Case=Nom	6	nsubj	_	SpaceAfter=No|Guess=Yes
+2	,	,	PUNCT	_	_	6	punct	_	_
+3	ово	ov	DET	_	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	6	obj	_	_
+4	је	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	моя	moj	DET	_	Case=Nom|Gender=Fem|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	det	_	_
+6	бабица	babica	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 174
+# text = Памęтајų кака была битва о сєдалища на сваťбє!
+1	Памęтајų	pametati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	кака	kaky	DET	_	Case=Nom|Gender=Fem|Number=Sing|PronType=Int	1	nsubj	_	_
+3	была	byti	AUX	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	1	aux	_	_
+4	битва	bitva	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	1	obj	_	_
+5	о	o	ADP	_	_	6	case	_	_
+6	сєдалища	sědališče	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	1	obl	_	_
+7	на	na	ADP	_	_	8	case	_	_
+8	сваťбє	svatba	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	!	!	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 175
+# text = И всих јих взгледах и словах.
+1	И	i	CCONJ	_	_	4	cc	_	_
+2	всих	ves	DET	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur|PronType=Tot	3	det	_	_
+3	јих	on	DET	_	Person=3|Poss=Yes|PronType=Prs	4	obl	_	_
+4	взгледах	vzgledati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	Guess=Yes
+5	и	i	CCONJ	_	_	4	cc	_	_
+6	словах	slovo	NOUN	_	Case=Loc|Gender=Neut|Number=Plur	4	obl	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 176
+# text = Мєстне сељани охотно лєчили се у Аљоны, але между собою шептали се, да не бываје тој помочи без бєсовщини.
+1	Мєстне	městny	ADJ	_	Animacy=Anim|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	2	amod	_	_
+2	сељани	seljan	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Plur	4	nsubj	_	_
+3	охотно	ohotno	ADV	_	Degree=Pos	4	advmod	_	_
+4	лєчили	lěčiti	VERB	_	Aspect=Imp|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+5	се	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+6	у	u	ADP	_	_	7	case	_	_
+7	Аљоны	Aljony	PROPN	_	_	4	obl	_	SpaceAfter=No|Guess=Yes
+8	,	,	PUNCT	_	_	12	punct	_	_
+9	але	ale	CCONJ	_	_	12	cc	_	_
+10	между	meždu	ADP	_	_	11	case	_	_
+11	собою	sebe	PRON	_	Case=Ins|PronType=Prs|Reflex=Yes	12	obl	_	_
+12	шептали	šeptati	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	4	conj	_	_
+13	се	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	12	expl:pv	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	_	_
+15	да	da	SCONJ	_	_	17	mark	_	_
+16	не	ne	PART	_	Polarity=Neg	17	advmod	_	_
+17	бываје	byvati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	ccomp	_	_
+18	тој	toj	DET	_	Case=Gen|Gender=Fem|Number=Sing|PronType=Dem	19	det	_	_
+19	помочи	pomoč	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	17	obj	_	_
+20	без	bez	ADP	_	_	17	dep	_	_
+21	бєсовщини	běsovščiniti	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	conj	_	SpaceAfter=No|Guess=Yes
+22	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 177
+# text = Како првы овєрјены словянскы језык, староцрковнословянскы језык даје важне доказы дља чрт прасловянского језыка , реконструованого обчего прєдка дља всих словянскых језыков.
+1	Како	kako	SCONJ	_	_	9	mark	_	_
+2	првы	prvy	ADJ	_	Case=Nom|Gender=Masc|Number=Sing|NumType=Ord	5	amod	_	_
+3	овєрјены	ověrjeny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+4	словянскы	slovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	језык	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	староцрковнословянскы	starocrkovnoslovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	језык	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	5	conj	_	_
+9	даје	dějati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	важне	važny	ADJ	_	Animacy=Inan|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	11	amod	_	_
+11	доказы	dokaz	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	9	obj	_	_
+12	дља	dlja	ADP	_	_	13	case	_	_
+13	чрт	črta	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	9	obl	_	_
+14	прасловянского	praslovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	језыка	jezyk	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	13	nmod	_	_
+16	,	,	PUNCT	_	_	9	punct	_	_
+17	реконструованого	rekonstruovati	ADJ	_	Animacy=Anim|Aspect=Imp|Case=Acc|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	19	amod	_	_
+18	обчего	obči	ADJ	_	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	прєдка	prědok	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	9	obl	_	_
+20	дља	dlja	ADP	_	_	23	case	_	_
+21	всих	ves	DET	_	Case=Gen|Gender=Masc|Number=Plur|PronType=Tot	23	det	_	_
+22	словянскых	slovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Plur	23	amod	_	_
+23	језыков	jezyk	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	9	obl	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	9	punct	_	_
+
+# sent_id = 178
+# text = И сказал Сатана: «Возми потврџење, сєдај и пиши петдесет».
+1	И	i	CCONJ	_	_	2	cc	_	_
+2	сказал	skazati	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	Сатана	Satan	PROPN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No|Guess=Yes
+4	:	:	PUNCT	_	_	6	punct	_	_
+5	«	«	PUNCT	_	_	6	punct	_	SpaceAfter=No
+6	Возми	vzeti	VERB	_	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	2	ccomp	_	_
+7	потврџење	potvrdženje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	6	obj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	сєдај	sědati	VERB	_	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	6	conj	_	_
+10	и	i	CCONJ	_	_	11	cc	_	_
+11	пиши	pisati	VERB	_	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	6	conj	_	_
+12	петдесет	petdeset	NUM	_	Case=Acc|NumType=Card	11	obj	_	SpaceAfter=No
+13	»	»	PUNCT	_	_	6	punct	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 179
+# text = Ян: Поздрав Војто и Роберто, витаю вас из Холандије!
+1	Ян	Jan	PROPN	_	Case=Nom	8	nsubj	_	SpaceAfter=No|Guess=Yes
+2	:	:	PUNCT	_	_	8	punct	_	_
+3	Поздрав	pozdrav	INTJ	_	_	8	discourse	_	_
+4	Војто	Vojto	PROPN	_	Case=Nom	8	obj	_	Guess=Yes
+5	и	i	CCONJ	_	_	6	cc	_	_
+6	Роберто	Roberto	PROPN	_	Case=Nom	4	conj	_	SpaceAfter=No|Guess=Yes
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	витаю	vitati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	вас	vy	PRON	_	Case=Acc|Number=Plur|Person=2|PronType=Prs	8	obl	_	_
+10	из	iz	ADP	_	_	11	case	_	_
+11	Холандије	Holandija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+12	!	!	PUNCT	_	_	8	punct	_	_
+
+# sent_id = 180
+# text = Србскы јест познаны језык меншинства в Хрватији , Сєверној Македонији , Румунији , Мадярији , Словакији и Чехији .
+1	Србскы	srbsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	јест	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	познаны	poznati	ADJ	_	Aspect=Perf|Case=Nom|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	amod	_	_
+4	језык	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+5	меншинства	menšinstvo	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	4	obj	_	_
+6	в	v	ADP	_	_	7	case	_	_
+7	Хрватији	Hrvatija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	4	obl	_	_
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	Сєверној	sěverny	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	Македонији	Makedonija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	7	conj	_	_
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Румунији	Rumunija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	7	conj	_	_
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	Мадярији	Madjarija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	7	conj	_	_
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	Словакији	Slovakija	PROPN	_	Case=Loc|Gender=Fem|Number=Sing	7	conj	_	_
+17	и	i	CCONJ	_	_	4	cc	_	_
+18	Чехији	Čehija	PROPN	_	Case=Dat|Gender=Fem|Number=Sing	4	iobj	_	_
+19	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 181
+# text = За что не јесм сокол, зачто не лєтајų?
+1	За	za	ADP	_	_	2	case	_	_
+2	что	čto	PRON	_	Case=Acc|PronType=Int	5	obl	_	_
+3	не	ne	PART	_	Polarity=Neg	5	advmod	_	_
+4	јесм	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	сокол	sokol	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	зачто	začto	ADV	_	PronType=Rel	9	advmod	_	_
+8	не	ne	PART	_	Polarity=Neg	9	advmod	_	_
+9	лєтајų	lětati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	SpaceAfter=No
+10	?	?	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 182
+# text = Орлој јест инсталованы до нового высокого здања в модерној части Шинџуку града Токјо.
+1	Орлој	Orloj	PROPN	_	Case=Nom	3	nsubj	_	Guess=Yes
+2	јест	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	инсталованы	instalovati	ADJ	_	Aspect=Imp|Case=Nom|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	до	do	ADP	_	_	7	case	_	_
+5	нового	novy	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+6	высокого	vysoky	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	здања	zdanje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	3	obl	_	Guess=Yes
+8	в	v	ADP	_	_	10	case	_	_
+9	модерној	moderny	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	части	čest	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	7	nmod	_	_
+11	Шинџуку	Šindžuku	PROPN	_	_	10	appos	_	Guess=Yes
+12	града	grad	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	10	nmod	_	_
+13	Токјо	Tokjo	PROPN	_	Case=Nom	10	appos	_	SpaceAfter=No|Guess=Yes
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 183
+# text = За мене једнако избор јест очевидны: (разширјены) етимологичны латинскы алфабет.
+1	За	za	ADP	_	_	2	case	_	_
+2	мене	ja	PRON	_	Case=Acc|Number=Sing|Person=1|PronType=Prs	6	obl	_	_
+3	једнако	jednako	ADV	_	Degree=Pos	6	advmod	_	_
+4	избор	izbor	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	јест	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	очевидны	očevidny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+7	:	:	PUNCT	_	_	9	punct	_	_
+8	(	(	PUNCT	_	_	9	punct	_	SpaceAfter=No
+9	разширјены	razširjeny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	ccomp	_	SpaceAfter=No
+10	)	)	PUNCT	_	_	9	punct	_	_
+11	етимологичны	etimologičny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+12	латинскы	latinsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	алфабет	alfabet	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	9	nsubj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 184
+# text = Повєдєли сųт ми - «не урåзумєл си задаńје», одповєдєл сòм јим - «не урåзумєли сте живот».
+1	Повєдєли	pověděti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+2	сųт	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	aux	_	_
+3	ми	ja	PRON	_	Case=Dat|Number=Sing|Person=1|PronType=Prs	1	iobj	_	_
+4	-	-	PUNCT	_	_	7	punct	_	_
+5	«	«	PUNCT	_	_	7	punct	_	SpaceAfter=No
+6	не	ne	PART	_	Polarity=Neg	7	advmod	_	_
+7	урåзумєл	urazuměti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	parataxis	_	Guess=Yes
+8	си	sebe	PRON	_	Case=Dat|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
+9	задаńје	zadanje	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	7	obj	_	SpaceAfter=No
+10	»	»	PUNCT	_	_	7	punct	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	одповєдєл	odpověděti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	conj	_	_
+13	сòм	so	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	12	obl	_	Guess=Yes
+14	јим	on	PRON	_	Case=Ins|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	obl	_	_
+15	-	-	PUNCT	_	_	18	punct	_	_
+16	«	«	PUNCT	_	_	18	punct	_	SpaceAfter=No
+17	не	ne	PART	_	Polarity=Neg	18	advmod	_	_
+18	урåзумєли	urazuměti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	1	parataxis	_	Guess=Yes
+19	сте	ste	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	18	obj	_	Guess=Yes
+20	живот	život	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	18	obl	_	SpaceAfter=No
+21	»	»	PUNCT	_	_	18	punct	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 185
+# text = Оземя Чехословакије оддєлили се од Австро-Мадярије послє Првој свєтовој војны.
+1	Оземя	ozemja	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	Чехословакије	Čehoslovakija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	1	nmod	_	_
+3	оддєлили	odděliti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+4	се	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+5	од	od	ADP	_	_	6	case	_	_
+6	Австро-Мадярије	Avstro-Madjarija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	3	obl	_	Guess=Yes
+7	послє	poslě	ADP	_	_	10	case	_	_
+8	Првој	prvy	ADJ	_	Case=Gen|Gender=Fem|Number=Sing|NumType=Ord	10	amod	_	_
+9	свєтовој	světovy	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	војны	vojna	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 186
+# text = Не имєла много оружења против аеропланом и танком.
+1	Не	ne	PART	_	Polarity=Neg	2	advmod	_	_
+2	имєла	iměti	VERB	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	много	mnogo	ADV	_	_	2	advmod	_	_
+4	оружења	oruženje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	2	obj	_	_
+5	против	protiv	ADP	_	_	6	case	_	_
+6	аеропланом	aeroplan	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	4	nmod	_	_
+7	и	i	CCONJ	_	_	8	cc	_	_
+8	танком	tank	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	6	conj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 187
+# text = Пропаганда је разпрострањење фактов, информације (часом ложној ) дља образовања потрєбного сполочного мнєња и манипулације дружством .
+1	Пропаганда	propaganda	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	је	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	разпрострањење	razprostranjenje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	0	root	_	_
+4	фактов	fakt	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	информације	informacija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	3	obj	_	_
+7	(	(	PUNCT	_	_	9	punct	_	SpaceAfter=No
+8	часом	časom	ADV	_	_	9	advmod	_	_
+9	ложној	ložny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	3	obl	_	_
+10	)	)	PUNCT	_	_	9	punct	_	_
+11	дља	dlja	ADP	_	_	12	case	_	_
+12	образовања	obrazovanje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	3	obl	_	_
+13	потрєбного	potrěbny	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+14	сполочного	spoločny	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+15	мнєња	mněnje	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	12	nmod	_	_
+16	и	i	CCONJ	_	_	3	cc	_	_
+17	манипулације	manipulacija	NOUN	_	Case=Nom|Gender=Fem|Number=Plur	3	dep	_	_
+18	дружством	družstvo	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	3	obl	_	_
+19	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 188
+# text = Себеусмртјење не јест ничто зло или недобро.
+1	Себеусмртјење	sebeusmrtjenje	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	4	nsubj	_	Guess=Yes
+2	не	ne	PART	_	Polarity=Neg	4	advmod	_	_
+3	јест	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	ничто	ničto	PRON	_	Case=Nom|PronType=Neg	0	root	_	_
+5	зло	zlo	NOUN	_	Case=Nom|Gender=Neut|Number=Sing	4	obj	_	_
+6	или	ili	CCONJ	_	_	4	cc	_	_
+7	недобро	nedobro	ADV	_	Degree=Pos	4	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 189
+# text = Способ с морфемом прошлого врємена.
+1	Способ	sposob	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+2	с	s	ADP	_	_	3	case	_	_
+3	морфемом	morfem	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	1	nmod	_	_
+4	прошлого	prošly	ADJ	_	Case=Gen|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	_
+5	врємена	vrěme	NOUN	_	Case=Gen|Gender=Neut|Number=Sing	3	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 190
+# text = В Железну еру Францию оселили келтске племена галов.
+1	В	v	ADP	_	_	3	case	_	_
+2	Железну	želězny	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	еру	era	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	5	obl	_	_
+4	Францию	Francija	PROPN	_	Case=Acc|Gender=Fem|Number=Sing	5	obj	_	_
+5	оселили	oseliti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+6	келтске	keltsky	ADJ	_	Case=Nom|Degree=Pos|Gender=Neut|Number=Plur	7	amod	_	_
+7	племена	pleme	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	5	nsubj	_	_
+8	галов	gal	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No|Guess=Yes
+9	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 191
+# text = Что јесм написал, написал јесм.
+1	Что	čto	PRON	_	Case=Nom|PronType=Int	3	nsubj	_	_
+2	јесм	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux	_	_
+3	написал	napisati	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	написал	napisati	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	conj	_	_
+6	јесм	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 192
+# text = Армия партизанов имєла в првых дњах повстања великост 16 баталијонов инфантерије и 8 оддєлных рот.
+1	Армия	armija	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	партизанов	partizan	NOUN	_	Animacy=Anim|Case=Gen|Gender=Masc|Number=Plur	1	nmod	_	Guess=Yes
+3	имєла	iměti	VERB	_	Aspect=Imp|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+4	в	v	ADP	_	_	6	case	_	_
+5	првых	prvy	ADJ	_	Case=Loc|Gender=Masc|Number=Plur|NumType=Ord	6	amod	_	_
+6	дњах	denj	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Plur	3	obl	_	_
+7	повстања	povstanje	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	3	obj	_	_
+8	великост	velikost	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	3	obl	_	_
+9	16	16	NUM	_	NumType=Card	10	nummod	_	_
+10	баталијонов	batalijon	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	8	nmod	_	Guess=Yes
+11	инфантерије	infanterija	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	3	obl	_	Guess=Yes
+12	и	i	CCONJ	_	_	15	cc	_	_
+13	8	8	NUM	_	NumType=Card	15	nsubj	_	_
+14	оддєлных	oddělny	ADJ	_	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	15	obj	_	_
+15	рот	ti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	SpaceAfter=No|Guess=Yes
+16	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 193
+# text = Он народил се в малој вси Клушино .
+1	Он	on	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	народил	naroditi	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	се	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+4	в	v	ADP	_	_	6	case	_	_
+5	малој	maly	ADJ	_	Case=Loc|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	вси	ves	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	2	obl	_	_
+7	Клушино	Klušino	PROPN	_	Case=Nom	6	appos	_	Guess=Yes
+8	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 194
+# text = Наприклад, как изговаряти "бобŕји"?
+1	Наприклад	napriklad	ADV	_	_	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	как	kak	ADV	_	PronType=Int	4	advmod	_	_
+4	изговаряти	izgovarjati	VERB	_	Aspect=Imp|VerbForm=Inf	0	root	_	_
+5	"	"	PUNCT	_	_	6	punct	_	SpaceAfter=No
+6	бобŕји	bobrji	ADJ	_	Animacy=Anim|Case=Nom|Degree=Pos|Gender=Masc|Number=Plur	4	obj	_	SpaceAfter=No
+7	"	"	PUNCT	_	_	6	punct	_	SpaceAfter=No
+8	?	?	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 195
+# text = Можемо створити културну соработу с грєками с помочю южных словянов.
+1	Можемо	mogti	VERB	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	створити	stvoriti	VERB	_	Aspect=Perf|VerbForm=Inf	1	xcomp	_	_
+3	културну	kulturny	ADJ	_	Case=Acc|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	соработу	surabota	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	2	obj	_	_
+5	с	s	ADP	_	_	6	case	_	_
+6	грєками	grěk	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Plur	2	obl	_	Guess=Yes
+7	с	s	ADP	_	_	10	case	_	MWE=s_pomočju|MWEPOS=prep.
+8	помочю	pomoč	NOUN	_	Case=Ins|Gender=Fem|Number=Sing	7	fixed	_	_
+9	южных	južny	ADJ	_	Animacy=Anim|Case=Acc|Degree=Pos|Gender=Masc|Number=Plur	10	amod	_	_
+10	словянов	Slovjan	PROPN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur	6	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 196
+# text = Будинос (лєта 2000), замысљены дља комуникације меџу уралскыми културами.
+1	Будинос	budinos	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	Guess=Yes
+2	(	(	PUNCT	_	_	3	punct	_	SpaceAfter=No
+3	лєта	lěto	NOUN	_	Case=Nom|Gender=Neut|Number=Plur	1	nsubj	_	_
+4	2000	2000	NUM	_	NumType=Card	1	nmod	_	SpaceAfter=No
+5	)	)	PUNCT	_	_	3	punct	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	1	punct	_	_
+7	замысљены	zamysljeny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	1	dep	_	_
+8	дља	dlja	ADP	_	_	9	case	_	_
+9	комуникације	komunikacija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	1	nmod	_	_
+10	меџу	medžu	ADP	_	_	12	case	_	_
+11	уралскыми	uralsky	ADJ	_	Case=Ins|Degree=Pos|Gender=Fem|Number=Plur	12	amod	_	_
+12	културами	kultura	NOUN	_	Case=Ins|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 197
+# text = Сегда будеш разумєти, же твоя јест једина на свєту.
+1	Сегда	segda	ADV	_	_	3	advmod	_	_
+2	будеш	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Fut|VerbForm=Fin	3	aux	_	_
+3	разумєти	razuměti	VERB	_	Aspect=Imp|VerbForm=Inf	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	8	punct	_	_
+5	же	že	SCONJ	_	_	8	mark	_	_
+6	твоя	tvoj	DET	_	Case=Nom|Gender=Fem|Number=Sing|Person=2|Poss=Yes|PronType=Prs	8	nsubj	_	_
+7	јест	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	једина	jediny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	3	ccomp	_	_
+9	на	na	ADP	_	_	10	case	_	_
+10	свєту	svět	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 198
+# text = Еще я очен љубљу театр и кино.
+1	Еще	ti	ADJ	_	Aspect=Imp|Case=Nom|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	4	obj	_	Guess=Yes
+2	я	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+3	очен	očny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	4	dep	_	_
+4	љубљу	ljubliti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Guess=Yes
+5	театр	teatr	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	4	obl	_	_
+6	и	i	CCONJ	_	_	7	cc	_	_
+7	кино	kino	NOUN	_	Case=Acc|Gender=Neut|Number=Sing	5	conj	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 199
+# text = Тутых пет аргументов доказаје, же универзалны меџусловянскы језык в модерном врємени еры компутеров, интернета и умєтној интелигенције имаје добру шанцу.
+1	Тутых	tutoj	DET	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur|PronType=Dem	4	obj	_	_
+2	пет	pet	NUM	_	Case=Acc|NumType=Card	3	nummod	_	_
+3	аргументов	argument	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	4	obl	_	_
+4	доказаје	dokazati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No|Guess=Yes
+5	,	,	PUNCT	_	_	9	punct	_	_
+6	же	že	SCONJ	_	_	9	mark	_	_
+7	универзалны	univerzalny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	Guess=Yes
+8	меџусловянскы	medžuslovjansky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	језык	jezyk	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	4	ccomp	_	_
+10	в	v	ADP	_	_	12	case	_	_
+11	модерном	moderny	ADJ	_	Case=Loc|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	врємени	vrěme	NOUN	_	Case=Loc|Gender=Neut|Number=Sing	9	nmod	_	_
+13	еры	era	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	12	nmod	_	_
+14	компутеров	komputer	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No|Guess=Yes
+15	,	,	PUNCT	_	_	20	punct	_	_
+16	интернета	internet	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	20	obj	_	_
+17	и	i	CCONJ	_	_	19	cc	_	_
+18	умєтној	umětny	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+19	интелигенције	inteligencija	NOUN	_	Case=Gen|Gender=Fem|Number=Sing	16	conj	_	_
+20	имаје	imati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+21	добру	dobro	NOUN	_	Case=Dat|Gender=Neut|Number=Sing	20	iobj	_	_
+22	шанцу	šanec	NOUN	_	Animacy=Anim|Case=Dat|Gender=Masc|Number=Sing	20	iobj	_	SpaceAfter=No|Guess=Yes
+23	.	.	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 200
+# text = Он узрєл, же я јесм свезаны.
+1	Он	on	PRON	_	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	узрєл	uzrěti	VERB	_	Aspect=Perf|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	7	punct	_	_
+4	же	že	SCONJ	_	_	7	mark	_	_
+5	я	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
+6	јесм	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	cop	_	_
+7	свезаны	svezany	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	ccomp	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 201
+# text = Утром медсестра приноси каву с млеком и починаје заливати ю в јегов анус.
+1	Утром	utrom	ADV	_	_	3	advmod	_	_
+2	медсестра	medsestra	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	приноси	prinositi	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	каву	kava	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	3	obj	_	_
+5	с	s	ADP	_	_	6	case	_	_
+6	млеком	mlěko	NOUN	_	Case=Ins|Gender=Neut|Number=Sing	3	obl	_	_
+7	и	i	CCONJ	_	_	8	cc	_	_
+8	починаје	počinati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+9	заливати	zalivati	VERB	_	Aspect=Imp|VerbForm=Inf	8	xcomp	_	Guess=Yes
+10	ю	on	PRON	_	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+11	в	v	ADP	_	_	13	case	_	_
+12	јегов	jegov	DET	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs	13	det	_	_
+13	анус	anus	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 202
+# text = Западна и возходна Вугрия сјединили се аж в 1570 року.
+1	Западна	zapadny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+2	и	i	CCONJ	_	_	3	cc	_	_
+3	возходна	vozhodny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	1	conj	_	_
+4	Вугрия	Vugrija	PROPN	_	Case=Nom|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	сјединили	sjediniti	VERB	_	Aspect=Perf|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
+6	се	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
+7	аж	až	ADV	_	_	5	advmod	_	_
+8	в	v	ADP	_	_	10	case	_	_
+9	1570	1570	NUM	_	NumType=Card	10	nummod	_	_
+10	року	rok	NOUN	_	Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 203
+# text = И бųде пријемна небес высота.
+1	И	i	CCONJ	_	_	3	cc	_	_
+2	бųде	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	3	cop	_	_
+3	пријемна	prijemny	ADJ	_	Case=Nom|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+4	небес	nebo	NOUN	_	Case=Gen|Gender=Neut|Number=Plur	3	obj	_	_
+5	высота	vysota	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	3	nsubj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 204
+# text = Да, днеś је мој пŕвы дењ в школє.
+1	Да	da	PART	_	_	7	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	днеś	dnes	ADV	_	_	7	advmod	_	_
+4	је	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+5	мој	moj	DET	_	Case=Nom|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	7	det	_	_
+6	пŕвы	prvy	ADJ	_	Case=Nom|Gender=Masc|Number=Sing|NumType=Ord	7	amod	_	_
+7	дењ	denj	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+8	в	v	ADP	_	_	9	case	_	_
+9	школє	škola	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 205
+# text = Я надєяю се, же ...
+1	Я	ja	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	надєяю	nadějati	VERB	_	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	Guess=Yes
+3	се	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	2	expl:pv	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	же	že	SCONJ	_	_	2	ccomp	_	_
+6	...	...	PUNCT	_	_	2	punct	_	_
+
+# sent_id = 206
+# text = Из корењев тутых числовников можно јест творити глаголы: подвојити , разтројити и т.д.
+1	Из	iz	ADP	_	_	2	case	_	_
+2	корењев	korenj	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	7	obl	_	_
+3	тутых	tutoj	DET	_	Case=Gen|Gender=Masc|Number=Plur|PronType=Dem	4	det	_	_
+4	числовников	čislovnik	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur	2	nmod	_	_
+5	можно	možno	ADV	_	Degree=Pos	0	root	_	_
+6	јест	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+7	творити	tvoriti	VERB	_	Aspect=Imp|VerbForm=Inf	5	csubj	_	_
+8	глаголы	glagol	NOUN	_	Animacy=Inan|Case=Acc|Gender=Masc|Number=Plur	7	obj	_	SpaceAfter=No
+9	:	:	PUNCT	_	_	5	punct	_	_
+10	подвојити	podvojiti	VERB	_	Aspect=Imp|VerbForm=Inf	5	csubj	_	_
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	разтројити	raztrojiti	VERB	_	Aspect=Perf|VerbForm=Inf	7	conj	_	_
+13	и	i	CCONJ	_	_	5	cc	_	_
+14	т	t	X	_	_	12	obl	_	SpaceAfter=No|Guess=Yes
+15	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No
+16	д	d	X	_	_	12	obl	_	SpaceAfter=No|Guess=Yes
+17	.	.	PUNCT	_	_	5	punct	_	_
+
+# sent_id = 207
+# text = Успєх фестивала твори можност разширјења тутого модела и традиције до другых словянскых крајин, најмє в соработє с Форумом словянскых култур.
+1	Успєх	uspěh	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	фестивала	festival	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	1	nmod	_	_
+3	твори	tvoriti	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	можност	možnost	NOUN	_	Case=Acc|Gender=Fem|Number=Sing	3	obj	_	_
+5	разширјења	razširjenje	NOUN	_	Case=Acc|Gender=Neut|Number=Plur	3	obl	_	_
+6	тутого	tutoj	DET	_	Case=Gen|Gender=Masc|Number=Sing|PronType=Dem	7	det	_	_
+7	модела	model	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	5	nmod	_	_
+8	и	i	CCONJ	_	_	9	cc	_	_
+9	традиције	tradicija	NOUN	_	Case=Acc|Gender=Fem|Number=Plur	5	conj	_	_
+10	до	do	ADP	_	_	13	case	_	_
+11	другых	drugy	ADJ	_	Case=Gen|Gender=Fem|Number=Plur|NumType=Ord	13	amod	_	_
+12	словянскых	slovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Plur	13	amod	_	_
+13	крајин	krajina	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	3	obl	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	3	punct	_	_
+15	најмє	najmě	ADV	_	_	3	advmod	_	_
+16	в	v	ADP	_	_	17	case	_	_
+17	соработє	surabota	NOUN	_	Case=Loc|Gender=Fem|Number=Sing	3	obl	_	_
+18	с	s	ADP	_	_	19	case	_	_
+19	Форумом	forum	NOUN	_	Animacy=Inan|Case=Ins|Gender=Masc|Number=Sing	17	nmod	_	_
+20	словянскых	slovjansky	ADJ	_	Case=Gen|Degree=Pos|Gender=Fem|Number=Plur	21	amod	_	_
+21	култур	kultura	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = 208
+# text = Линцом Студиес ин Славиц Лингуистицс ; вол 34 (на нємечском).
+1	Линцом	Lincom	PROPN	_	Case=Nom	0	root	_	Guess=Yes
+2	Студиес	Studies	PROPN	_	Case=Nom	1	flat	_	Guess=Yes
+3	ин	in	X	_	_	1	nmod	_	Guess=Yes
+4	Славиц	Slavic	PROPN	_	Case=Nom	1	nsubj	_	Guess=Yes
+5	Лингуистицс	Linguistics	PROPN	_	Case=Nom	4	flat	_	Guess=Yes
+6	;	;	PUNCT	_	_	7	punct	_	_
+7	вол	vol	NOUN	_	Animacy=Anim|Case=Nom|Gender=Masc|Number=Sing	1	conj	_	_
+8	34	34	NUM	_	NumType=Card	7	nmod	_	_
+9	(	(	PUNCT	_	_	11	punct	_	SpaceAfter=No
+10	на	na	ADP	_	_	11	case	_	_
+11	нємечском	němečsky	ADJ	_	Case=Loc|Degree=Pos|Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
+12	)	)	PUNCT	_	_	11	punct	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	1	punct	_	_
+
+# sent_id = 209
+# text = Сарајево јест главны и најљудны град Босније и Херцеговины .
+1	Сарајево	Sarajevo	PROPN	_	Case=Nom|Gender=Neut|Number=Sing	6	nsubj	_	_
+2	јест	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+3	главны	glavny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+4	и	i	CCONJ	_	_	5	cc	_	_
+5	најљудны	najljudny	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	3	conj	_	Guess=Yes
+6	град	grad	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	0	root	_	_
+7	Босније	Bosnija	PROPN	_	Case=Gen|Gender=Fem|Number=Sing	6	nmod	_	_
+8	и	i	CCONJ	_	_	9	cc	_	_
+9	Херцеговины	Hercegovina	PROPN	_	Case=Nom|Gender=Fem|Number=Plur	6	conj	_	Guess=Yes
+10	.	.	PUNCT	_	_	6	punct	_	_
+
+# sent_id = 210
+# text = Шенгенскы простор складаје се из 27 држав, вкључаючи 3 члена, кторе не сут чест Европејского союза.
+1	Шенгенскы	šengensky	ADJ	_	Case=Nom|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	Guess=Yes
+2	простор	prostor	NOUN	_	Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	складаје	skladati	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	се	sebe	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+5	из	iz	ADP	_	_	7	case	_	_
+6	27	27	NUM	_	NumType=Card	7	nummod	_	_
+7	држав	država	NOUN	_	Case=Gen|Gender=Fem|Number=Plur	3	obl	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	3	punct	_	_
+9	вкључаючи	vključati	VERB	_	Aspect=Imp|VerbForm=Conv	3	advcl	_	_
+10	3	3	NUM	_	NumType=Card	11	nummod	_	_
+11	члена	člen	NOUN	_	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	16	punct	_	_
+13	кторе	ktory	DET	_	Case=Nom|Gender=Fem|Number=Plur|PronType=Rel	16	nsubj	_	_
+14	не	ne	PART	_	Polarity=Neg	16	advmod	_	_
+15	сут	byti	AUX	_	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
+16	чест	čest	NOUN	_	Case=Nom|Gender=Fem|Number=Sing	11	acl:relcl	_	_
+17	Европејского	evropejsky	ADJ	_	Case=Gen|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+18	союза	sojuz	NOUN	_	Animacy=Inan|Case=Gen|Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	3	punct	_	_
+

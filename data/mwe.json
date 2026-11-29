@@ -1,0 +1,1572 @@
+[
+{
+"words": [
+"a",
+"takože"
+],
+"lemma": "a takože",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"ako",
+"by"
+],
+"lemma": "ako by",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"ako",
+"by"
+],
+"lemma": "ako by",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"ako",
+"by"
+],
+"lemma": "ako by",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"ako",
+"li"
+],
+"lemma": "ako li",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"ako",
+"ne"
+],
+"lemma": "ako ne",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"bez",
+"malogo"
+],
+"lemma": "bez malogo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"bez",
+"obzira",
+"na"
+],
+"lemma": "bez obzira na",
+"pos": "prep.",
+"gov": [
+"4"
+]
+},
+{
+"words": [
+"bolje",
+"ili",
+"menje"
+],
+"lemma": "bolje ili menje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"čim",
+"...",
+"tym",
+"..."
+],
+"lemma": "čim ... tym ...",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"čim",
+"raněje"
+],
+"lemma": "čim raněje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"čim",
+"skorěje"
+],
+"lemma": "čim skorěje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"čto",
+"bolje"
+],
+"lemma": "čto bolje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"čto",
+"se",
+"tyče"
+],
+"lemma": "čto se tyče",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"čto",
+"vyše"
+],
+"lemma": "čto vyše",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"da",
+"by"
+],
+"lemma": "da by",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"denj",
+"poslě",
+"dnja"
+],
+"lemma": "denj poslě dnja",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"do",
+"časa"
+],
+"lemma": "do časa",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"do",
+"dnes"
+],
+"lemma": "do dnes",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"do",
+"dolu"
+],
+"lemma": "do dolu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"do",
+"doma"
+],
+"lemma": "do doma",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"do",
+"gory"
+],
+"lemma": "do gory",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"dopoka",
+"ne"
+],
+"lemma": "dopoka ne",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"dvojce",
+"toliko"
+],
+"lemma": "dvojce toliko",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"gledeči",
+"na"
+],
+"lemma": "gledeči na",
+"pos": "prep.",
+"gov": [
+"4"
+]
+},
+{
+"words": [
+"hot",
+"by"
+],
+"lemma": "hot by",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"hvilja",
+"nazad"
+],
+"lemma": "hvilja nazad",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"hvilja",
+"tomu"
+],
+"lemma": "hvilja tomu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"i",
+"...",
+"i",
+"..."
+],
+"lemma": "i ... i ...",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"i",
+"t.d."
+],
+"lemma": "i t.d.",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"i",
+"tako",
+"dalje"
+],
+"lemma": "i tako dalje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"ili",
+"...",
+"ili",
+"..."
+],
+"lemma": "ili ... ili ...",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"imajmo",
+"naděju"
+],
+"lemma": "imajmo naděju",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"iz",
+"drugoj",
+"strany"
+],
+"lemma": "iz drugoj strany",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"iz",
+"jednoj",
+"strany"
+],
+"lemma": "iz jednoj strany",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"jedin",
+"protiv",
+"drugomu"
+],
+"lemma": "jedin protiv drugomu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"jerbo",
+"za"
+],
+"lemma": "jerbo za",
+"pos": "prep.",
+"gov": [
+"4"
+]
+},
+{
+"words": [
+"jestli",
+"ne"
+],
+"lemma": "jestli ne",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"jestli",
+"trěba"
+],
+"lemma": "jestli trěba",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"kako",
+"...",
+"tako",
+"i",
+"..."
+],
+"lemma": "kako ... tako i ...",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"kako",
+"by"
+],
+"lemma": "kako by",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"kako",
+"možno",
+"ranějše"
+],
+"lemma": "kako možno ranějše",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"kako",
+"možno",
+"skorěje"
+],
+"lemma": "kako možno skorěje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"kako",
+"prědtym"
+],
+"lemma": "kako prědtym",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"kako",
+"prědže"
+],
+"lemma": "kako prědže",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"kako",
+"raněje"
+],
+"lemma": "kako raněje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"kako",
+"toliko"
+],
+"lemma": "kako toliko",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"koliko",
+"ja",
+"věm"
+],
+"lemma": "koliko ja věm",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"koliko",
+"ja",
+"znaju"
+],
+"lemma": "koliko ja znaju",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"kromě",
+"togo"
+],
+"lemma": "kromě togo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"medžu",
+"drugymi"
+],
+"lemma": "medžu drugymi",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"medžu",
+"inymi"
+],
+"lemma": "medžu inymi",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"možno",
+"najskorěje"
+],
+"lemma": "možno najskorěje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"dol"
+],
+"lemma": "na dol",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"dolgo"
+],
+"lemma": "na dolgo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"dolu"
+],
+"lemma": "na dolu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"glas"
+],
+"lemma": "na glas",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"glavu",
+"naseljenja"
+],
+"lemma": "na glavu naseljenja",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"javu"
+],
+"lemma": "na javu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"javu"
+],
+"lemma": "na javu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"početku"
+],
+"lemma": "na početku",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"polovině",
+"dragy"
+],
+"lemma": "na polovině dragy",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"prěkor"
+],
+"lemma": "na prěkor",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"na",
+"ščestje"
+],
+"lemma": "na ščestje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"vrhu"
+],
+"lemma": "na vrhu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"vsaku",
+"okolnost"
+],
+"lemma": "na vsaku okolnost",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"vsaky",
+"slučaj"
+],
+"lemma": "na vsaky slučaj",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"žalost"
+],
+"lemma": "na žalost",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"živo"
+],
+"lemma": "na živo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"na",
+"živo"
+],
+"lemma": "na živo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"ne",
+"bude"
+],
+"lemma": "ne bude",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"ne",
+"bylo"
+],
+"lemma": "ne bylo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"ne",
+"gledeči",
+"na"
+],
+"lemma": "ne gledeči na",
+"pos": "prep.",
+"gov": [
+"4"
+]
+},
+{
+"words": [
+"několiko",
+"dnjev",
+"nazad"
+],
+"lemma": "několiko dnjev nazad",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"několiko",
+"dnjev",
+"tomu"
+],
+"lemma": "několiko dnjev tomu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"několiko",
+"razov"
+],
+"lemma": "několiko razov",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"ni",
+"...",
+"ni",
+"..."
+],
+"lemma": "ni ... ni ...",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"od",
+"časa",
+"do",
+"časa"
+],
+"lemma": "od časa do časa",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"od",
+"davna"
+],
+"lemma": "od davna",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"od",
+"nyně"
+],
+"lemma": "od nyně",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"od",
+"početka"
+],
+"lemma": "od početka",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"od",
+"sejčas"
+],
+"lemma": "od sejčas",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"od",
+"strany"
+],
+"lemma": "od strany",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"od",
+"vrěmene",
+"do",
+"vrěmene"
+],
+"lemma": "od vrěmene do vrěmene",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"po",
+"mojemu",
+"mněnju"
+],
+"lemma": "po mojemu mněnju",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"po",
+"mojemu",
+"skromnomu",
+"mněnju"
+],
+"lemma": "po mojemu skromnomu mněnju",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"po",
+"odnošenju",
+"k"
+],
+"lemma": "po odnošenju k",
+"pos": "prep.",
+"gov": [
+"3"
+]
+},
+{
+"words": [
+"po",
+"pričině"
+],
+"lemma": "po pričině",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"po",
+"slučaju"
+],
+"lemma": "po slučaju",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"po",
+"strělkě",
+"časovnika"
+],
+"lemma": "po strělkě časovnika",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"pod",
+"nakazom"
+],
+"lemma": "pod nakazom",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"pod",
+"voditeljstvom"
+],
+"lemma": "pod voditeljstvom",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"pod",
+"vodstvom"
+],
+"lemma": "pod vodstvom",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"prěd",
+"davnym",
+"časom"
+],
+"lemma": "prěd davnym časom",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"prěd",
+"davnym",
+"vrěmenem"
+],
+"lemma": "prěd davnym vrěmenem",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"prěd",
+"hviljeju"
+],
+"lemma": "prěd hviljeju",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"prěd",
+"několiko",
+"dnjev"
+],
+"lemma": "prěd několiko dnjev",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"prěd",
+"vsem"
+],
+"lemma": "prěd vsem",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"ravno",
+"kako"
+],
+"lemma": "ravno kako",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"ruka",
+"v",
+"rukě"
+],
+"lemma": "ruka v rukě",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"s",
+"izključenjem"
+],
+"lemma": "s izključenjem",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"s",
+"obzirom",
+"na"
+],
+"lemma": "s obzirom na",
+"pos": "prep.",
+"gov": [
+"4"
+]
+},
+{
+"words": [
+"s",
+"pomočju"
+],
+"lemma": "s pomočju",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"sego",
+"dnja"
+],
+"lemma": "sego dnja",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"sgodno",
+"s"
+],
+"lemma": "sgodno s",
+"pos": "prep.",
+"gov": [
+"5"
+]
+},
+{
+"words": [
+"skorěje",
+"abo/ili",
+"pozdněje"
+],
+"lemma": "skorěje abo/ili pozdněje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"snova",
+"i",
+"snova"
+],
+"lemma": "snova i snova",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"susědno",
+"do"
+],
+"lemma": "susědno do",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"tako",
+"...",
+"onako"
+],
+"lemma": "tako ... onako",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"tako",
+"kako"
+],
+"lemma": "tako kako",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"tako",
+"mnogo"
+],
+"lemma": "tako mnogo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"tako",
+"skoro",
+"kako"
+],
+"lemma": "tako skoro kako",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"tako",
+"že"
+],
+"lemma": "tako že",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"toliko",
+"kako"
+],
+"lemma": "toliko kako",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"tomu",
+"že"
+],
+"lemma": "tomu že",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"trěba",
+"by",
+"bylo"
+],
+"lemma": "trěba by bylo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"trojce",
+"toliko"
+],
+"lemma": "trojce toliko",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"tu",
+"i",
+"tam"
+],
+"lemma": "tu i tam",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"tym",
+"ne",
+"menje"
+],
+"lemma": "tym ne menje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"už",
+"ne"
+],
+"lemma": "už ne",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"času"
+],
+"lemma": "v času",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"v",
+"dany",
+"moment"
+],
+"lemma": "v dany moment",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"domu"
+],
+"lemma": "v domu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"imenu"
+],
+"lemma": "v imenu",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"v",
+"koncu"
+],
+"lemma": "v koncu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"mig",
+"oka"
+],
+"lemma": "v mig oka",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"mig"
+],
+"lemma": "v mig",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"obličju",
+"prava"
+],
+"lemma": "v obličju prava",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"obličju",
+"trudnostij"
+],
+"lemma": "v obličju trudnostij",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"odnošenju",
+"k"
+],
+"lemma": "v odnošenju k",
+"pos": "prep.",
+"gov": [
+"3"
+]
+},
+{
+"words": [
+"v",
+"odrazlikě",
+"od"
+],
+"lemma": "v odrazlikě od",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"v",
+"poredku"
+],
+"lemma": "v poredku",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"prošlom",
+"godu"
+],
+"lemma": "v prošlom godu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"protivnosti",
+"k"
+],
+"lemma": "v protivnosti k",
+"pos": "prep.",
+"gov": [
+"3"
+]
+},
+{
+"words": [
+"v",
+"ramkah"
+],
+"lemma": "v ramkah",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"v",
+"različji",
+"od"
+],
+"lemma": "v različji od",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"v",
+"směru",
+"strělky",
+"časovnika"
+],
+"lemma": "v směru strělky časovnika",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"sumě"
+],
+"lemma": "v sumě",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"svezi",
+"s"
+],
+"lemma": "v svezi s",
+"pos": "prep.",
+"gov": [
+"5"
+]
+},
+{
+"words": [
+"v",
+"tečenju"
+],
+"lemma": "v tečenju",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"v",
+"tom",
+"samom",
+"vrěmenu"
+],
+"lemma": "v tom samom vrěmenu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"tutom",
+"momentu"
+],
+"lemma": "v tutom momentu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"vrěmenu"
+],
+"lemma": "v vrěmenu",
+"pos": "prep.",
+"gov": [
+"2"
+]
+},
+{
+"words": [
+"v",
+"vsakom",
+"slučaju"
+],
+"lemma": "v vsakom slučaju",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"v",
+"zaměn",
+"za"
+],
+"lemma": "v zaměn za",
+"pos": "prep.",
+"gov": [
+"4"
+]
+},
+{
+"words": [
+"v",
+"zaměn"
+],
+"lemma": "v zaměn",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"veče",
+"ili",
+"menje"
+],
+"lemma": "veče ili menje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"velmi",
+"rano"
+],
+"lemma": "velmi rano",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"vo",
+"vsakom",
+"slučaju"
+],
+"lemma": "vo vsakom slučaju",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"vse",
+"bolje"
+],
+"lemma": "vse bolje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"vse",
+"jedno",
+"kde"
+],
+"lemma": "vse jedno kde",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"vse",
+"jedno"
+],
+"lemma": "vse jedno",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"vse",
+"lěpje"
+],
+"lemma": "vse lěpje",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"vse",
+"ravno"
+],
+"lemma": "vse ravno",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"vyše",
+"pozdno"
+],
+"lemma": "vyše pozdno",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"za",
+"vsaku",
+"cěnu"
+],
+"lemma": "za vsaku cěnu",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"za",
+"živo"
+],
+"lemma": "za živo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"za",
+"živo"
+],
+"lemma": "za živo",
+"pos": "adv.",
+"gov": []
+},
+{
+"words": [
+"zato",
+"že"
+],
+"lemma": "zato že",
+"pos": "conj.",
+"gov": []
+},
+{
+"words": [
+"že",
+"by"
+],
+"lemma": "že by",
+"pos": "conj.",
+"gov": []
+}
+]
